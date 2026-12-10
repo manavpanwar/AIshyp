@@ -429,7 +429,7 @@ export default function AboutPage() {
                 <div className="absolute bottom-4 left-4 right-4 text-left">
                   <div className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-red-950/90 border border-red-800/80 text-[#FF8A6E] font-mono text-[10px] font-bold uppercase tracking-wider mb-1.5 backdrop-blur-md">
                     <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
-                    <span>Founder &amp; Chief Technology Officer</span>
+                    <span>Founder &amp; Chief Executive Officer</span>
                   </div>
                   <h3 className="text-xl font-black text-white leading-tight">
                     Mohit Panwar
@@ -601,33 +601,6 @@ export default function AboutPage() {
               </div>
             </motion.div>
           ))}
-        </div>
-      </section>
-
-      {/* ── 6. LIFE & CULTURE CROSS-LINK CARD ── */}
-      <section className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
-        <div className="bg-emerald-50/70 border border-emerald-200 rounded-3xl p-6 sm:p-8 flex flex-col sm:flex-row items-center justify-between gap-6 shadow-sm">
-          <div className="space-y-2 text-center sm:text-left">
-            <span className="text-[10px] font-bold text-emerald-800 uppercase tracking-widest px-2.5 py-0.5 bg-white border border-emerald-200 rounded-md inline-block">
-              // Life, Values &amp; Celebrations
-            </span>
-            <h3 className="text-xl sm:text-2xl font-black text-slate-900">
-              Curious About Life Inside AI Shyp?
-            </h3>
-            <p className="text-xs sm:text-sm text-slate-600 max-w-xl">
-              Explore our engineering culture, core values of extreme ownership, milestone celebrations, and office moments.
-            </p>
-          </div>
-
-          <div className="flex-shrink-0">
-            <Link
-              href="/culture"
-              className="bg-emerald-600 hover:bg-emerald-700 text-white px-6 py-3 rounded-2xl text-xs sm:text-sm font-bold shadow-md transition-all inline-flex items-center gap-2"
-            >
-              <span>Explore Culture @ AIshyp</span>
-              <ArrowRight className="w-4 h-4" />
-            </Link>
-          </div>
         </div>
       </section>
 

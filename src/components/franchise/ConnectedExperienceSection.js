@@ -27,8 +27,6 @@ import {
   FileText,
   Zap,
 } from "lucide-react";
-import GooglePlayIcon from "./GooglePlayIcon";
-import { PLAY_STORE_URL } from "./AppIntegrationSection";
 
 const SAMPLE_SCREENS = [
   {
@@ -79,17 +77,17 @@ export default function ConnectedExperienceSection() {
   const [activeTab, setActiveTab] = useState("dashboard");
 
   return (
-    <section id="connected-experience" className="py-20 lg:py-28 bg-[#0F172A] text-white relative overflow-hidden">
+    <section id="connected-experience" className="py-20 lg:py-28 bg-[#101B3D] text-white relative overflow-hidden">
       {/* Background radial glow */}
-      <div className="absolute top-0 left-1/4 w-96 h-96 bg-blue-600/10 rounded-full blur-3xl pointer-events-none" />
-      <div className="absolute bottom-0 right-1/4 w-96 h-96 bg-indigo-600/10 rounded-full blur-3xl pointer-events-none" />
+      <div className="absolute top-0 left-1/4 w-96 h-96 bg-[#D8331F]/15 rounded-full blur-3xl pointer-events-none" />
+      <div className="absolute bottom-0 right-1/4 w-96 h-96 bg-[#FF8A6E]/10 rounded-full blur-3xl pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto space-y-4 mb-12">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-950/80 border border-blue-500/30 text-blue-400 text-xs font-bold font-mono tracking-wide uppercase">
-            <Sparkles className="w-3.5 h-3.5 text-blue-400" />
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#D8331F]/15 border border-[#D8331F]/40 text-[#FF8A6E] text-xs font-bold font-mono tracking-wide uppercase">
+            <Sparkles className="w-3.5 h-3.5 text-[#FF8A6E]" />
             <span>Connected Architecture</span>
           </div>
 
@@ -105,16 +103,6 @@ export default function ConnectedExperienceSection() {
             <div className="inline-block px-4 py-1.5 rounded-full bg-slate-800/80 border border-slate-700 text-slate-400 text-xs font-mono">
               Demonstration UI — Illustrative Sample Interfaces
             </div>
-            <a
-              href={PLAY_STORE_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-emerald-950/80 hover:bg-emerald-900 border border-emerald-500/40 text-emerald-300 text-xs font-bold transition-all shadow-sm group"
-            >
-              <GooglePlayIcon className="w-3.5 h-3.5 shrink-0 transition-transform group-hover:scale-110" />
-              <span>Get Mobile App on Google Play</span>
-              <ArrowRight className="w-3 h-3 text-emerald-400" />
-            </a>
           </div>
         </div>
 
@@ -130,8 +118,8 @@ export default function ConnectedExperienceSection() {
                 onClick={() => setActiveTab(tab.id)}
                 className={`flex items-center gap-2 px-4 py-2.5 rounded-xl font-bold text-xs whitespace-nowrap transition-all cursor-pointer ${
                   isActive
-                    ? "bg-blue-600 text-white shadow-[0_4px_20px_rgba(37,99,235,0.4)]"
-                    : "bg-slate-800/80 text-slate-400 hover:bg-slate-800 hover:text-white border border-slate-700/60"
+                    ? "bg-[#D8331F] text-white shadow-[0_4px_20px_rgba(216,51,31,0.45)]"
+                    : "bg-slate-900/80 text-slate-300 hover:bg-slate-800 hover:text-white border border-white/10"
                 }`}
               >
                 <Icon className="w-4 h-4" />
@@ -192,8 +180,8 @@ export default function ConnectedExperienceSection() {
                   </div>
                   <div className="p-4 rounded-2xl bg-slate-900 border border-slate-800">
                     <div className="text-slate-400 text-xs font-semibold">Dockets Scanned</div>
-                    <div className="text-2xl font-extrabold text-blue-400 mt-1">342 / 348</div>
-                    <div className="text-[11px] text-blue-400 font-bold mt-1">98.2% verified</div>
+                    <div className="text-2xl font-extrabold text-[#FF8A6E] mt-1">342 / 348</div>
+                    <div className="text-[11px] text-[#FF8A6E] font-bold mt-1">98.2% verified</div>
                   </div>
                   <div className="p-4 rounded-2xl bg-slate-900 border border-slate-800">
                     <div className="text-slate-400 text-xs font-semibold">Pickups Completed</div>
@@ -213,16 +201,16 @@ export default function ConnectedExperienceSection() {
                   <div className="lg:col-span-8 rounded-2xl bg-slate-900 border border-slate-800 p-5 space-y-4">
                     <div className="flex items-center justify-between border-b border-slate-800 pb-3">
                       <div className="flex items-center gap-2">
-                        <Package className="w-4 h-4 text-blue-400" />
+                        <Package className="w-4 h-4 text-[#FF8A6E]" />
                         <h4 className="font-bold text-sm text-white">Recent Counter Dockets</h4>
                       </div>
-                      <span className="text-xs text-blue-400 font-mono font-semibold">Auto-Sync ON</span>
+                      <span className="text-xs text-[#FF8A6E] font-mono font-semibold">Auto-Sync ON</span>
                     </div>
 
                     <div className="divide-y divide-slate-800/80 text-xs">
                       {[
                         { awb: "AWB-DEL-984210", dest: "Mumbai → Delhi", carrier: "Delhivery Air", wt: "1.2 kg", status: "Scanned", statusCol: "bg-emerald-950 text-emerald-400 border-emerald-800" },
-                        { awb: "AWB-BLU-772911", dest: "Mumbai → Bangalore", carrier: "BlueDart Apex", wt: "3.5 kg", status: "Bagged", statusCol: "bg-blue-950 text-blue-400 border-blue-800" },
+                        { awb: "AWB-BLU-772911", dest: "Mumbai → Bangalore", carrier: "BlueDart Apex", wt: "3.5 kg", status: "Bagged", statusCol: "bg-red-950/70 text-[#FF8A6E] border-[#D8331F]/50" },
                         { awb: "AWB-DTD-440219", dest: "Mumbai → Kolkata", carrier: "DTDC Plus", wt: "0.8 kg", status: "Scanned", statusCol: "bg-emerald-950 text-emerald-400 border-emerald-800" },
                         { awb: "AWB-XPR-119280", dest: "Mumbai → Hyderabad", carrier: "Xpressbees", wt: "2.1 kg", status: "Pending Scan", statusCol: "bg-amber-950 text-amber-400 border-amber-800" },
                       ].map((row, i) => (
@@ -268,8 +256,8 @@ export default function ConnectedExperienceSection() {
                       </div>
                     </div>
 
-                    <div className="rounded-2xl bg-gradient-to-br from-blue-900/40 to-slate-900 border border-blue-800/40 p-4 text-xs space-y-1.5">
-                      <div className="font-bold text-blue-300">Carrier Manifest Cut-off</div>
+                    <div className="rounded-2xl bg-gradient-to-br from-[#D8331F]/20 to-slate-900 border border-[#D8331F]/40 p-4 text-xs space-y-1.5">
+                      <div className="font-bold text-[#FF8A6E]">Carrier Manifest Cut-off</div>
                       <div className="text-slate-300">Evening pickup by Delhivery scheduled at 19:30 IST. 12 dockets remaining to seal.</div>
                     </div>
                   </div>
@@ -292,7 +280,7 @@ export default function ConnectedExperienceSection() {
                   <div className="lg:col-span-8 rounded-2xl bg-slate-900 border border-slate-800 p-6 space-y-5">
                     <div className="flex items-center justify-between border-b border-slate-800 pb-3">
                       <h4 className="font-bold text-sm text-white flex items-center gap-2">
-                        <Plus className="w-4 h-4 text-blue-400" />
+                        <Plus className="w-4 h-4 text-[#FF8A6E]" />
                         <span>Counter Shipment Intake Form</span>
                       </h4>
                       <span className="text-xs text-slate-400 font-mono">Consignment #AIS-4910</span>
@@ -362,14 +350,14 @@ export default function ConnectedExperienceSection() {
                     <h4 className="font-bold text-sm text-white">Rate Discovery &amp; Allocation</h4>
                     
                     <div className="space-y-2.5 text-xs">
-                      <div className="p-3 rounded-xl bg-blue-950/60 border border-blue-600/60 flex items-center justify-between">
+                      <div className="p-3 rounded-xl bg-red-950/50 border border-[#D8331F]/60 flex items-center justify-between">
                         <div>
                           <div className="font-bold text-white">Delhivery Surface</div>
                           <div className="text-[10px] text-slate-300">Est. 2-3 Days</div>
                         </div>
                         <div className="text-right">
                           <div className="font-bold text-emerald-400 text-sm">₹110.00</div>
-                          <div className="text-[9px] text-blue-300">Recommended</div>
+                          <div className="text-[9px] text-[#FF8A6E]">Recommended</div>
                         </div>
                       </div>
 
@@ -396,11 +384,11 @@ export default function ConnectedExperienceSection() {
                       </div>
                       <div className="flex justify-between font-bold text-white border-t border-slate-800 pt-1.5">
                         <span>Total Customer Charge:</span>
-                        <span className="text-blue-400">₹129.80</span>
+                        <span className="text-[#FF8A6E]">₹129.80</span>
                       </div>
                     </div>
 
-                    <button className="w-full py-2.5 bg-blue-600 hover:bg-blue-500 rounded-xl font-bold text-xs text-white transition-all shadow-md">
+                    <button className="w-full py-2.5 bg-[#D8331F] hover:bg-[#b82a19] rounded-xl font-bold text-xs text-white transition-all shadow-md">
                       Generate Docket &amp; Print Label
                     </button>
                   </div>
@@ -468,7 +456,7 @@ export default function ConnectedExperienceSection() {
                     <button className="py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 font-bold transition-all text-center">
                       Rescan
                     </button>
-                    <button className="py-2 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-bold transition-all text-center shadow-md">
+                    <button className="py-2 rounded-xl bg-[#D8331F] hover:bg-[#b82a19] text-white font-bold transition-all text-center shadow-md">
                       Add to Manifest
                     </button>
                   </div>
@@ -501,7 +489,7 @@ export default function ConnectedExperienceSection() {
                       <button className="px-3 py-1.5 rounded-xl bg-slate-800 text-slate-300 hover:text-white text-xs font-semibold flex items-center gap-1.5 border border-slate-700">
                         <Filter className="w-3.5 h-3.5" /> Filter Zone
                       </button>
-                      <button className="px-3 py-1.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white text-xs font-bold flex items-center gap-1.5">
+                      <button className="px-3 py-1.5 rounded-xl bg-[#D8331F] hover:bg-[#b82a19] text-white text-xs font-bold flex items-center gap-1.5">
                         <Plus className="w-3.5 h-3.5" /> New Pickup
                       </button>
                     </div>
@@ -522,7 +510,7 @@ export default function ConnectedExperienceSection() {
                       <tbody className="divide-y divide-slate-800/60">
                         {[
                           { id: "PKP-8910", name: "Anand Garments", loc: "Sector 14, Vashi", qty: "18 Boxes", rider: "Deepak M. (Rider 02)", status: "Completed", stCol: "bg-emerald-950 text-emerald-400 border-emerald-800" },
-                          { id: "PKP-8911", name: "Kiran Electronics", loc: "APMC Market, Phase 2", qty: "6 Cartons", rider: "Rohan S. (Rider 01)", status: "In Transit", stCol: "bg-blue-950 text-blue-400 border-blue-800" },
+                          { id: "PKP-8911", name: "Kiran Electronics", loc: "APMC Market, Phase 2", qty: "6 Cartons", rider: "Rohan S. (Rider 01)", status: "In Transit", stCol: "bg-red-950/70 text-[#FF8A6E] border-[#D8331F]/50" },
                           { id: "PKP-8912", name: "Style Hub Boutique", loc: "Palm Beach Road", qty: "12 Flyers", rider: "Manoj K. (Rider 03)", status: "Assigned", stCol: "bg-amber-950 text-amber-400 border-amber-800" },
                           { id: "PKP-8913", name: "Mehta Auto Spares", loc: "MIDC Rabale", qty: "4 Heavy Pkgs", rider: "Unassigned", status: "Pending", stCol: "bg-red-950 text-red-400 border-red-800" },
                         ].map((row, i) => (
@@ -573,7 +561,7 @@ export default function ConnectedExperienceSection() {
                       <button className="px-3 py-1.5 rounded-xl bg-slate-800 text-slate-300 hover:text-white text-xs font-semibold flex items-center gap-1.5 border border-slate-700">
                         <Download className="w-3.5 h-3.5" /> Export CSV
                       </button>
-                      <button className="px-3 py-1.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white text-xs font-bold flex items-center gap-1.5">
+                      <button className="px-3 py-1.5 rounded-xl bg-[#D8331F] hover:bg-[#b82a19] text-white text-xs font-bold flex items-center gap-1.5">
                         <FileText className="w-3.5 h-3.5" /> Manifest PDF
                       </button>
                     </div>
@@ -595,8 +583,8 @@ export default function ConnectedExperienceSection() {
                       </thead>
                       <tbody className="divide-y divide-slate-800/60">
                         {[
-                          { doc: "9842103829", date: "19 Oct, 10:14", name: "Suresh Patil", city: "Pune 411001", carrier: "Delhivery Air", wt: "0.5 kg", amt: "₹95.00", status: "In Transit", col: "text-blue-400 bg-blue-950 border-blue-800" },
-                          { doc: "4401928371", date: "19 Oct, 09:48", name: "Anita Sharma", city: "Delhi 110001", carrier: "BlueDart Apex", wt: "1.2 kg", amt: "₹240.00", status: "Linehaul", col: "text-indigo-400 bg-indigo-950 border-indigo-800" },
+                          { doc: "9842103829", date: "19 Oct, 10:14", name: "Suresh Patil", city: "Pune 411001", carrier: "Delhivery Air", wt: "0.5 kg", amt: "₹95.00", status: "In Transit", col: "text-[#FF8A6E] bg-red-950/70 border-[#D8331F]/50" },
+                          { doc: "4401928371", date: "19 Oct, 09:48", name: "Anita Sharma", city: "Delhi 110001", carrier: "BlueDart Apex", wt: "1.2 kg", amt: "₹240.00", status: "Linehaul", col: "text-amber-400 bg-amber-950 border-amber-800" },
                           { doc: "7718039281", date: "19 Oct, 09:20", name: "Vikas Reddy", city: "Hyderabad 500001", carrier: "DTDC Plus", wt: "2.0 kg", amt: "₹180.00", status: "Bagged", col: "text-amber-400 bg-amber-950 border-amber-800" },
                           { doc: "6619028374", date: "18 Oct, 18:30", name: "Pooja Verma", city: "Ahmedabad 380001", carrier: "Xpressbees", wt: "0.8 kg", amt: "₹115.00", status: "Delivered", col: "text-emerald-400 bg-emerald-950 border-emerald-800" },
                         ].map((row, i) => (

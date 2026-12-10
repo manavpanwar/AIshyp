@@ -191,7 +191,7 @@ export default function TeamPage() {
       <section className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 mt-12 sm:mt-16">
         <div className="text-center max-w-3xl mx-auto mb-10">
           <span className="text-xs font-mono font-bold text-[#D8331F] uppercase tracking-widest px-3 py-1 bg-red-50 border border-red-200/80 rounded-full">
-            // FOUNDER &amp; CHIEF TECHNOLOGY OFFICER
+            // FOUNDER &amp; Chief Executive Officer
           </span>
           <h2 className="text-2xl sm:text-4xl font-extrabold font-sans text-slate-950 tracking-tight mt-3">
             Visionary Leadership &amp; Logistics Roots
@@ -271,7 +271,7 @@ export default function TeamPage() {
                   Mohit Panwar
                 </h3>
                 <p className="text-sm sm:text-base font-semibold text-[#D8331F] font-mono mt-1">
-                  Founder &amp; Chief Technology Officer (CTO)
+                  Founder &amp; Chief Executive Officer (CTO)
                 </p>
               </div>
 

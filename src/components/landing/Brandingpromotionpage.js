@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState, useEffect, useRef, useCallback } from "react";
+import Link from "next/link";
 import { motion, AnimatePresence } from "framer-motion";
 import { Play, Pause, ChevronLeft, ChevronRight, CheckCircle2, Sparkles, TrendingUp, ShieldCheck, ArrowRight, Video, Megaphone, Box, Truck, Store, Smartphone, BarChart3, Check, X, Eye, Flame, } from "lucide-react";
 
@@ -80,7 +81,7 @@ const CAROUSEL_ITEMS = [
     },
     {
         id: 6,
-        category: "Packaging & Merch",
+        category: "Sales Enablement",
         categoryTag: "Ecosystem Growth",
         src: "/brand/brand4.jpeg",
         title: "Annual Partner Summit, Strategy Meets & Co-Marketing",
@@ -802,7 +803,7 @@ function EnhancedVideoShowcase() {
 
 export default function Brandingpromotionpage() {
     return (
-        <section className="relative w-full py-16 sm:py-24 px-4 sm:px-8 lg:px-16 bg-[#FAFAFC] text-slate-900 border-t border-slate-200/80 overflow-hidden font-sans">
+        <section className="relative w-full pt-28 pb-16 sm:pt-36 sm:pb-24 px-4 sm:px-8 lg:px-16 bg-[#FAFAFC] text-slate-900 overflow-hidden font-sans">
             {/* Background Ambient Aesthetics */}
             <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[400px] bg-gradient-to-b from-[#D8331F]/5 via-amber-500/5 to-transparent blur-3xl pointer-events-none -z-0" />
             <div className="absolute right-0 top-1/3 w-[500px] h-[500px] bg-blue-500/5 blur-3xl pointer-events-none -z-0" />
@@ -810,15 +811,27 @@ export default function Brandingpromotionpage() {
             <div className="max-w-7xl mx-auto w-full space-y-16 sm:space-y-24 relative z-10">
                 {/* ---------------- 1. Hero Section ---------------- */}
                 <motion.div {...fadeUp} className="text-center max-w-4xl mx-auto space-y-5">
+                    <nav aria-label="Breadcrumb" className="text-xs text-slate-500 font-medium">
+                        <ol className="flex items-center justify-center gap-2">
+                            <li>
+                                <Link href="/" className="hover:text-slate-900 transition-colors">
+                                    Home
+                                </Link>
+                            </li>
+                            <li>/</li>
+                            <li className="text-[#D8331F] font-bold">White-Label Branding</li>
+                        </ol>
+                    </nav>
+
                     {/* Top Pill */}
                     <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#D8331F]/10 border border-[#D8331F]/20 text-[#D8331F] text-xs font-mono font-bold tracking-wider uppercase">
                         <Megaphone className="w-3.5 h-3.5" />
-                        Turnkey Branding & Promotion Kit Included
+                        White-Label Branding &amp; Growth Kit Included
                     </div>
 
                     {/* Main Headline */}
                     <h1 className="font-sans font-extrabold text-3xl sm:text-5xl lg:text-6xl text-slate-900 leading-[1.15] tracking-tight">
-                        Launch your own courier brand with{" "}<span className="text-[#D8331F] relative inline-block">100% White-Label </span>marketing power.
+                        Build a Tier-1 Courier Brand with{" "}<span className="text-[#D8331F] relative inline-block">100% White-Label</span>{" "}Marketing Power.
                     </h1>
 
                     {/* Sub-copy */}
@@ -940,7 +953,7 @@ export default function Brandingpromotionpage() {
                 </motion.div>
 
                 {/* ---------------- 3. Brand in Action Carousel ---------------- */}
-                <motion.div {...fadeUp} id="brand-carousel" className="space-y-6 scroll-mt-20">
+                <motion.div {...fadeUp} id="brand-carousel" className="space-y-6 scroll-mt-28">
                     <div className="max-w-3xl space-y-2">
                         <div className="inline-flex items-center gap-2 text-xs font-mono font-bold tracking-widest uppercase text-[#D8331F]">
                             <Sparkles className="w-3.5 h-3.5" />
@@ -1011,7 +1024,7 @@ export default function Brandingpromotionpage() {
                 </motion.div>
 
                 {/* ---------------- 5. Video Masterclasses ---------------- */}
-                <motion.div {...fadeUp} id="videos" className="space-y-6 scroll-mt-20">
+                <motion.div {...fadeUp} id="videos" className="space-y-6 scroll-mt-28">
                     <div className="max-w-3xl space-y-2">
                         <div className="inline-flex items-center gap-2 text-xs font-mono font-bold tracking-widest uppercase text-[#D8331F]">
                             <Video className="w-3.5 h-3.5" />
@@ -1061,7 +1074,7 @@ export default function Brandingpromotionpage() {
                 <motion.div
                     {...fadeUp}
                     id="partner-form"
-                    className="relative bg-gradient-to-r from-slate-950 via-slate-900 to-[#101B3D] rounded-3xl p-8 sm:p-12 lg:p-14 text-white shadow-2xl border-t-4 border-t-[#D8331F] overflow-hidden scroll-mt-20"
+                    className="relative bg-gradient-to-r from-slate-950 via-slate-900 to-[#101B3D] rounded-3xl p-8 sm:p-12 lg:p-14 text-white shadow-2xl border-t-4 border-t-[#D8331F] overflow-hidden scroll-mt-28"
                 >
                     {/* Decorative Background Elements */}
                     <div className="absolute top-0 right-0 w-80 h-80 bg-[#D8331F]/20 rounded-full blur-3xl pointer-events-none" />
@@ -1099,12 +1112,12 @@ export default function Brandingpromotionpage() {
                         </div>
 
                         <div className="lg:col-span-4 flex flex-col sm:flex-row lg:flex-col gap-3 justify-center">
-                            <a
+                            <Link
                                 href="/contact"
                                 className="w-full text-center bg-[#D8331F] hover:bg-[#b82a19] text-white font-bold font-sans text-sm sm:text-base px-8 py-4 rounded-xl shadow-xl shadow-[#D8331F]/30 hover:shadow-2xl transition-all cursor-pointer focus:outline-none focus-visible:ring-4 focus-visible:ring-white/40"
                             >
                                 Apply for Franchise Hub
-                            </a>
+                            </Link>
                             <a
                                 href="#videos"
                                 className="w-full text-center bg-white/10 hover:bg-white/20 text-white font-bold font-sans text-sm sm:text-base px-8 py-4 rounded-xl border border-white/20 transition-all cursor-pointer"

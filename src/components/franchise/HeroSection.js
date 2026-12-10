@@ -13,19 +13,17 @@ import {
   Sparkles,
   Zap,
 } from "lucide-react";
-import GooglePlayIcon from "./GooglePlayIcon";
-import { PLAY_STORE_URL } from "./AppIntegrationSection";
 
 export default function HeroSection() {
   const [scannerActive, setScannerActive] = useState(true);
   const [scannedAwbs, setScannedAwbs] = useState(284);
 
   return (
-    <section className="relative w-full pt-32 pb-20 lg:pt-36 lg:pb-28 overflow-hidden bg-gradient-to-b from-[#F4F7FC] via-white to-[#F8FAFC]">
+    <section className="relative w-full pt-32 pb-20 lg:pt-36 lg:pb-28 overflow-hidden bg-gradient-to-b from-[#FAFAFC] via-white to-[#F8FAFC]">
       {/* Background Ambient Glows & Grid */}
-      <div className="absolute inset-0 bg-[radial-gradient(#0284c7_1px,transparent_1px)] [background-size:24px_24px] opacity-[0.06] pointer-events-none" />
-      <div className="absolute -top-40 -right-40 w-96 h-96 bg-blue-400/15 rounded-full blur-3xl pointer-events-none" />
-      <div className="absolute top-1/2 -left-40 w-96 h-96 bg-red-400/10 rounded-full blur-3xl pointer-events-none" />
+      <div className="absolute inset-0 bg-[radial-gradient(#D8331F_1px,transparent_1px)] [background-size:24px_24px] opacity-[0.06] pointer-events-none" />
+      <div className="absolute -top-40 -right-40 w-96 h-96 bg-[#D8331F]/10 rounded-full blur-3xl pointer-events-none" />
+      <div className="absolute top-1/2 -left-40 w-96 h-96 bg-[#101B3D]/10 rounded-full blur-3xl pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
@@ -38,10 +36,10 @@ export default function HeroSection() {
               initial={{ opacity: 0, y: 15 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5 }}
-              className="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-blue-50 border border-blue-200/80 shadow-xs"
+              className="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-red-50 border border-red-200/80 shadow-xs"
             >
-              <span className="w-2.5 h-2.5 rounded-full bg-blue-600 animate-pulse" />
-              <span className="text-blue-900 font-mono text-xs font-bold tracking-wider uppercase">
+              <span className="w-2.5 h-2.5 rounded-full bg-[#D8331F] animate-pulse" />
+              <span className="text-[#D8331F] font-mono text-xs font-bold tracking-wider uppercase">
                 DIGITAL SOLUTIONS FOR COURIER FRANCHISES
               </span>
             </motion.div>
@@ -54,7 +52,7 @@ export default function HeroSection() {
               className="text-3xl sm:text-4xl lg:text-5xl xl:text-[54px] font-extrabold text-slate-950 tracking-tight leading-[1.12]"
             >
               Simplify Your Courier Operations with{" "}
-              <span className="bg-gradient-to-r from-red-500 via-red-600 to-[#D8331F] bg-clip-text ">
+              <span className="text-[#D8331F]">
                 Smart Technology
               </span>
             </motion.h1>
@@ -74,12 +72,12 @@ export default function HeroSection() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.3 }}
-              className="p-5 sm:p-6 rounded-2xl bg-white/90 backdrop-blur-md border border-blue-100 shadow-[0_10px_30px_rgba(37,99,235,0.06)] relative overflow-hidden"
+              className="p-5 sm:p-6 rounded-2xl bg-white/90 backdrop-blur-md border border-red-100 shadow-[0_10px_30px_rgba(216,51,31,0.06)] relative overflow-hidden"
             >
-              <div className="absolute top-0 left-0 w-1.5 h-full bg-gradient-to-b from-blue-600 to-[#D8331F]" />
+              <div className="absolute top-0 left-0 w-1.5 h-full bg-gradient-to-b from-[#D8331F] to-[#101B3D]" />
               <div className="flex items-start gap-3.5">
-                <div className="w-10 h-10 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center shrink-0 border border-blue-100 shadow-xs">
-                  <Sparkles className="w-5 h-5 text-blue-600" />
+                <div className="w-10 h-10 rounded-xl bg-red-50 text-[#D8331F] flex items-center justify-center shrink-0 border border-red-100 shadow-xs">
+                  <Sparkles className="w-5 h-5 text-[#D8331F]" />
                 </div>
                 <div>
                   <h3 className="text-slate-950 font-extrabold text-base sm:text-lg tracking-tight">
@@ -102,30 +100,10 @@ export default function HeroSection() {
               <a
                 href="#solutions"
                 id="hero-explore-btn"
-                className="inline-flex items-center gap-2.5 px-6 sm:px-8 py-3.5 rounded-full text-white font-extrabold text-sm shadow-[0_10px_25px_rgba(37,99,235,0.35)] bg-[#D8331F] hover:scale-[1.02] active:scale-[0.98] transition-all duration-200"
+                className="inline-flex items-center gap-2.5 px-6 sm:px-8 py-3.5 rounded-full text-white font-extrabold text-sm shadow-[0_10px_25px_rgba(216,51,31,0.3)] bg-[#D8331F] hover:bg-[#b82a19] hover:scale-[1.02] active:scale-[0.98] transition-all duration-200"
               >
                 <span>Explore Platform</span>
                 <ArrowRight className="w-4 h-4" />
-              </a>
-
-              <a
-                href={PLAY_STORE_URL}
-                target="_blank"
-                rel="noopener noreferrer"
-                id="hero-playstore-btn"
-                className="inline-flex items-center gap-2.5 px-5 py-3 rounded-full bg-slate-950 hover:bg-slate-900 border border-slate-800 text-white font-bold text-sm shadow-md hover:scale-[1.02] active:scale-[0.98] transition-all duration-200 group"
-              >
-                <GooglePlayIcon className="w-5 h-5 shrink-0 transition-transform group-hover:scale-110" />
-                <div className="flex flex-col text-left leading-none">
-                  <span className="text-[8px] text-slate-400 uppercase font-mono tracking-wider font-semibold">
-                    GET IT ON
-                  </span>
-                  <span className="text-xs font-extrabold text-white">Google Play</span>
-                </div>
-                <span className="flex h-2 w-2 relative ml-1">
-                  <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
-                  <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
-                </span>
               </a>
 
               <a
@@ -183,7 +161,7 @@ export default function HeroSection() {
                     <span className="truncate max-w-[200px]">https://hub.aishyp.com/franchise-ops</span>
                   </div>
                   <div className="flex items-center gap-2 text-[10px] text-slate-400 font-mono">
-                    <span className="px-2 py-0.5 rounded bg-blue-900/60 text-blue-300 font-bold border border-blue-700/50">
+                    <span className="px-2 py-0.5 rounded bg-red-950/80 text-[#FF8A6E] font-bold border border-[#D8331F]/40">
                       FRANCHISE OS
                     </span>
                   </div>
@@ -195,7 +173,7 @@ export default function HeroSection() {
                   {/* Top Bar inside app */}
                   <div className="flex items-center justify-between pb-2 border-b border-slate-200">
                     <div className="flex items-center gap-2">
-                      <div className="w-7 h-7 rounded-lg bg-blue-600 text-white flex items-center justify-center font-black text-xs">
+                      <div className="w-7 h-7 rounded-lg bg-[#D8331F] text-white flex items-center justify-center font-black text-xs">
                         AS
                       </div>
                       <div>
@@ -225,8 +203,8 @@ export default function HeroSection() {
                     </div>
                     <div className="p-2 rounded-xl bg-white border border-slate-200 shadow-2xs">
                       <div className="text-[9px] text-slate-500 font-semibold">Dockets Scanned</div>
-                      <div className="text-xs sm:text-sm font-extrabold text-blue-600 mt-0.5">280</div>
-                      <div className="text-[8px] text-blue-600 font-bold mt-0.5">99.1% verified</div>
+                      <div className="text-xs sm:text-sm font-extrabold text-[#D8331F] mt-0.5">280</div>
+                      <div className="text-[8px] text-[#D8331F] font-bold mt-0.5">99.1% verified</div>
                     </div>
                     <div className="p-2 rounded-xl bg-white border border-slate-200 shadow-2xs">
                       <div className="text-[9px] text-slate-500 font-semibold">Manifest Ready</div>
@@ -239,7 +217,7 @@ export default function HeroSection() {
                   <div className="rounded-xl bg-white border border-slate-200 shadow-2xs overflow-hidden">
                     <div className="px-3 py-1.5 bg-slate-50 border-b border-slate-200 flex items-center justify-between text-[10px] font-bold text-slate-700">
                       <span>Live Consignment Registry</span>
-                      <span className="text-[9px] text-blue-600 font-mono">Auto-Updating</span>
+                      <span className="text-[9px] text-[#D8331F] font-mono">Auto-Updating</span>
                     </div>
                     <div className="divide-y divide-slate-100 text-[9px]">
                       <div className="px-3 py-1.5 flex items-center justify-between hover:bg-slate-50/80 transition-colors">
@@ -258,13 +236,13 @@ export default function HeroSection() {
                       </div>
                       <div className="px-3 py-1.5 flex items-center justify-between hover:bg-slate-50/80 transition-colors">
                         <div className="flex items-center gap-2">
-                          <span className="w-1.5 h-1.5 rounded-full bg-blue-500" />
+                          <span className="w-1.5 h-1.5 rounded-full bg-[#D8331F]" />
                           <span className="font-mono font-bold text-slate-800">AWB-BLU-440192</span>
                           <span className="text-slate-400">|</span>
                           <span className="text-slate-600 font-medium">BOM → BLR (Air Cargo)</span>
                         </div>
                         <div className="flex items-center gap-2">
-                          <span className="px-1.5 py-0.5 rounded bg-blue-50 text-blue-700 font-bold text-[8px] border border-blue-200">
+                          <span className="px-1.5 py-0.5 rounded bg-red-50 text-[#D8331F] font-bold text-[8px] border border-red-200">
                             Manifested
                           </span>
                           <span className="text-slate-400 font-mono">4.5 kg</span>
@@ -290,7 +268,7 @@ export default function HeroSection() {
                   {/* Bottom bar indicator */}
                   <div className="flex items-center justify-between text-[9px] text-slate-500 pt-1">
                     <span className="flex items-center gap-1">
-                      <Laptop className="w-3 h-3 text-blue-600" /> Central Franchise Web Terminal
+                      <Laptop className="w-3 h-3 text-[#D8331F]" /> Central Franchise Web Terminal
                     </span>
                     <span className="font-mono text-[8px] text-slate-400">
                       Demonstration UI — Illustrative Workflow
@@ -385,21 +363,11 @@ export default function HeroSection() {
 
                     <button
                       onClick={() => setScannedAwbs((prev) => prev + 1)}
-                      className="w-full py-1.5 bg-blue-600 hover:bg-blue-500 text-white rounded-lg font-bold text-[9px] text-center shadow-md active:scale-95 transition-all flex items-center justify-center gap-1"
+                      className="w-full py-1.5 bg-[#D8331F] hover:bg-[#b82a19] text-white rounded-lg font-bold text-[9px] text-center shadow-md active:scale-95 transition-all flex items-center justify-center gap-1"
                     >
                       <span>Confirm &amp; Sync to Dashboard</span>
                       <ArrowRight className="w-2.5 h-2.5" />
                     </button>
-
-                    <a
-                      href={PLAY_STORE_URL}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="w-full py-1 px-2 rounded-md bg-emerald-950/80 hover:bg-emerald-900 border border-emerald-500/30 text-emerald-300 font-bold text-[8px] flex items-center justify-center gap-1 transition-all"
-                    >
-                      <GooglePlayIcon className="w-3 h-3 shrink-0" />
-                      <span>Live on Google Play • Install App</span>
-                    </a>
                   </div>
 
                 </div>

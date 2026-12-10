@@ -3,7 +3,6 @@
 import React from "react";
 import HeroSection from "@/components/franchise/HeroSection";
 import SolutionsSection from "@/components/franchise/SolutionsSection";
-import AppIntegrationSection from "@/components/franchise/AppIntegrationSection";
 import WorkflowSection from "@/components/franchise/WorkflowSection";
 import FranchiseBenefitsSection from "@/components/franchise/FranchiseBenefitsSection";
 import ConnectedExperienceSection from "@/components/franchise/ConnectedExperienceSection";
@@ -37,10 +36,7 @@ export default function CourierFranchiseSolutionsPage() {
       {/* Section 2: Core Solutions (Web & Mobile) */}
       <SolutionsSection />
 
-      {/* Section 3: App Integration & Google Play Store Live Section */}
-      <AppIntegrationSection />
-
-      {/* Section 4: Operational Workflow */}
+      {/* Section 3: Operational Workflow */}
       <WorkflowSection />
 
       <FranchiseBenefitsSection />

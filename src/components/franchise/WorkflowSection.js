@@ -23,8 +23,8 @@ const WORKFLOW_STEPS = [
     description:
       "Receive or create shipment bookings through the supported Aishyp workflow.",
     icon: UserPlus,
-    color: "from-red-600 to-red-600",
-    bgPill: "bg-red-50 text-blue-700 border-blue-200",
+    color: "from-[#D8331F] to-[#b82a19]",
+    bgPill: "bg-red-50 text-[#D8331F] border-red-200",
     details: [
       "Counter walk-in customer entry",
       "Auto-fill repeat sender & receiver profiles",
@@ -43,8 +43,8 @@ const WORKFLOW_STEPS = [
     description:
       "Capture address details from an image and review the extracted information.",
     icon: Camera,
-    color: "from-indigo-600 to-violet-600",
-    bgPill: "bg-indigo-50 text-indigo-700 border-indigo-200",
+    color: "from-[#101B3D] to-slate-800",
+    bgPill: "bg-slate-100 text-[#101B3D] border-slate-200",
     details: [
       "Snap parcel shipping label with phone",
       "Instant OCR parses recipient name & street",
@@ -103,8 +103,8 @@ const WORKFLOW_STEPS = [
     description:
       "Organize pickup requests and coordinate assigned activities with the relevant team.",
     icon: Truck,
-    color: "from-blue-600 to-sky-600",
-    bgPill: "bg-sky-50 text-sky-700 border-sky-200",
+    color: "from-[#D8331F] to-rose-600",
+    bgPill: "bg-red-50 text-[#D8331F] border-red-200",
     details: [
       "Assign scheduled pickups to field riders",
       "Mobile rider app displays pickup route & stops",
@@ -151,8 +151,8 @@ export default function WorkflowSection() {
 
         {/* Header */}
         <div className="text-center max-w-3xl mx-auto space-y-4 mb-16">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-50 border border-blue-200 text-blue-700 text-xs font-bold font-mono tracking-wide uppercase">
-            <Sparkles className="w-3.5 h-3.5 text-blue-600" />
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-red-50 border border-red-200 text-[#D8331F] text-xs font-bold font-mono tracking-wide uppercase">
+            <Sparkles className="w-3.5 h-3.5 text-[#D8331F]" />
             <span>Operational Workflow</span>
           </div>
 
@@ -195,10 +195,10 @@ export default function WorkflowSection() {
                     {/* Circle Node */}
                     <div
                       className={`w-14 h-14 rounded-2xl flex items-center justify-center font-black text-sm transition-all duration-300 shadow-md ${isCurrent
-                          ? "bg-blue-600 text-white ring-4 ring-blue-100 scale-110"
+                          ? "bg-[#D8331F] text-white ring-4 ring-red-100 scale-110"
                           : isPassed
                             ? "bg-emerald-600 text-white"
-                            : "bg-white border-2 border-slate-300 text-slate-500 group-hover:border-blue-400 group-hover:text-blue-600"
+                            : "bg-white border-2 border-slate-300 text-slate-500 group-hover:border-[#D8331F]/60 group-hover:text-[#D8331F]"
                         }`}
                     >
                       {isPassed ? (
@@ -210,10 +210,10 @@ export default function WorkflowSection() {
 
                     {/* Step label */}
                     <div className="mt-3 space-y-0.5">
-                      <span className="font-mono text-[11px] font-extrabold text-blue-600 uppercase">
+                      <span className="font-mono text-[11px] font-extrabold text-[#D8331F] uppercase">
                         Step {s.step}
                       </span>
-                      <h4 className="text-xs font-bold text-slate-900 group-hover:text-blue-600 transition-colors leading-tight">
+                      <h4 className="text-xs font-bold text-slate-900 group-hover:text-[#D8331F] transition-colors leading-tight">
                         {s.title}
                       </h4>
                     </div>
@@ -237,7 +237,7 @@ export default function WorkflowSection() {
             {/* Step Explanation */}
             <div className="lg:col-span-7 space-y-4">
               <div className="flex items-center gap-3">
-                <span className="font-mono text-xs font-extrabold px-3 py-1 rounded-full bg-blue-100 text-blue-800">
+                <span className="font-mono text-xs font-extrabold px-3 py-1 rounded-full bg-[#101B3D] text-white">
                   STEP {currentStep.step} OF 06
                 </span>
                 <span className={`text-xs font-mono font-bold px-3 py-1 rounded-full border ${currentStep.bgPill}`}>
@@ -257,7 +257,7 @@ export default function WorkflowSection() {
               <div className="pt-2 space-y-2.5">
                 {currentStep.details.map((bullet, i) => (
                   <div key={i} className="flex items-center gap-2.5 text-sm font-medium text-slate-800">
-                    <CheckCircle2 className="w-4 h-4 text-blue-600 shrink-0" />
+                    <CheckCircle2 className="w-4 h-4 text-[#D8331F] shrink-0" />
                     <span>{bullet}</span>
                   </div>
                 ))}
@@ -277,7 +277,7 @@ export default function WorkflowSection() {
                   onClick={() =>
                     setActiveStepIndex((prev) => Math.min(WORKFLOW_STEPS.length - 1, prev + 1))
                   }
-                  className="px-4 py-2 cursor-pointer rounded-xl bg-blue-600 text-white text-xs font-bold hover:bg-blue-700 disabled:opacity-40 disabled:cursor-not-allowed transition-all shadow-xs flex items-center gap-1.5"
+                  className="px-4 py-2 cursor-pointer rounded-xl bg-[#D8331F] text-white text-xs font-bold hover:bg-[#b82a19] disabled:opacity-40 disabled:cursor-not-allowed transition-all shadow-xs flex items-center gap-1.5"
                 >
                   <span>Next Step</span>
                   <ArrowRight className="w-3.5 h-3.5" />
@@ -335,19 +335,19 @@ export default function WorkflowSection() {
 
         {/* ── MOBILE VERTICAL TIMELINE (Visible on mobile/tablet) ── */}
         <div className="lg:hidden space-y-6">
-          <div className="relative border-l-2 border-blue-200 ml-4 pl-6 space-y-8">
+          <div className="relative border-l-2 border-red-200 ml-4 pl-6 space-y-8">
             {WORKFLOW_STEPS.map((s, idx) => {
               const Icon = s.icon;
               return (
                 <div key={s.step} className="relative group">
                   {/* Dot */}
-                  <div className="absolute -left-[35px] top-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center font-bold text-xs shadow-md">
+                  <div className="absolute -left-[35px] top-0 w-8 h-8 rounded-full bg-[#D8331F] text-white flex items-center justify-center font-bold text-xs shadow-md">
                     {s.step}
                   </div>
 
                   <div className="bg-white p-5 rounded-2xl border border-slate-200 shadow-xs space-y-2">
                     <div className="flex items-center justify-between">
-                      <span className="font-mono text-xs font-bold text-blue-600 uppercase">
+                      <span className="font-mono text-xs font-bold text-[#D8331F] uppercase">
                         Step {s.step}
                       </span>
                       <Icon className="w-4 h-4 text-slate-400" />

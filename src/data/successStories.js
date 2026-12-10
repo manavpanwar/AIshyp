@@ -918,7 +918,7 @@ export const SUCCESS_STORIES = [
 
     // ── 1. CUSTOMER NAME & PROFILE ──
     // customerName: "Ananya Deshmukh",
-    // customerRole: "Chief Technology Officer",
+    // customerRole: "Chief Executive Officer",
     customerCompany: "Shypkart",
     customerLocation: "Pune, Jaipur & Pan-India Supplier Network",
     customerScale: "65 merchant fulfillment nodes, 25,000+ monthly orders",
@@ -954,7 +954,7 @@ export const SUCCESS_STORIES = [
       quote:
         "Building custom integrations with 10 different courier APIs would have taken our engineering team 9 months. With AI Shyp, we plugged into 14 carriers in less than a week. It is the backbone of our multi-vendor logistics.",
       author: "Ananya Deshmukh",
-      role: "Chief Technology Officer",
+      role: "Chief Executive Officer",
       company: "Shypkart",
       avatarText: "AD",
       verified: true,
@@ -1036,7 +1036,7 @@ export const SUCCESS_STORIES = [
     ],
     testimonial: {
       author: "Ananya Deshmukh",
-      role: "Chief Technology Officer",
+      role: "Chief Executive Officer",
       quote:
         "Building custom integrations with 10 different courier APIs would have taken our engineering team 9 months. With AI Shyp, we plugged into 14 carriers in less than a week. It is the backbone of our multi-vendor logistics.",
       avatarText: "AD",

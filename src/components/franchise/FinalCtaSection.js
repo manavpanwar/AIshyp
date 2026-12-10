@@ -8,14 +8,12 @@ import {
   Sparkles,
   CheckCircle2,
 } from "lucide-react";
-import GooglePlayIcon from "./GooglePlayIcon";
-import { PLAY_STORE_URL } from "./AppIntegrationSection";
 
 export default function FinalCtaSection() {
   return (
     <section className="py-20 lg:py-28 bg-white relative overflow-hidden">
       {/* Background radial gradient */}
-      <div className="absolute inset-0 bg-gradient-to-b from-transparent via-blue-50/40 to-[#F4F7FC] pointer-events-none" />
+      <div className="absolute inset-0 bg-gradient-to-b from-transparent via-red-50/40 to-[#FAFAFC] pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <motion.div
@@ -23,15 +21,15 @@ export default function FinalCtaSection() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="rounded-[36px] bg-gradient-to-br from-slate-950 via-slate-900 to-blue-950 text-white p-8 sm:p-12 lg:p-16 border border-slate-800 shadow-2xl relative overflow-hidden text-center max-w-5xl mx-auto"
+          className="rounded-[36px] bg-gradient-to-br from-slate-950 via-[#101B3D] to-slate-950 text-white p-8 sm:p-12 lg:p-16 border border-slate-800 border-t-4 border-t-[#D8331F] shadow-2xl relative overflow-hidden text-center max-w-5xl mx-auto"
         >
           {/* Ambient decorative glow */}
-          <div className="absolute top-0 right-0 w-80 h-80 bg-blue-500/15 rounded-full blur-3xl pointer-events-none" />
-          <div className="absolute bottom-0 left-0 w-80 h-80 bg-[#D8331F]/15 rounded-full blur-3xl pointer-events-none" />
+          <div className="absolute top-0 right-0 w-80 h-80 bg-[#D8331F]/20 rounded-full blur-3xl pointer-events-none" />
+          <div className="absolute bottom-0 left-0 w-80 h-80 bg-[#FF8A6E]/10 rounded-full blur-3xl pointer-events-none" />
 
           {/* Badge */}
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-blue-500/20 border border-blue-400/30 text-blue-300 text-xs font-mono font-bold uppercase tracking-wider mb-6">
-            <Sparkles className="w-3.5 h-3.5 text-blue-400" />
+          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#D8331F]/20 border border-[#D8331F]/40 text-[#FF8A6E] text-xs font-mono font-bold uppercase tracking-wider mb-6">
+            <Sparkles className="w-3.5 h-3.5 text-[#FF8A6E]" />
             <span>START WORKING SMARTER</span>
           </div>
 
@@ -50,31 +48,11 @@ export default function FinalCtaSection() {
             <Link
               href="/contact"
               id="cta-contact-btn"
-              className="inline-flex items-center gap-2.5 px-8 py-4 rounded-full bg-blue-600 hover:bg-blue-500 text-white font-extrabold text-sm shadow-[0_10px_25px_rgba(37,99,235,0.45)] hover:scale-105 active:scale-95 transition-all duration-200"
+              className="inline-flex items-center gap-2.5 px-8 py-4 rounded-full bg-[#D8331F] hover:bg-[#b82a19] text-white font-extrabold text-sm shadow-[0_10px_25px_rgba(216,51,31,0.4)] hover:scale-105 active:scale-95 transition-all duration-200"
             >
               <span>Contact Aishyp</span>
               <ArrowRight className="w-4 h-4" />
             </Link>
-
-            <a
-              href={PLAY_STORE_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              id="cta-playstore-btn"
-              className="inline-flex items-center gap-3 px-6 py-3.5 rounded-full bg-black/90 hover:bg-black border border-slate-700 hover:border-emerald-500 text-white font-bold text-sm shadow-xl hover:scale-105 active:scale-95 transition-all duration-200 group"
-            >
-              <GooglePlayIcon className="w-5 h-5 shrink-0 transition-transform group-hover:scale-110" />
-              <div className="text-left leading-none">
-                <div className="text-[9px] uppercase font-mono text-slate-400 font-semibold mb-0.5">
-                  AVAILABLE ON
-                </div>
-                <div className="text-xs font-extrabold text-white">Google Play Store</div>
-              </div>
-              <span className="flex h-2 w-2 relative ml-1">
-                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
-                <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
-              </span>
-            </a>
 
             <Link
               href="/account-create"

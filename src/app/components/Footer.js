@@ -47,15 +47,15 @@ export default function Footer() {
   const links = {
     Company: [
       { label: "About Us", href: "/about" },
-      { label: "Culture & Careers", href: "/culture" },
       { label: "Success Stories", href: "/success-stories" },
-      { label: "Case Studies", href: "/case-studies" },
       { label: "Logistics Blog", href: "/blog" },
       { label: "Shipping Encyclopedia", href: "/encyclopedia" },
       { label: "Contact Us", href: "/contact" },
     ],
     Solutions: [
       { label: "Courier Franchise Solutions", href: "/courier-franchise-solutions" },
+      { label: "Android Mobile App", href: "/mobile-app" },
+      { label: "White-Label Branding Kit", href: "/white-label-branding" },
       { label: "White Label Portal India", href: "/solutions/white-label-logistics-portal-india" },
       { label: "Courier Aggregation Software", href: "/solutions/courier-aggregation-software-india" },
       { label: "Multi-Tenant Shipping SaaS", href: "/solutions/multi-tenant-shipping-saas" },

@@ -21,7 +21,7 @@ const BENEFITS = [
     description:
       "Accelerate walk-in bookings with pre-populated customer records, instant rate comparisons across carriers, and rapid single-click label printing.",
     icon: Zap,
-    color: "from-blue-600 to-indigo-600",
+    color: "from-[#D8331F] to-[#b82a19]",
     pill: "Fast Counter Booking",
   },
   {
@@ -29,7 +29,7 @@ const BENEFITS = [
     description:
       "Cut down double entries and typing errors with computer vision address parsing that extracts names, addresses, and pincodes directly from photos.",
     icon: FileSpreadsheet,
-    color: "from-indigo-600 to-violet-600",
+    color: "from-[#101B3D] to-slate-800",
     pill: "Zero Typo Risk",
   },
   {
@@ -53,7 +53,7 @@ const BENEFITS = [
     description:
       "Store all consignments, proof of deliveries, customer details, and carrier manifests in an instantly searchable, cloud-backed digital archive.",
     icon: FolderArchive,
-    color: "from-cyan-600 to-blue-600",
+    color: "from-[#101B3D] to-slate-800",
     pill: "Instant Audit & Search",
   },
   {
@@ -61,7 +61,7 @@ const BENEFITS = [
     description:
       "Bridge your counter desk computers with field rider smartphones in real time, so every scan, pickup, and dispatch update is instantly synchronized.",
     icon: Smartphone,
-    color: "from-rose-600 to-red-600",
+    color: "from-[#D8331F] to-rose-600",
     pill: "Real-Time Cloud Sync",
   },
 ];
@@ -76,8 +76,8 @@ export default function KeyBenefitsSection() {
         
         {/* Header */}
         <div className="text-center max-w-3xl mx-auto space-y-4 mb-16">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-50 border border-blue-200 text-blue-700 text-xs font-bold font-mono tracking-wide uppercase">
-            <Sparkles className="w-3.5 h-3.5 text-blue-600" />
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-red-50 border border-red-200 text-[#D8331F] text-xs font-bold font-mono tracking-wide uppercase">
+            <Sparkles className="w-3.5 h-3.5 text-[#D8331F]" />
             <span>Proven Operational Value</span>
           </div>
 
@@ -102,7 +102,7 @@ export default function KeyBenefitsSection() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: idx * 0.1 }}
-                className="p-7 rounded-3xl bg-white border border-slate-200/90 shadow-sm hover:shadow-xl hover:border-blue-300 transition-all duration-300 flex flex-col justify-between group hover:-translate-y-1"
+                className="p-7 rounded-3xl bg-white border border-slate-200/90 shadow-sm hover:shadow-xl hover:border-[#D8331F]/40 transition-all duration-300 flex flex-col justify-between group hover:-translate-y-1"
               >
                 <div className="space-y-4">
                   <div className="flex items-center justify-between">
@@ -125,7 +125,7 @@ export default function KeyBenefitsSection() {
                   </p>
                 </div>
 
-                <div className="pt-6 mt-4 border-t border-slate-100 flex items-center gap-2 text-xs font-bold text-blue-600">
+                <div className="pt-6 mt-4 border-t border-slate-100 flex items-center gap-2 text-xs font-bold text-[#D8331F]">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
                   <span>Ready for Courier Franchises</span>
                 </div>

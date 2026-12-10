@@ -9,11 +9,8 @@ import {
   Smartphone,
   Layers,
   Sparkles,
-  BookOpen,
   FileText,
-  PhoneCall,
-  Building2,
-  HeartHandshake,
+  Megaphone,
 } from "lucide-react";
 
 export default function Header() {
@@ -23,12 +20,9 @@ export default function Header() {
   const [mobileIntegrationOpen, setMobileIntegrationOpen] = useState(false);
   const [resourcesDropdownOpen, setResourcesDropdownOpen] = useState(false);
   const [mobileResourcesOpen, setMobileResourcesOpen] = useState(false);
-  const [contactDropdownOpen, setContactDropdownOpen] = useState(false);
-  const [mobileContactOpen, setMobileContactOpen] = useState(false);
   const pathname = usePathname();
   const dropdownTimeoutRef = useRef(null);
   const resourcesTimeoutRef = useRef(null);
-  const contactTimeoutRef = useRef(null);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -47,7 +41,6 @@ export default function Header() {
     return () => {
       if (dropdownTimeoutRef.current) clearTimeout(dropdownTimeoutRef.current);
       if (resourcesTimeoutRef.current) clearTimeout(resourcesTimeoutRef.current);
-      if (contactTimeoutRef.current) clearTimeout(contactTimeoutRef.current);
     };
   }, []);
 
@@ -58,20 +51,16 @@ export default function Header() {
         setMenuOpen(false);
         setMobileIntegrationOpen(false);
         setMobileResourcesOpen(false);
-        setMobileContactOpen(false);
         setResourcesDropdownOpen(false);
         setIntegrationDropdownOpen(false);
-        setContactDropdownOpen(false);
       }
     };
     if (mediaQuery.matches) {
       setMenuOpen(false);
       setMobileIntegrationOpen(false);
       setMobileResourcesOpen(false);
-      setMobileContactOpen(false);
       setResourcesDropdownOpen(false);
       setIntegrationDropdownOpen(false);
-      setContactDropdownOpen(false);
     }
     mediaQuery.addEventListener("change", closeMenuOnDesktop);
     return () => mediaQuery.removeEventListener("change", closeMenuOnDesktop);
@@ -99,41 +88,20 @@ export default function Header() {
     }, 150);
   };
 
-  const handleMouseEnterContact = () => {
-    if (contactTimeoutRef.current) clearTimeout(contactTimeoutRef.current);
-    setContactDropdownOpen(true);
-  };
-
-  const handleMouseLeaveContact = () => {
-    contactTimeoutRef.current = setTimeout(() => {
-      setContactDropdownOpen(false);
-    }, 150);
-  };
-
   const isIntegrationActive =
     pathname === "/integration" ||
     pathname?.startsWith("/integration") ||
     pathname === "/courier-franchise-solutions" ||
     pathname?.startsWith("/courier-franchise-solutions") ||
+    pathname === "/mobile-app" ||
+    pathname?.startsWith("/mobile-app") ||
     pathname === "/app-integration";
 
   const isResourcesActive =
     pathname === "/success-stories" ||
     pathname?.startsWith("/success-stories") ||
-    pathname === "/case-studies" ||
-    pathname?.startsWith("/case-studies");
-
-  const isContactActive =
-    pathname === "/contact" ||
-    pathname?.startsWith("/contact") ||
-    pathname === "/about" ||
-    pathname?.startsWith("/about") ||
-    pathname === "/culture" ||
-    pathname?.startsWith("/culture") ||
-    pathname === "/culture-at-aishyp" ||
-    pathname?.startsWith("/culture-at-aishyp") ||
-    pathname === "/careers" ||
-    pathname?.startsWith("/careers");
+    pathname === "/white-label-branding" ||
+    pathname?.startsWith("/white-label-branding");
 
   return (
     <>
@@ -164,7 +132,7 @@ export default function Header() {
           </Link>
 
           {/* Center: Desktop Nav Links with Active Route Highlight & Dropdown */}
-          <nav className="hidden md:flex items-center gap-8">
+          <nav className="hidden md:flex items-center gap-5 lg:gap-7">
             {/* Home */}
             <Link
               href="/"
@@ -238,7 +206,7 @@ export default function Header() {
                     </div>
                   </Link>
 
-                  {/* Sublink 2: Courier Franchise App Integration */}
+                  {/* Sublink 2: Courier Franchise Solutions */}
                   <Link
                     href="/courier-franchise-solutions"
                     id="header-app-integration-sublink"
@@ -246,17 +214,37 @@ export default function Header() {
                     className="flex items-start gap-3 p-3 rounded-xl hover:bg-blue-50/70 transition-colors group text-left border border-transparent hover:border-blue-100"
                   >
                     <div className="w-9 h-9 rounded-lg bg-blue-50 text-blue-600 flex items-center justify-center shrink-0 border border-blue-100 group-hover:scale-105 transition-transform">
-                      <Smartphone className="w-4 h-4" />
+                      <Layers className="w-4 h-4" />
                     </div>
                     <div>
                       <div className="text-xs font-extrabold text-slate-900 group-hover:text-blue-600 transition-colors flex items-center gap-1.5">
-                        <span>App Integration &amp; Franchise Solutions</span>
-                        <span className="px-1.5 py-0.2 rounded bg-blue-100 text-blue-700 text-[9px] font-mono font-bold">
-                          NEW
+                        <span>Courier Franchise Solutions</span>
+                      </div>
+                      <div className="text-[11px] text-slate-500 font-normal leading-snug mt-0.5">
+                        Franchise booking counters, manifesting &amp; field dispatch workflows.
+                      </div>
+                    </div>
+                  </Link>
+
+                  {/* Sublink 3: Android Mobile App */}
+                  <Link
+                    href="/mobile-app"
+                    id="header-mobile-app-sublink"
+                    onClick={() => setIntegrationDropdownOpen(false)}
+                    className="flex items-start gap-3 p-3 rounded-xl hover:bg-emerald-50/70 transition-colors group text-left border border-transparent hover:border-emerald-100"
+                  >
+                    <div className="w-9 h-9 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0 border border-emerald-100 group-hover:scale-105 transition-transform">
+                      <Smartphone className="w-4 h-4" />
+                    </div>
+                    <div>
+                      <div className="text-xs font-extrabold text-slate-900 group-hover:text-emerald-600 transition-colors flex items-center gap-1.5">
+                        <span>Android App (Google Play)</span>
+                        <span className="px-1.5 py-0.2 rounded bg-emerald-100 text-emerald-700 text-[9px] font-mono font-bold">
+                          PLAY
                         </span>
                       </div>
                       <div className="text-[11px] text-slate-500 font-normal leading-snug mt-0.5">
-                        Connected web &amp; mobile apps for docket scanning &amp; bookings.
+                        Official companion app with camera barcode scanner &amp; pickup runner.
                       </div>
                     </div>
                   </Link>
@@ -328,21 +316,24 @@ export default function Header() {
                     </div>
                   </Link>
 
-                  {/* Resource 2: Case Studies */}
+                  {/* Resource 3: White-Label Branding */}
                   <Link
-                    href="/case-studies"
+                    href="/white-label-branding"
                     onClick={() => setResourcesDropdownOpen(false)}
-                    className="flex items-start gap-3 p-2.5 rounded-xl hover:bg-slate-50 transition-colors group text-left"
+                    className="flex items-start gap-3 p-2.5 rounded-xl hover:bg-amber-50/70 transition-colors group text-left"
                   >
-                    <div className="w-8 h-8 rounded-lg bg-blue-50 text-blue-600 flex items-center justify-center shrink-0 border border-blue-100 group-hover:scale-105 transition-transform">
-                      <BookOpen className="w-4 h-4" />
+                    <div className="w-8 h-8 rounded-lg bg-amber-50 text-amber-600 flex items-center justify-center shrink-0 border border-amber-100 group-hover:scale-105 transition-transform">
+                      <Megaphone className="w-4 h-4" />
                     </div>
                     <div>
-                      <div className="text-xs font-extrabold text-slate-900 group-hover:text-blue-600 transition-colors flex items-center gap-1.5">
-                        <span>Case Studies</span>
+                      <div className="text-xs font-extrabold text-slate-900 group-hover:text-amber-600 transition-colors flex items-center gap-1.5">
+                        <span>White-Label Branding</span>
+                        <span className="px-1.5 py-0.2 rounded bg-amber-100 text-amber-800 text-[9px] font-mono font-bold">
+                          KIT
+                        </span>
                       </div>
                       <div className="text-[11px] text-slate-500 font-normal leading-snug mt-0.5">
-                        Detailed logistics blueprints for rates, COD, and tracking.
+                        Packaging, fleet wraps, marketing collateral &amp; playbooks.
                       </div>
                     </div>
                   </Link>
@@ -361,102 +352,25 @@ export default function Header() {
               Blog
             </Link>
 
-
-            {/* Contact Us with Sublink Dropdown */}
-            <div
-              className="relative"
-              onMouseEnter={handleMouseEnterContact}
-              onMouseLeave={handleMouseLeaveContact}
+            <Link
+              href="/about"
+              className={`text-sm font-sans transition-all duration-200 whitespace-nowrap relative ${pathname === "/about" || pathname?.startsWith("/about")
+                ? "text-[#D8331F] font-extrabold after:content-[''] after:absolute after:-bottom-1.5 after:left-0 after:w-full after:h-[2.5px] after:bg-[#D8331F] after:rounded-full"
+                : "text-slate-700 hover:text-[#D8331F] font-semibold"
+                }`}
             >
-              <button
-                type="button"
-                onClick={() => setContactDropdownOpen((prev) => !prev)}
-                className={`text-sm font-sans flex items-center gap-1 transition-all duration-200 whitespace-nowrap relative cursor-pointer ${isContactActive
-                  ? "text-[#D8331F] font-extrabold after:content-[''] after:absolute after:-bottom-1.5 after:left-0 after:w-full after:h-[2.5px] after:bg-[#D8331F] after:rounded-full"
-                  : "text-slate-700 hover:text-[#D8331F] font-semibold"
-                  }`}
-                aria-expanded={contactDropdownOpen}
-                aria-haspopup="true"
-              >
-                <span>Contact Us</span>
-                <ChevronDown
-                  className={`w-3.5 h-3.5 transition-transform duration-200 ${contactDropdownOpen ? "rotate-180 text-[#D8331F]" : ""
-                    }`}
-                />
-              </button>
+              About Us
+            </Link>
 
-              {/* Desktop Contact Us Sublinks Dropdown */}
-              <div
-                className={`absolute top-full left-1/2 -translate-x-1/2 pt-3 w-88 transition-all duration-200 z-50 ${contactDropdownOpen
-                  ? "opacity-100 translate-y-0 pointer-events-auto"
-                  : "opacity-0 -translate-y-2 pointer-events-none"
-                  }`}
-              >
-                <div className="bg-white/95 backdrop-blur-xl rounded-2xl border border-slate-200 shadow-[0_12px_36px_rgba(15,23,42,0.12)] p-2 space-y-1">
-
-                  {/* Sublink 1: Contact Us */}
-                  <Link
-                    href="/contact"
-                    onClick={() => setContactDropdownOpen(false)}
-                    className="flex items-start gap-3 p-2.5 rounded-xl hover:bg-red-50/60 transition-colors group text-left"
-                  >
-                    <div className="w-8 h-8 rounded-lg bg-red-50 text-[#D8331F] flex items-center justify-center shrink-0 border border-red-100 group-hover:scale-105 transition-transform">
-                      <PhoneCall className="w-4 h-4" />
-                    </div>
-                    <div>
-                      <div className="text-xs font-extrabold text-slate-900 group-hover:text-[#D8331F] transition-colors flex items-center gap-1.5">
-                        <span>Contact Us</span>
-                      </div>
-                      <div className="text-[11px] text-slate-500 font-normal leading-snug mt-0.5">
-                        Direct phone, email, franchise demos &amp; support squad.
-                      </div>
-                    </div>
-                  </Link>
-
-                  {/* Sublink 2: About Us */}
-                  <Link
-                    href="/about"
-                    onClick={() => setContactDropdownOpen(false)}
-                    className="flex items-start gap-3 p-2.5 rounded-xl hover:bg-blue-50/60 transition-colors group text-left"
-                  >
-                    <div className="w-8 h-8 rounded-lg bg-blue-50 text-blue-600 flex items-center justify-center shrink-0 border border-blue-100 group-hover:scale-105 transition-transform">
-                      <Building2 className="w-4 h-4" />
-                    </div>
-                    <div>
-                      <div className="text-xs font-extrabold text-slate-900 group-hover:text-blue-600 transition-colors flex items-center gap-1.5">
-                        <span>About Us</span>
-                      </div>
-                      <div className="text-[11px] text-slate-500 font-normal leading-snug mt-0.5">
-                        Our white-label vision, narrative milestones &amp; core team.
-                      </div>
-                    </div>
-                  </Link>
-
-                  {/* Sublink 3: Culture @ AIshyp */}
-                  <Link
-                    href="/culture"
-                    onClick={() => setContactDropdownOpen(false)}
-                    className="flex items-start gap-3 p-2.5 rounded-xl hover:bg-emerald-50/60 transition-colors group text-left"
-                  >
-                    <div className="w-8 h-8 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0 border border-emerald-100 group-hover:scale-105 transition-transform">
-                      <HeartHandshake className="w-4 h-4" />
-                    </div>
-                    <div>
-                      <div className="text-xs font-extrabold text-slate-900 group-hover:text-emerald-600 transition-colors flex items-center gap-1.5">
-                        <span>Culture @ AIshyp</span>
-                        <span className="px-1.5 py-0.2 rounded bg-emerald-100 text-emerald-700 text-[9px] font-mono font-bold">
-                          LIFE
-                        </span>
-                      </div>
-                      <div className="text-[11px] text-slate-500 font-normal leading-snug mt-0.5">
-                        Life at AIshyp, team celebrations, values &amp; office moments.
-                      </div>
-                    </div>
-                  </Link>
-
-                </div>
-              </div>
-            </div>
+            <Link
+              href="/contact"
+              className={`text-sm font-sans transition-all duration-200 whitespace-nowrap relative ${pathname === "/contact" || pathname?.startsWith("/contact")
+                ? "text-[#D8331F] font-extrabold after:content-[''] after:absolute after:-bottom-1.5 after:left-0 after:w-full after:h-[2.5px] after:bg-[#D8331F] after:rounded-full"
+                : "text-slate-700 hover:text-[#D8331F] font-semibold"
+                }`}
+            >
+              Contact Us
+            </Link>
           </nav>
 
           {/* Right: Glossy Orange Pill "Launch Platform" Button */}
@@ -564,16 +478,31 @@ export default function Header() {
               className="flex items-center gap-2.5 p-2 rounded-lg bg-blue-50/70 border border-blue-100 text-xs font-bold text-blue-900"
             >
               <div className="w-7 h-7 rounded-md bg-blue-600 text-white flex items-center justify-center shrink-0">
+                <Layers className="w-3.5 h-3.5" />
+              </div>
+              <div>
+                <div>Courier Franchise Solutions</div>
+                <div className="text-[10px] text-blue-700 font-normal">Counter workflows &amp; manifests</div>
+              </div>
+            </Link>
+
+            <Link
+              href="/mobile-app"
+              id="mobile-playstore-app-sublink"
+              onClick={() => setMenuOpen(false)}
+              className="flex items-center gap-2.5 p-2 rounded-lg bg-emerald-50/70 border border-emerald-100 text-xs font-bold text-emerald-900"
+            >
+              <div className="w-7 h-7 rounded-md bg-emerald-600 text-white flex items-center justify-center shrink-0">
                 <Smartphone className="w-3.5 h-3.5" />
               </div>
               <div>
                 <div className="flex items-center gap-1.5">
-                  <span>App Integration (Franchise)</span>
-                  <span className="px-1.5 py-0.2 rounded bg-blue-200 text-blue-800 text-[8px] font-mono font-bold">
-                    NEW
+                  <span>Android App (Google Play)</span>
+                  <span className="px-1.5 py-0.2 rounded bg-emerald-200 text-emerald-800 text-[8px] font-mono font-bold">
+                    PLAY
                   </span>
                 </div>
-                <div className="text-[10px] text-blue-700 font-normal">Web &amp; mobile docket scanning</div>
+                <div className="text-[10px] text-emerald-700 font-normal">Camera docket scan &amp; pickups</div>
               </div>
             </Link>
           </div>
@@ -632,20 +561,6 @@ export default function Header() {
             </Link>
 
             <Link
-              href="/case-studies"
-              onClick={() => setMenuOpen(false)}
-              className="flex items-center gap-2.5 p-2 rounded-lg hover:bg-slate-50 text-xs font-bold text-slate-800"
-            >
-              <div className="w-7 h-7 rounded-md bg-blue-50 text-blue-600 flex items-center justify-center shrink-0">
-                <BookOpen className="w-3.5 h-3.5" />
-              </div>
-              <div>
-                <div>Case Studies</div>
-                <div className="text-[10px] text-slate-500 font-normal">Technical logistics playbooks</div>
-              </div>
-            </Link>
-
-            <Link
               href="/blog"
               onClick={() => setMenuOpen(false)}
               className="flex items-center gap-2.5 p-2 rounded-lg hover:bg-slate-50 text-xs font-bold text-slate-800"
@@ -656,6 +571,25 @@ export default function Header() {
               <div>
                 <div>Logistics Blog</div>
                 <div className="text-[10px] text-slate-500 font-normal">Actionable shipping guides</div>
+              </div>
+            </Link>
+
+            <Link
+              href="/white-label-branding"
+              onClick={() => setMenuOpen(false)}
+              className="flex items-center gap-2.5 p-2 rounded-lg hover:bg-amber-50/70 text-xs font-bold text-slate-800"
+            >
+              <div className="w-7 h-7 rounded-md bg-amber-50 text-amber-600 flex items-center justify-center shrink-0">
+                <Megaphone className="w-3.5 h-3.5" />
+              </div>
+              <div>
+                <div className="flex items-center gap-1.5">
+                  <span>White-Label Branding</span>
+                  <span className="px-1.5 py-0.2 rounded bg-amber-100 text-amber-800 text-[8px] font-mono font-bold">
+                    KIT
+                  </span>
+                </div>
+                <div className="text-[10px] text-slate-500 font-normal">Collateral, fleet wraps &amp; playbooks</div>
               </div>
             </Link>
 
@@ -675,75 +609,29 @@ export default function Header() {
           Blog
         </Link>
 
-        {/* Contact Us with Collapsible Sublinks on Mobile */}
-        <div className="border-b border-slate-100 py-1">
-          <button
-            type="button"
-            onClick={() => setMobileContactOpen((prev) => !prev)}
-            className="w-full flex items-center justify-between text-base font-sans font-semibold text-slate-700 hover:text-slate-900 py-2 cursor-pointer"
-          >
-            <span className={isContactActive ? "text-[#D8331F] font-extrabold" : ""}>
-              Contact Us
-            </span>
-            <ChevronDown
-              className={`w-4 h-4 transition-transform duration-200 ${mobileContactOpen ? "rotate-180 text-[#D8331F]" : "text-slate-400"
-                }`}
-            />
-          </button>
+        {/* About Us */}
+        <Link
+          href="/about"
+          onClick={() => setMenuOpen(false)}
+          className={`text-base font-sans transition-colors ${pathname === "/about" || pathname?.startsWith("/about")
+            ? "text-[#D8331F] font-extrabold bg-red-50 px-3.5 py-2 rounded-xl border border-red-200/80"
+            : "text-slate-700 hover:text-slate-900 font-semibold py-2 border-b border-slate-100"
+            }`}
+        >
+          About Us
+        </Link>
 
-          {/* Sublinks Container */}
-          <div
-            className={`space-y-2 pl-3 pt-1 pb-2 transition-all duration-200 ${mobileContactOpen ? "block" : "hidden"
-              }`}
-          >
-            <Link
-              href="/contact"
-              onClick={() => setMenuOpen(false)}
-              className="flex items-center gap-2.5 p-2 rounded-lg hover:bg-slate-50 text-xs font-bold text-slate-800"
-            >
-              <div className="w-7 h-7 rounded-md bg-red-50 text-[#D8331F] flex items-center justify-center shrink-0">
-                <PhoneCall className="w-3.5 h-3.5" />
-              </div>
-              <div>
-                <div>Contact Us</div>
-                <div className="text-[10px] text-slate-500 font-normal">Direct phone, email &amp; support</div>
-              </div>
-            </Link>
-
-            <Link
-              href="/about"
-              onClick={() => setMenuOpen(false)}
-              className="flex items-center gap-2.5 p-2 rounded-lg hover:bg-slate-50 text-xs font-bold text-slate-800"
-            >
-              <div className="w-7 h-7 rounded-md bg-blue-50 text-blue-600 flex items-center justify-center shrink-0">
-                <Building2 className="w-3.5 h-3.5" />
-              </div>
-              <div>
-                <div>About Us</div>
-                <div className="text-[10px] text-slate-500 font-normal">Our vision, milestones &amp; team</div>
-              </div>
-            </Link>
-
-            <Link
-              href="/culture"
-              onClick={() => setMenuOpen(false)}
-              className="flex items-center gap-2.5 p-2 rounded-lg hover:bg-emerald-50/60 text-xs font-bold text-slate-800"
-            >
-              <div className="w-7 h-7 rounded-md bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0">
-                <HeartHandshake className="w-3.5 h-3.5" />
-              </div>
-              <div>
-                <div className="flex items-center gap-1.5">
-                  <span>Culture @ AIshyp</span>
-                  <span className="px-1.5 py-0.2 rounded bg-emerald-100 text-emerald-800 text-[8px] font-mono font-bold">
-                    LIFE
-                  </span>
-                </div>
-                <div className="text-[10px] text-slate-500 font-normal">Life at AIshyp, team celebrations &amp; moments</div>
-              </div>
-            </Link>
-          </div>
-        </div>
+        {/* Contact Us */}
+        <Link
+          href="/contact"
+          onClick={() => setMenuOpen(false)}
+          className={`text-base font-sans transition-colors ${pathname === "/contact" || pathname?.startsWith("/contact")
+            ? "text-[#D8331F] font-extrabold bg-red-50 px-3.5 py-2 rounded-xl border border-red-200/80"
+            : "text-slate-700 hover:text-slate-900 font-semibold py-2 border-b border-slate-100"
+            }`}
+        >
+          Contact Us
+        </Link>
 
         <Link
           href="/account-create"

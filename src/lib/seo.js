@@ -131,13 +131,6 @@ export function getSiteNavigationSchema() {
       {
         "@type": "SiteNavigationElement",
         position: 6,
-        name: "Case Studies",
-        description: "Detailed logistics engineering blueprints for rates, COD, and tracking.",
-        url: `${SITE_URL}/case-studies`,
-      },
-      {
-        "@type": "SiteNavigationElement",
-        position: 7,
         name: "Contact & Onboarding",
         description: "Talk to platform engineering specialists to deploy your shipping portal.",
         url: `${SITE_URL}/contact`,
@@ -445,18 +438,6 @@ export function getLegalDocumentSchema({ title, description, path, dateModified 
     dateModified,
     publisher: getOrganizationSchema(),
     inLanguage: "en-IN",
-  };
-}
-
-// Culture & Careers Page Schema Generator
-export function getCulturePageSchema() {
-  return {
-    "@context": "https://schema.org",
-    "@type": "WebPage",
-    name: "Culture & Careers @ AI Shyp",
-    url: `${SITE_URL}/culture`,
-    description: "Discover life, engineering ethos, values, and open career opportunities at AI Shyp — India's premier white-label logistics operating system.",
-    publisher: getOrganizationSchema(),
   };
 }
 

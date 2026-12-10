@@ -338,12 +338,6 @@ export default function SuccessStoriesPage() {
             >
               Book a Strategy Call →
             </Link>
-            <Link
-              href="/case-studies"
-              className="bg-white/10 hover:bg-white/20 border border-white/20 text-white px-6 py-3.5 rounded-full text-xs font-bold transition-all text-center whitespace-nowrap"
-            >
-              View In-Depth Topics
-            </Link>
           </div>
         </div>
       </section>

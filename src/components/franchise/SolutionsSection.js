@@ -16,8 +16,6 @@ import {
   FileText,
   Boxes,
 } from "lucide-react";
-import GooglePlayIcon from "./GooglePlayIcon";
-import { PLAY_STORE_URL } from "./AppIntegrationSection";
 
 const SOLUTIONS = [
   {
@@ -27,8 +25,8 @@ const SOLUTIONS = [
       "Manage bookings, shipment records, operational information, and franchise activities through a centralized dashboard.",
     icon: Laptop,
     badge: "Central Operations",
-    badgeColor: "bg-blue-50 text-blue-700 border-blue-200",
-    gradient: "from-blue-600 to-indigo-600",
+    badgeColor: "bg-red-50 text-[#D8331F] border-red-200",
+    gradient: "from-[#D8331F] to-[#b82a19]",
     highlights: [
       "Centralized booking counter management",
       "Real-time shipment records & status tracking",
@@ -48,8 +46,8 @@ const SOLUTIONS = [
       "Handle courier activities on the go with mobile tools for shipment entry, docket scanning, and pickup operations.",
     icon: Smartphone,
     badge: "Field Companion",
-    badgeColor: "bg-emerald-50 text-emerald-700 border-emerald-200",
-    gradient: "from-emerald-600 to-teal-600",
+    badgeColor: "bg-slate-100 text-[#101B3D] border-slate-200",
+    gradient: "from-[#101B3D] to-slate-800",
     highlights: [
       "On-the-go shipment entry & quick intake",
       "Field pickup coordinator assignment",
@@ -112,14 +110,14 @@ export default function SolutionsSection() {
   return (
     <section id="solutions" className="py-20 lg:py-28 bg-white relative overflow-hidden">
       {/* Decorative gradient blur */}
-      <div className="absolute top-1/2 right-0 w-80 h-80 bg-blue-50 rounded-full blur-3xl pointer-events-none -z-10" />
+      <div className="absolute top-1/2 right-0 w-80 h-80 bg-red-50 rounded-full blur-3xl pointer-events-none -z-10" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto space-y-4 mb-16">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-50 border border-blue-200 text-blue-700 text-xs font-bold font-mono tracking-wide uppercase">
-            <Sparkles className="w-3.5 h-3.5 text-blue-600" />
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-red-50 border border-red-200 text-[#D8331F] text-xs font-bold font-mono tracking-wide uppercase">
+            <Sparkles className="w-3.5 h-3.5 text-[#D8331F]" />
             <span>Integrated Platform Capabilities</span>
           </div>
 
@@ -147,7 +145,7 @@ export default function SolutionsSection() {
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: idx * 0.1 }}
                 className={`relative rounded-3xl p-6 sm:p-7 flex flex-col justify-between transition-all duration-300 border ${isHovered
-                    ? "bg-slate-50/80 border-blue-300 shadow-[0_16px_36px_rgba(37,99,235,0.08)] -translate-y-1.5"
+                    ? "bg-slate-50/80 border-[#D8331F]/40 shadow-[0_16px_36px_rgba(216,51,31,0.08)] -translate-y-1.5"
                     : "bg-white border-slate-200/90 shadow-sm hover:border-slate-300"
                   }`}
               >
@@ -180,37 +178,17 @@ export default function SolutionsSection() {
                   <div className="pt-3 border-t border-slate-100 space-y-2">
                     {item.highlights.map((h, i) => (
                       <div key={i} className="flex items-start gap-2 text-xs text-slate-700">
-                        <CheckCircle2 className="w-3.5 h-3.5 text-blue-600 shrink-0 mt-0.5" />
+                        <CheckCircle2 className="w-3.5 h-3.5 text-[#D8331F] shrink-0 mt-0.5" />
                         <span className="font-medium">{h}</span>
                       </div>
                     ))}
                   </div>
-
-                  {item.id === "mobile-app" && (
-                    <div className="pt-3">
-                      <a
-                        href={PLAY_STORE_URL}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="inline-flex items-center justify-between w-full px-3.5 py-2 rounded-xl bg-slate-950 hover:bg-slate-900 border border-slate-800 text-white text-xs font-bold transition-all shadow-sm group/btn"
-                      >
-                        <span className="flex items-center gap-2">
-                          <GooglePlayIcon className="w-4 h-4 shrink-0 transition-transform group-hover/btn:scale-110" />
-                          <span>Get on Google Play</span>
-                        </span>
-                        <span className="flex h-2 w-2 relative">
-                          <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
-                          <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
-                        </span>
-                      </a>
-                    </div>
-                  )}
                 </div>
 
                 {/* Bottom Snippet Pill */}
                 <div className="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between text-[11px]">
                   <span className="font-mono text-slate-500 font-semibold">{item.sampleSnippet.metric}</span>
-                  <span className="text-blue-600 font-bold flex items-center gap-1 group-hover:translate-x-0.5 transition-transform">
+                  <span className="text-[#D8331F] font-bold flex items-center gap-1 group-hover:translate-x-0.5 transition-transform">
                     <span>{item.sampleSnippet.status}</span>
                   </span>
                 </div>
@@ -222,8 +200,8 @@ export default function SolutionsSection() {
         {/* Bottom trust banner */}
         <div className="mt-12 p-6 rounded-2xl bg-[#F8FAFC] border border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
           <div className="flex items-center gap-3">
-            <div className="w-10 h-10 rounded-xl bg-blue-100 text-blue-700 flex items-center justify-center shrink-0">
-              <ShieldCheck className="w-5 h-5 text-blue-600" />
+            <div className="w-10 h-10 rounded-xl bg-red-50 border border-red-100 text-[#D8331F] flex items-center justify-center shrink-0">
+              <ShieldCheck className="w-5 h-5 text-[#D8331F]" />
             </div>
             <div>
               <h4 className="text-sm font-extrabold text-slate-900">
@@ -236,20 +214,11 @@ export default function SolutionsSection() {
           </div>
           <div className="flex flex-wrap items-center gap-3 shrink-0">
             <a
-              href={PLAY_STORE_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="px-4 py-2.5 rounded-xl bg-slate-950 hover:bg-slate-900 border border-slate-800 text-white font-bold text-xs transition-all inline-flex items-center gap-2 shadow-sm"
-            >
-              <GooglePlayIcon className="w-4 h-4 shrink-0" />
-              <span>Google Play App</span>
-            </a>
-            <a
-              href="#app-integration"
+              href="#how-it-works"
               className="px-4 py-2.5 rounded-xl bg-white border border-slate-300 text-slate-800 font-bold text-xs hover:bg-slate-50 hover:border-slate-400 transition-all inline-flex items-center gap-1.5 shadow-2xs"
             >
-              <span>Explore Mobile Integration</span>
-              <ArrowRight className="w-3.5 h-3.5 text-blue-600" />
+              <span>See Operational Workflow</span>
+              <ArrowRight className="w-3.5 h-3.5 text-[#D8331F]" />
             </a>
           </div>
         </div>

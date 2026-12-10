@@ -1,10 +1,11 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState, useMemo } from "react";
 import { motion } from "framer-motion";
-import { Smartphone, ScanBarcode, CheckCircle2, ArrowRight, Zap, ShieldCheck, QrCode, Truck, ExternalLink, WifiOff, RefreshCw, Star, RefreshCwIcon, } from "lucide-react";
+import { Smartphone, ScanBarcode, CheckCircle2, ArrowRight, Zap, ShieldCheck, QrCode, Truck, ExternalLink, RefreshCw, Star, RefreshCwIcon, } from "lucide-react";
 import GooglePlayIcon from "./GooglePlayIcon";
 import AppScreenshotsCarousel from "./AppScreenshotsCarousel";
+import { generateQrMatrix } from "@/lib/qr";
 
 export const PLAY_STORE_URL =
   "https://play.google.com/store/apps/details?id=com.tenantlogistics.app&pcampaignid=web_share&pli=1";
@@ -48,6 +49,21 @@ export default function AppIntegrationSection() {
   const [copiedLink, setCopiedLink] = useState(false);
   const [activeTab, setActiveTab] = useState("scanner");
 
+  const qrSvg = useMemo(() => {
+    const matrix = generateQrMatrix(PLAY_STORE_URL, "M");
+    const quiet = 4;
+    const size = matrix.length + quiet * 2;
+    const cmds = [];
+    for (let r = 0; r < matrix.length; r++) {
+      for (let c = 0; c < matrix.length; c++) {
+        if (matrix[r][c]) {
+          cmds.push(`M${c + quiet},${r + quiet}h1v1h-1z`);
+        }
+      }
+    }
+    return { size, path: cmds.join("") };
+  }, []);
+
   const handleCopyLink = () => {
     if (typeof navigator !== "undefined" && navigator.clipboard) {
       navigator.clipboard.writeText(PLAY_STORE_URL);
@@ -59,7 +75,7 @@ export default function AppIntegrationSection() {
   return (
     <section
       id="app-integration"
-      className="py-20 lg:py-28 bg-white text-slate-900 relative overflow-hidden"
+      className="pt-8 pb-20 lg:pt-12 lg:pb-24 bg-white text-slate-900 relative overflow-hidden"
     >
       {/* Decorative ambient lights */}
       <div className="absolute top-1/4 left-10 w-96 h-96 bg-blue-100/60 rounded-full blur-3xl pointer-events-none" />
@@ -133,8 +149,8 @@ export default function AppIntegrationSection() {
                 Connect your physical franchise counter directly to your central management software. Use your Android camera as an ultra-fast optical scanner for shipping dockets, register parcel intakes, and track customer dispatches on the move.
               </p>
 
-              {/* Action Buttons: Big Google Play Button */}
-              <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
+              {/* Action Buttons: Uniform Size Row */}
+              <div className="pt-2 grid grid-cols-1 sm:grid-cols-2 gap-3.5">
 
                 {/* Official Google Play Badge Button */}
                 <a
@@ -142,88 +158,54 @@ export default function AppIntegrationSection() {
                   target="_blank"
                   rel="noopener noreferrer"
                   id="playstore-download-main-btn"
-                  className="inline-flex items-center justify-center sm:justify-start gap-4 px-6 py-4 rounded-2xl bg-black hover:bg-slate-900 border-2 border-slate-900 hover:border-emerald-500 text-white font-sans shadow-[0_10px_25px_rgba(0,0,0,0.15)] hover:shadow-[0_10px_35px_rgba(16,185,129,0.3)] hover:-translate-y-0.5 active:translate-y-0 transition-all duration-200 group"
+                  className="h-16 w-full inline-flex items-center justify-between gap-3 px-5 rounded-2xl bg-black hover:bg-slate-900 border-2 border-slate-900 hover:border-emerald-500 text-white font-sans shadow-[0_10px_25px_rgba(0,0,0,0.15)] hover:shadow-[0_10px_35px_rgba(16,185,129,0.3)] hover:-translate-y-0.5 active:translate-y-0 transition-all duration-200 group"
                 >
-                  <GooglePlayIcon className="w-8 h-8 shrink-0 transition-transform group-hover:scale-110" />
-                  <div className="flex flex-col text-left leading-none">
-                    <span className="text-[10px] uppercase font-mono tracking-widest text-slate-400 font-bold mb-1">
-                      GET IT ON
-                    </span>
-                    <span className="text-lg sm:text-xl font-extrabold tracking-tight text-white group-hover:text-emerald-300 transition-colors">
-                      Google Play
-                    </span>
+                  <div className="flex items-center gap-3 min-w-0">
+                    <GooglePlayIcon className="w-7 h-7 shrink-0 transition-transform group-hover:scale-110" />
+                    <div className="flex flex-col text-left leading-none">
+                      <span className="text-[10px] uppercase font-mono tracking-widest text-slate-400 font-bold mb-1">
+                        GET IT ON
+                      </span>
+                      <span className="text-base sm:text-lg font-extrabold tracking-tight text-white group-hover:text-emerald-300 transition-colors whitespace-nowrap">
+                        Google Play
+                      </span>
+                    </div>
                   </div>
-                  <ExternalLink className="w-4 h-4 text-slate-400 group-hover:text-white transition-colors ml-auto sm:ml-2" />
+                  <ExternalLink className="w-4 h-4 text-slate-400 group-hover:text-white transition-colors shrink-0" />
                 </a>
 
                 {/* Copy Link / Quick Share */}
                 <button
                   type="button"
                   onClick={handleCopyLink}
-                  className="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-2xl bg-white hover:bg-slate-50 border border-slate-300 text-slate-700 hover:text-slate-950 text-xs font-mono font-bold transition-all active:scale-95 shadow-xs cursor-pointer"
+                  className="h-16 w-full inline-flex items-center justify-center gap-2.5 px-5 rounded-2xl bg-white hover:bg-slate-50 border border-slate-300 hover:border-slate-400 text-slate-800 hover:text-slate-950 text-xs sm:text-sm font-mono font-bold transition-all active:scale-95 shadow-xs cursor-pointer whitespace-nowrap"
                   title="Copy Play Store Link"
                 >
-                  <Zap className="w-4 h-4 text-amber-500" />
+                  <Zap className="w-4 h-4 text-amber-500 shrink-0" />
                   <span>{copiedLink ? "Link Copied!" : "Copy Play Store URL"}</span>
                 </button>
               </div>
 
               {/* QR Code & Scan Quick Box */}
               <div className="p-4 sm:p-5 rounded-2xl bg-white border border-slate-200 shadow-sm flex items-center gap-4">
-                <div className="w-20 h-20 sm:w-24 sm:h-24 bg-slate-50 p-2 rounded-xl shrink-0 border border-slate-200 shadow-2xs flex items-center justify-center relative group">
-                  {/* Vector QR code graphic pointing to Play Store */}
+                <a
+                  href={PLAY_STORE_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  title="Scan QR code or click to open on Google Play"
+                  className="w-24 h-24 sm:w-28 sm:h-28 bg-white p-1.5 rounded-xl shrink-0 border border-slate-200 shadow-2xs flex items-center justify-center hover:border-emerald-400 transition-colors"
+                >
                   <svg
-                    viewBox="0 0 100 100"
-                    className="w-full h-full text-slate-950"
-                    fill="currentColor"
+                    viewBox={`0 0 ${qrSvg.size} ${qrSvg.size}`}
+                    className="w-full h-full"
+                    shapeRendering="crispEdges"
+                    role="img"
+                    aria-label="QR code to download AI Shyp Logistics App on Google Play"
                   >
-                    {/* Top-left position marker */}
-                    <rect x="5" y="5" width="28" height="28" rx="4" fill="#0F172A" />
-                    <rect x="10" y="10" width="18" height="18" fill="white" />
-                    <rect x="14" y="14" width="10" height="10" fill="#0F172A" />
-                    {/* Top-right position marker */}
-                    <rect x="67" y="5" width="28" height="28" rx="4" fill="#0F172A" />
-                    <rect x="72" y="10" width="18" height="18" fill="white" />
-                    <rect x="76" y="14" width="10" height="10" fill="#0F172A" />
-                    {/* Bottom-left position marker */}
-                    <rect x="5" y="67" width="28" height="28" rx="4" fill="#0F172A" />
-                    <rect x="10" y="72" width="18" height="18" fill="white" />
-                    <rect x="14" y="76" width="10" height="10" fill="#0F172A" />
-                    {/* Data dots */}
-                    <rect x="38" y="10" width="6" height="6" fill="#D8331F" />
-                    <rect x="48" y="10" width="6" height="6" fill="#0F172A" />
-                    <rect x="56" y="10" width="6" height="6" fill="#0F172A" />
-                    <rect x="38" y="22" width="8" height="6" fill="#0F172A" />
-                    <rect x="50" y="22" width="6" height="6" fill="#2563EB" />
-                    <rect x="10" y="38" width="6" height="6" fill="#0F172A" />
-                    <rect x="20" y="38" width="6" height="6" fill="#0F172A" />
-                    <rect x="30" y="38" width="8" height="8" fill="#10B981" />
-                    <rect x="44" y="38" width="6" height="6" fill="#0F172A" />
-                    <rect x="54" y="38" width="8" height="8" fill="#0F172A" />
-                    <rect x="68" y="38" width="6" height="6" fill="#0F172A" />
-                    <rect x="80" y="38" width="6" height="6" fill="#0F172A" />
-                    <rect x="10" y="48" width="6" height="6" fill="#0F172A" />
-                    <rect x="22" y="48" width="6" height="6" fill="#0F172A" />
-                    <rect x="36" y="48" width="6" height="8" fill="#0F172A" />
-                    <rect x="48" y="48" width="6" height="6" fill="#D8331F" />
-                    <rect x="62" y="48" width="6" height="6" fill="#0F172A" />
-                    <rect x="74" y="48" width="6" height="8" fill="#0F172A" />
-                    <rect x="86" y="48" width="6" height="6" fill="#0F172A" />
-                    <rect x="38" y="62" width="6" height="6" fill="#0F172A" />
-                    <rect x="48" y="62" width="6" height="6" fill="#0F172A" />
-                    <rect x="58" y="62" width="6" height="6" fill="#2563EB" />
-                    <rect x="70" y="62" width="6" height="6" fill="#0F172A" />
-                    <rect x="82" y="62" width="6" height="6" fill="#0F172A" />
-                    <rect x="38" y="74" width="8" height="6" fill="#0F172A" />
-                    <rect x="52" y="74" width="6" height="6" fill="#0F172A" />
-                    <rect x="64" y="74" width="6" height="6" fill="#10B981" />
-                    <rect x="78" y="74" width="8" height="6" fill="#0F172A" />
-                    <rect x="42" y="86" width="6" height="6" fill="#0F172A" />
-                    <rect x="56" y="86" width="8" height="6" fill="#0F172A" />
-                    <rect x="72" y="86" width="6" height="6" fill="#0F172A" />
-                    <rect x="84" y="86" width="6" height="6" fill="#0F172A" />
+                    <rect width={qrSvg.size} height={qrSvg.size} fill="#ffffff" />
+                    <path d={qrSvg.path} fill="#0F172A" />
                   </svg>
-                </div>
+                </a>
                 <div className="space-y-1">
                   <div className="flex items-center gap-1.5 text-xs font-bold text-slate-900">
                     <QrCode className="w-3.5 h-3.5 text-emerald-600" />

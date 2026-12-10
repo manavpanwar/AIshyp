@@ -12,8 +12,8 @@ const FRANCHISE_CARDS = [
       "Reduce repetitive manual data entry and organize routine courier activities.",
     icon: Zap,
     badge: "Operational Speed",
-    color: "from-blue-600 to-indigo-600",
-    bgPill: "bg-blue-50 text-blue-700 border-blue-200",
+    color: "from-[#D8331F] to-[#b82a19]",
+    bgPill: "bg-red-50 text-[#D8331F] border-red-200",
     impact: "Save 4+ hours daily on manual paperwork",
     points: [
       "Eliminate repetitive manual consignment logbooks",
@@ -46,8 +46,8 @@ const FRANCHISE_CARDS = [
       "View shipment records and operational information using the available web and mobile tools.",
     icon: Search,
     badge: "Instant Visibility",
-    color: "from-indigo-600 to-violet-600",
-    bgPill: "bg-indigo-50 text-indigo-700 border-indigo-200",
+    color: "from-[#101B3D] to-slate-800",
+    bgPill: "bg-slate-100 text-[#101B3D] border-slate-200",
     impact: "Find any parcel record in under 2 seconds",
     points: [
       "Search by customer phone, docket barcode, or recipient city",
@@ -62,14 +62,14 @@ export default function FranchiseBenefitsSection() {
   return (
     <section className="py-20 lg:py-28 bg-white relative overflow-hidden">
       {/* Background soft glow */}
-      <div className="absolute -top-32 left-1/2 -translate-x-1/2 w-3/4 h-64 bg-blue-50/50 rounded-full blur-3xl pointer-events-none -z-10" />
+      <div className="absolute -top-32 left-1/2 -translate-x-1/2 w-3/4 h-64 bg-red-50/50 rounded-full blur-3xl pointer-events-none -z-10" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
         {/* Header */}
         <div className="text-center max-w-3xl mx-auto space-y-4 mb-16">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-50 border border-blue-200 text-blue-700 text-xs font-bold font-mono tracking-wide uppercase">
-            <Sparkles className="w-3.5 h-3.5 text-blue-600" />
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-red-50 border border-red-200 text-[#D8331F] text-xs font-bold font-mono tracking-wide uppercase">
+            <Sparkles className="w-3.5 h-3.5 text-[#D8331F]" />
             <span>Designed for Franchise Partners</span>
           </div>
 
@@ -94,10 +94,10 @@ export default function FranchiseBenefitsSection() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: idx * 0.15 }}
-                className="rounded-3xl p-8 bg-[#F8FAFC] border border-slate-200/90 hover:border-blue-300 hover:shadow-xl transition-all duration-300 flex flex-col justify-between group hover:-translate-y-1 relative overflow-hidden"
+                className="rounded-3xl p-8 bg-[#F8FAFC] border border-slate-200/90 hover:border-[#D8331F]/40 hover:shadow-xl transition-all duration-300 flex flex-col justify-between group hover:-translate-y-1 relative overflow-hidden"
               >
                 {/* Accent line on hover */}
-                <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-blue-600 to-[#D8331F] opacity-0 group-hover:opacity-100 transition-opacity" />
+                <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-[#D8331F] to-[#101B3D] opacity-0 group-hover:opacity-100 transition-opacity" />
 
                 <div className="space-y-5">
                   <div className="flex items-center justify-between">
@@ -122,7 +122,7 @@ export default function FranchiseBenefitsSection() {
                   </p>
 
                   <div className="p-3.5 rounded-2xl bg-white border border-slate-200/80 shadow-2xs">
-                    <div className="text-[11px] font-mono font-bold text-blue-700 uppercase">
+                    <div className="text-[11px] font-mono font-bold text-[#D8331F] uppercase">
                       Operational Impact
                     </div>
                     <div className="text-xs font-extrabold text-slate-900 mt-0.5">
@@ -141,7 +141,7 @@ export default function FranchiseBenefitsSection() {
                   </div>
                 </div>
 
-                <div className="mt-8 pt-4 border-t border-slate-200/60 flex items-center justify-between text-xs font-bold text-blue-600 group-hover:text-blue-700">
+                <div className="mt-8 pt-4 border-t border-slate-200/60 flex items-center justify-between text-xs font-bold text-[#D8331F] group-hover:text-[#b82a19]">
                   <span>Learn how it works</span>
                   <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
                 </div>
