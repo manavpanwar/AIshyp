@@ -177,7 +177,22 @@ export default function PricingPage() {
           transition={{ duration: 0.6, delay: 0.2 }}
           className="text-slate-600 text-sm sm:text-base font-medium max-w-xl mx-auto leading-relaxed"
         >
-          Deploy your white-label shipping aggregator portal. Choose the plan tailored for your monthly order volume. Upgrade or downgrade anytime.
+          Deploy your{" "}
+          <Link href="/white-label-branding" className="text-[#D8331F] font-semibold underline underline-offset-4">
+            white-label shipping aggregator portal
+          </Link>{" "}
+          with{" "}
+          <Link href="/integration" className="text-[#D8331F] font-semibold underline underline-offset-4">
+            14+ courier partner APIs
+          </Link>{" "}
+          and{" "}
+          <Link href="/features" className="text-[#D8331F] font-semibold underline underline-offset-4">
+            automated logistics modules
+          </Link>
+          . Choose the plan tailored for your monthly order volume or{" "}
+          <Link href="/vs/shiprocket" className="text-[#D8331F] font-semibold underline underline-offset-4">
+            compare against Shiprocket
+          </Link>.
         </motion.p>
       </section>
 

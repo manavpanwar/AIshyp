@@ -49,8 +49,22 @@ export default function EncyclopediaPage() {
             Shipping and Logistics Knowledge Hub
           </h1>
           <p className="mt-3 text-black/70 max-w-3xl">
-            A searchable encyclopedia for franchise-driven shipping operations, ecommerce
-            fulfillment, delivery optimization, courier APIs, and exception handling terms.
+            A searchable encyclopedia for{" "}
+            <Link href="/courier-franchise-solutions" className="text-[#D8331F] font-semibold underline underline-offset-4">
+              franchise-driven shipping operations
+            </Link>
+            , ecommerce fulfillment,{" "}
+            <Link href="/solutions/rto-ndr-automation" className="text-[#D8331F] font-semibold underline underline-offset-4">
+              RTO and NDR exception handling
+            </Link>
+            ,{" "}
+            <Link href="/integration" className="text-[#D8331F] font-semibold underline underline-offset-4">
+              courier API integrations
+            </Link>
+            , and{" "}
+            <Link href="/features" className="text-[#D8331F] font-semibold underline underline-offset-4">
+              white-label logistics workflows
+            </Link>.
           </p>
         </header>
 

@@ -8,9 +8,8 @@ const GUIDE_BLOCKS = [
     icon: Layers,
     question: "How Does AI Shyp Work for Courier Aggregators and Logistics Franchises?",
     paragraphs: [
-      "AI Shyp separates logistics ownership from software maintenance by giving every partner an isolated, cloud-hosted multi-tenant workspace under their own brand domain. As the master tenant administrator, you connect either your direct courier API credentials (BYOK) or activate pre-integrated national and regional carriers, configure tiered merchant rate cards per weight slab and zone, and accept automated prepaid wallet recharges via UPI or NEFT. Explore our dedicated ",
       <>
-        {" "}solution for{" "}
+        AI Shyp separates logistics ownership from software maintenance by giving every partner an isolated, cloud-hosted multi-tenant workspace under their own brand domain. As the master tenant administrator, you connect either your direct courier API credentials (BYOK) or activate pre-integrated national and regional carriers, configure tiered merchant rate cards per weight slab and zone, and accept automated prepaid wallet recharges via UPI or NEFT. Explore our dedicated solution for{" "}
         <Link href="/courier-franchise-solutions" className="text-[#D8331F] font-semibold underline underline-offset-4 hover:text-[#b82817]">
           courier franchise networks
         </Link>{" "}
@@ -33,8 +32,8 @@ const GUIDE_BLOCKS = [
     icon: Zap,
     question: "How to Launch Your Branded Shipping Portal in 5 Minutes?",
     paragraphs: [
-      "Deploying a custom-branded courier portal with AI Shyp requires zero engineering sprints or server provisioning. Start by pointing your primary web portal domain (such as app.yourbrand.com) and live customer tracking subdomain (track.yourbrand.com) using a simple CNAME record with automatic SSL certificate issuance, backed by our turnkey ",
       <>
+        Deploying a custom-branded courier portal with AI Shyp requires zero engineering sprints or server provisioning. Start by pointing your primary web portal domain (such as app.yourbrand.com) and live customer tracking subdomain (track.yourbrand.com) using a simple CNAME record with automatic SSL certificate issuance, backed by our turnkey{" "}
         <Link href="/white-label-branding" className="text-[#D8331F] font-semibold underline underline-offset-4 hover:text-[#b82817]">
           white-label branding suite
         </Link>{" "}

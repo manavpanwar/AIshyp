@@ -271,7 +271,22 @@ export default function IntegrationPage() {
               transition={{ duration: 0.6, delay: 0.2 }}
               className="text-slate-600 text-sm sm:text-base font-medium leading-relaxed"
             >
-              Seamless 2-way sync between your Shopify storefront and 14+ courier partners. Auto-ingest orders, generate thermal labels, and push live tracking links back to buyers.
+              Seamless 2-way sync between your Shopify storefront and 14+ courier partners inside our{" "}
+              <Link href="/features" className="text-[#D8331F] font-semibold underline underline-offset-4">
+                white-label shipping platform
+              </Link>
+              . Auto-ingest orders, reduce returns with{" "}
+              <Link href="/solutions/rto-ndr-automation" className="text-[#D8331F] font-semibold underline underline-offset-4">
+                WhatsApp NDR automation
+              </Link>
+              , push live tracking links under your{" "}
+              <Link href="/white-label-branding" className="text-[#D8331F] font-semibold underline underline-offset-4">
+                custom brand domain
+              </Link>
+              , and check{" "}
+              <Link href="/pricing" className="text-[#D8331F] font-semibold underline underline-offset-4">
+                0% commission pricing
+              </Link>.
             </motion.p>
 
             <motion.div

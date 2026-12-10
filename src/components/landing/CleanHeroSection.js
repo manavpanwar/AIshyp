@@ -39,14 +39,26 @@ export default function CleanHeroSection() {
           <span className="text-[#D8331F]">shipping aggregator platform.</span>
         </h1>
 
-        {/* Concise Subheadline (Less Text, High Impact) */}
+        {/* Concise Subheadline */}
         <motion.p
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.2 }}
           className="text-slate-600 text-base sm:text-xl font-medium max-w-2xl leading-relaxed"
         >
-          You build the logistics brand — we power the tech. Deploy your custom domain portal with 14+ direct courier APIs in 5 minutes.
+          You build the{" "}
+          <Link href="/white-label-branding" className="text-slate-900 font-semibold underline decoration-[#D8331F]/40 underline-offset-4 hover:text-[#D8331F]">
+            logistics brand
+          </Link>{" "}
+          — we power the tech. Deploy your{" "}
+          <Link href="/features" className="text-slate-900 font-semibold underline decoration-[#D8331F]/40 underline-offset-4 hover:text-[#D8331F]">
+            custom domain portal
+          </Link>{" "}
+          with{" "}
+          <Link href="/integration" className="text-slate-900 font-semibold underline decoration-[#D8331F]/40 underline-offset-4 hover:text-[#D8331F]">
+            14+ direct courier APIs
+          </Link>{" "}
+          in 5 minutes.
         </motion.p>
 
         {/* Clean Action Buttons */}

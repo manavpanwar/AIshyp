@@ -86,7 +86,19 @@ export default function SuccessStoriesPage() {
           </h1>
 
           <p className="text-slate-600 text-sm sm:text-base lg:text-lg max-w-2xl mx-auto leading-relaxed font-medium">
-            Explore how high-growth D2C brands, regional franchises, and courier aggregators cut RTO by 48%, unlocked T+1 COD remittance, and consolidated 14+ courier APIs on AI Shyp.
+            Explore how high-growth D2C brands,{" "}
+            <Link href="/courier-franchise-solutions" className="text-[#D8331F] font-semibold underline underline-offset-4">
+              regional franchises
+            </Link>
+            , and courier aggregators cut RTO by 48% via{" "}
+            <Link href="/solutions/rto-ndr-automation" className="text-[#D8331F] font-semibold underline underline-offset-4">
+              WhatsApp NDR automation
+            </Link>
+            , unlocked T+1 COD remittance, and consolidated{" "}
+            <Link href="/integration" className="text-[#D8331F] font-semibold underline underline-offset-4">
+              14+ courier APIs
+            </Link>{" "}
+            on AI Shyp.
           </p>
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-3 pt-2">

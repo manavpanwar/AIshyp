@@ -836,9 +836,23 @@ export default function Brandingpromotionpage() {
 
                     {/* Sub-copy */}
                     <p className="text-slate-600 text-sm sm:text-lg font-medium max-w-2xl mx-auto leading-relaxed">
-                        Why be an invisible agent for other delivery apps? AIShyp provides the complete marketing
-                        arsenal — branded packaging, live tracking portals, vehicle wraps, and merchant pitch
-                        decks — so you command 100% profit margins under your own brand identity.
+                        Why be an invisible agent for other delivery apps? AIShyp provides the complete marketing arsenal — branded packaging,{" "}
+                        <Link href="/features" className="text-[#D8331F] font-semibold underline underline-offset-4">
+                            live tracking portals
+                        </Link>
+                        ,{" "}
+                        <Link href="/courier-franchise-solutions" className="text-[#D8331F] font-semibold underline underline-offset-4">
+                            franchise vehicle &amp; branch kits
+                        </Link>
+                        , and{" "}
+                        <Link href="/solutions/rto-ndr-automation" className="text-[#D8331F] font-semibold underline underline-offset-4">
+                            branded WhatsApp alerts
+                        </Link>
+                        — paired with{" "}
+                        <Link href="/pricing" className="text-[#D8331F] font-semibold underline underline-offset-4">
+                            0% commission pricing
+                        </Link>{" "}
+                        under your own brand identity.
                     </p>
 
                     {/* CTA Buttons */}
