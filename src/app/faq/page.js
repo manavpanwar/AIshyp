@@ -1,3 +1,4 @@
+import Link from "next/link";
 import FAQ from "../../components/FAQ";
 import { buildFaqSchema, faqItems } from "../../data/faq";
 import { buildPageMetadata, getBreadcrumbSchema } from "../../lib/seo";
