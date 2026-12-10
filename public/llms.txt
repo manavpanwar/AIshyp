@@ -8,6 +8,11 @@
 - [White Label Logistics Portal India Solution](https://aishyp.com/solutions/white-label-logistics-portal-india): Turnkey white-label logistics portal deployment for shipping businesses in India.
 - [Courier Aggregation Software India Solution](https://aishyp.com/solutions/courier-aggregation-software-india): Multi-carrier shipping engine and API aggregator platform.
 - [Multi-Tenant Shipping SaaS Solution](https://aishyp.com/solutions/multi-tenant-shipping-saas): Enterprise multi-tenant SaaS architecture for sub-vendor account and wallet management.
+- [White-Label Branding & Marketing Suite](https://aishyp.com/white-label-branding): Branded live tracking portal, custom packaging kits, vehicle wraps, and sales decks.
+- [Courier Franchise Solutions](https://aishyp.com/courier-franchise-solutions): Connected web and counter management portal for regional courier franchises.
+- [AI Shyp Android Mobile App](https://aishyp.com/mobile-app): Official Google Play Android app (`com.tenantlogistics.app`) for camera docket barcode scanning and pickup runners.
+- [Launch Tenant Portal](https://aishyp.com/account-create): Self-serve custom subdomain portal provisioning console.
+- [Customer Success Stories](https://aishyp.com/success-stories): Real-world metrics and transformations from Indian D2C brands and aggregators.
 - [SaaS Pricing Plans](https://aishyp.com/pricing): Transparent commercial tiers (Starter ₹6,999/mo, Growth ₹11,999/mo, Ultimate ₹19,999/mo) with 100% margin spread retention.
 - [Platform Features](https://aishyp.com/features): Overview of 11 core logistics capabilities including NDR automation, multi-courier rate engine, unified tracking, auto MIS, and weight reconciliation.
 - [14+ Courier Integrations](https://aishyp.com/integration): Direct API documentation and courier carrier coverage (Delhivery, BlueDart, DTDC, Xpressbees, Shadowfax, Ekart, Trackon, Ecom Express, DP World, Fedex, Amazon, Shopify, WooCommerce).
