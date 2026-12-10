@@ -9,16 +9,30 @@ const GUIDE_BLOCKS = [
     question: "How Does AI Shyp Work for Courier Aggregators and Logistics Franchises?",
     paragraphs: [
       <>
-        AI Shyp separates logistics ownership from software maintenance by giving every partner an isolated, cloud-hosted multi-tenant workspace under their own brand domain. As the master tenant administrator, you connect either your direct courier API credentials (BYOK) or activate pre-integrated national and regional carriers, configure tiered merchant rate cards per weight slab and zone, and accept automated prepaid wallet recharges via UPI or NEFT. Explore our dedicated solution for{" "}
-        <Link href="/courier-franchise-solutions" className="text-[#D8331F] font-semibold underline underline-offset-4 hover:text-[#b82817]">
-          courier franchise networks
+        AI Shyp separates logistics ownership from software maintenance by giving every partner an isolated, cloud-hosted multi-tenant workspace under their own brand domain. As the master tenant administrator of your{" "}
+        <Link href="/solutions/white-label-shipping-software" className="text-[#D8331F] font-semibold underline underline-offset-4 hover:text-[#b82817]">
+          white-label shipping software
+        </Link>
+        , you connect either your direct courier API credentials (BYOK) or activate pre-integrated national and regional carriers, configure tiered merchant rate cards per weight slab and zone, and accept automated prepaid wallet recharges via UPI or NEFT. Explore our dedicated{" "}
+        <Link href="/solutions/courier-franchise-software" className="text-[#D8331F] font-semibold underline underline-offset-4 hover:text-[#b82817]">
+          courier franchise software
         </Link>{" "}
-        and field runners using the{" "}
+        and field scanner tools powered by the{" "}
         <Link href="/mobile-app" className="text-[#D8331F] font-semibold underline underline-offset-4 hover:text-[#b82817]">
           AI Shyp Android courier app
         </Link>.
       </>,
-      "For example, if your negotiated Delhivery Surface 500g slab cost is ₹54 and you assign a ₹70 merchant rate card, every manifest booked by your sellers automatically deducts ₹70 from their wallet while preserving 100% of the ₹16 gross margin spread inside your ledger. Sub-agents, city franchise counters, and enterprise B2C sellers each receive scoped logins with GST invoice automation, thermal 4x6 batch label printing, and live pickup manifest tracking."
+      <>
+        For example, as seen in how{" "}
+        <Link href="/success-stories/easyshipping-courier-management" className="text-[#D8331F] font-semibold underline underline-offset-4 hover:text-[#b82817]">
+          Easyshipping automated T+1 COD remittance
+        </Link>
+        , if your negotiated Delhivery Surface 500g slab cost is ₹54 and you assign a ₹70 merchant rate card, every manifest booked by your sellers automatically deducts ₹70 from their wallet while preserving 100% of the ₹16 gross margin spread inside your ledger. Learn more about the{" "}
+        <Link href="/encyclopedia/shipping-aggregator-platform-meaning" className="text-[#D8331F] font-semibold underline underline-offset-4 hover:text-[#b82817]">
+          shipping aggregator platform model
+        </Link>{" "}
+        behind multi-branch rate cards and sub-agent hierarchies.
+      </>
     ],
     points: [
       "100% gross margin spread retained with 0% commission per AWB",
@@ -33,22 +47,28 @@ const GUIDE_BLOCKS = [
     question: "How to Launch Your Branded Shipping Portal in 5 Minutes?",
     paragraphs: [
       <>
-        Deploying a custom-branded courier portal with AI Shyp requires zero engineering sprints or server provisioning. Start by pointing your primary web portal domain (such as app.yourbrand.com) and live customer tracking subdomain (track.yourbrand.com) using a simple CNAME record with automatic SSL certificate issuance, backed by our turnkey{" "}
+        Deploying a custom-branded courier portal with AI Shyp requires zero engineering sprints or server provisioning. Start by pointing your primary web portal domain (such as app.yourbrand.com) and custom{" "}
+        <Link href="/encyclopedia/branded-tracking-page" className="text-[#D8331F] font-semibold underline underline-offset-4 hover:text-[#b82817]">
+          branded tracking page
+        </Link>{" "}
+        subdomain (track.yourbrand.com) using a simple CNAME record with automatic SSL certificate issuance, backed by our turnkey{" "}
         <Link href="/white-label-branding" className="text-[#D8331F] font-semibold underline underline-offset-4 hover:text-[#b82817]">
           white-label branding suite
-        </Link>{" "}
-        for custom packaging, tracking portals, and WhatsApp alerts.
+        </Link>.
       </>,
       <>
-        Next, upload your company logo, brand color tokens, GSTIN billing header, and support contact details inside the tenant branding console. Once you activate your{" "}
-        <Link href="/integration" className="text-[#D8331F] font-semibold underline underline-offset-4 hover:text-[#b82817]">
-          courier API and Shopify integrations
-        </Link>
-        , your sellers can explore all{" "}
+        Next, upload your company logo, brand color tokens, GSTIN billing header, and support contact details inside the tenant branding console. Once you connect your{" "}
+        <Link href="/encyclopedia/courier-api-integration" className="text-[#D8331F] font-semibold underline underline-offset-4 hover:text-[#b82817]">
+          courier API integrations
+        </Link>{" "}
+        and Shopify/WooCommerce plugins, your sellers can explore all{" "}
         <Link href="/features" className="text-[#D8331F] font-semibold underline underline-offset-4 hover:text-[#b82817]">
           10 logistics automation modules
-        </Link>
-        , compare carrier rates, and print branded shipping labels immediately.
+        </Link>{" "}
+        immediately—aligned with{" "}
+        <Link href="/about/mission-vision" className="text-[#D8331F] font-semibold underline underline-offset-4 hover:text-[#b82817]">
+          our mission for independent logistics brands
+        </Link>.
       </>
     ],
     points: [
@@ -64,13 +84,26 @@ const GUIDE_BLOCKS = [
     question: "How Does Automated WhatsApp NDR Reduce E-Commerce RTO by Up to 35%?",
     paragraphs: [
       <>
-        Return-To-Origin (RTO) shipments erode profitability for Indian D2C brands and aggregators because forward freight, reverse freight, and blocked COD working capital compound on every undelivered parcel. Through dedicated{" "}
-        <Link href="/solutions/rto-ndr-automation" className="text-[#D8331F] font-semibold underline underline-offset-4 hover:text-[#b82817]">
-          RTO reduction and WhatsApp NDR automation
+        High{" "}
+        <Link href="/encyclopedia/rto-in-ecommerce-shipping" className="text-[#D8331F] font-semibold underline underline-offset-4 hover:text-[#b82817]">
+          RTO in ecommerce shipping
+        </Link>{" "}
+        erodes profitability for Indian D2C brands and aggregators because forward freight, reverse freight, and blocked COD working capital compound on every undelivered parcel. Through automated{" "}
+        <Link href="/encyclopedia/ndr-in-logistics" className="text-[#D8331F] font-semibold underline underline-offset-4 hover:text-[#b82817]">
+          NDR workflow automation
         </Link>
-        , AI Shyp listens to real-time carrier webhooks and triggers interactive buyer verification flows within seconds of a failed delivery scan.
+        , AI Shyp ingests real-time carrier exception webhooks and triggers interactive WhatsApp buyer verification flows within seconds of a failed delivery scan.
       </>,
-      "Shoppers receive interactive quick-reply buttons to verify landmark instructions, request a next-day re-attempt, or convert Cash-On-Delivery orders into discounted prepaid UPI links. Our exception dashboard simultaneously flags suspicious rider 'Customer Unavailable' fake attempts so franchise operations teams can escalate specific AWBs before shipments age into automatic return pipelines."
+      <>
+        As proven in how{" "}
+        <Link href="/success-stories/ship2fast-courier-automation" className="text-[#D8331F] font-semibold underline underline-offset-4 hover:text-[#b82817]">
+          Ship2Fast cut RTO by 48.4%
+        </Link>
+        , shoppers receive quick-reply buttons to confirm landmarks, reschedule attempts, or switch COD to prepaid UPI while your operations team escalates suspicious rider remarks inside our{" "}
+        <Link href="/solutions/rto-ndr-automation" className="text-[#D8331F] font-semibold underline underline-offset-4 hover:text-[#b82817]">
+          RTO &amp; NDR automation engine
+        </Link>.
+      </>
     ],
     points: [
       "Instant WhatsApp Business alerts sent under your official brand sender ID",
@@ -86,7 +119,11 @@ const GUIDE_BLOCKS = [
     paragraphs: [
       "Building multi-carrier logistics software from scratch typically requires 9 to 14 months of specialized engineering, ₹25L to ₹45L+ in initial development capital, and dedicated backend teams to repair broken carrier manifest schemas, Pincode serviceability files, weight discrepancy disputes, and T+1 COD remittance reconciliation spreadsheets.",
       <>
-        AI Shyp replaces that technical overhead with production-tested infrastructure across 14+ integrated courier partners covering 29,000+ Indian pincodes for B2C parcel and B2B LTL/FTL freight. Compare our{" "}
+        AI Shyp replaces that technical overhead with production-tested infrastructure built by{" "}
+        <Link href="/about/team" className="text-[#D8331F] font-semibold underline underline-offset-4 hover:text-[#b82817]">
+          our logistics engineering team
+        </Link>{" "}
+        across 14+ courier partners and 29,000+ Indian pincodes. Compare our{" "}
         <Link href="/vs/shiprocket" className="text-[#D8331F] font-semibold underline underline-offset-4 hover:text-[#b82817]">
           white-label platform vs Shiprocket
         </Link>
@@ -112,12 +149,12 @@ export default function WhiteLabelGuideSection() {
   return (
     <section
       id="white-label-shipping-guide"
-      className="relative py-14 sm:py-18 lg:py-22 px-4 sm:px-8 lg:px-12 bg-white border-t border-slate-200 text-slate-900"
+      className="relative py-16 sm:py-20 px-4 sm:px-8 lg:px-12 bg-white border-t border-slate-200 text-slate-900"
     >
       <div className="max-w-7xl mx-auto space-y-10 sm:space-y-12">
-        {/* Top Header + Direct Answer Block */}
-        <div className="space-y-5 max-w-4xl">
-          <div className="flex flex-wrap items-center gap-3">
+        {/* Centered Header + Author Byline */}
+        <div className="max-w-4xl mx-auto text-center space-y-5">
+          <div className="flex flex-wrap items-center justify-center gap-2.5">
             <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-red-50 border border-red-200/80 text-[#D8331F] font-mono text-[11px] font-bold uppercase tracking-wider">
               <span className="w-1.5 h-1.5 rounded-full bg-[#D8331F]" />
               White-Label Platform Guide
@@ -127,14 +164,14 @@ export default function WhiteLabelGuideSection() {
             </span>
           </div>
 
-          <h2 className="font-sans font-extrabold text-3xl sm:text-4xl lg:text-5xl text-slate-950 tracking-tight leading-[1.12]">
+          <h2 className="font-sans font-extrabold text-3xl sm:text-4xl lg:text-[42px] text-slate-950 tracking-tight leading-[1.14]">
             What Is White-Label Shipping Aggregator Software and{" "}
             <span className="text-[#D8331F]">How Does AI Shyp Work?</span>
           </h2>
 
           {/* Visible Author Byline for Credibility & GEO Citation */}
-          <div className="flex flex-wrap items-center gap-3 text-xs sm:text-sm text-slate-600">
-            <div className="inline-flex items-center gap-2.5 px-3 py-1.5 rounded-full bg-[#FAFAFC] border border-slate-200">
+          <div className="flex flex-wrap items-center justify-center gap-3 text-xs sm:text-sm text-slate-600">
+            <div className="inline-flex flex-wrap items-center justify-center gap-2 px-3.5 py-1.5 rounded-full bg-[#FAFAFC] border border-slate-200 shadow-2xs">
               <img
                 src="/image.png"
                 alt="Mohit Panwar — Founder & Logistics Architect at AI Shyp"
@@ -153,7 +190,7 @@ export default function WhiteLabelGuideSection() {
                   <span itemProp="name">Mohit Panwar</span>
                 </Link>
               </span>
-              <span className="text-slate-300">•</span>
+              <span className="text-slate-300 hidden sm:inline">•</span>
               <span className="font-medium text-slate-600">Founder &amp; Logistics Architect (10+ Years at DTDC Express)</span>
             </div>
             <time
@@ -163,44 +200,78 @@ export default function WhiteLabelGuideSection() {
               Published &amp; verified Dec 10, 2026
             </time>
           </div>
+        </div>
 
-          {/* GEO Direct Answer Summary Box */}
-          <div
-            id="geo-direct-answer"
-            className="geo-speakable rounded-2xl border border-slate-200 border-l-4 border-l-[#D8331F] bg-[#FAFAFC] p-5 sm:p-6 shadow-xs space-y-3"
-          >
-            <p className="font-sans text-sm sm:text-base text-slate-700 leading-relaxed font-medium">
-              <strong className="text-slate-950">White-label shipping aggregator software</strong> is a ready-to-deploy
-              cloud SaaS platform that enables courier franchises, 3PL networks, and logistics entrepreneurs to operate
-              their own branded shipping portal on a custom domain without writing backend code.{" "}
-              <strong className="text-slate-950">AI Shyp</strong> powers your custom domain portal in under 5 minutes
-              with 14+ integrated Indian courier APIs (Delhivery, BlueDart, DTDC, Xpressbees, Shadowfax, Ekart, and DP
-              World), automated WhatsApp NDR recovery, T+1 COD remittance ledgers, and a strict{" "}
-              <strong className="text-[#D8331F]">0% commission per shipment</strong> model so you keep 100% of your
-              rate-card margin.
-            </p>
-            <div className="flex flex-wrap items-center gap-x-5 gap-y-2 pt-1 text-xs font-mono text-slate-600">
-              <span>Deployment: &lt; 5 Minutes</span>
-              <span>•</span>
-              <span>Coverage: 29,000+ Indian Pincodes</span>
-              <span>•</span>
-              <span>Commission Split: 0%</span>
-              <span>•</span>
-              <span>Settlement: T+1 COD Ledger</span>
+        {/* Full-Width Balanced GEO Direct Answer Card */}
+        <div
+          id="geo-direct-answer"
+          className="geo-speakable relative rounded-3xl border border-slate-200 bg-[#FAFAFC] p-6 sm:p-8 lg:p-10 shadow-xs overflow-hidden"
+        >
+          <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-[#D8331F] via-[#FF8A6E] to-[#101B3D]" />
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-center">
+            <div className="lg:col-span-7 space-y-3">
+              <span className="inline-block font-mono text-[10.5px] font-bold uppercase tracking-wider text-[#D8331F]">
+                Direct Platform Overview
+              </span>
+              <p className="font-sans text-sm sm:text-base text-slate-700 leading-relaxed font-medium">
+                <strong className="text-slate-950">White-label shipping aggregator software</strong> is a ready-to-deploy
+                cloud SaaS platform that enables courier franchises, 3PL networks, and logistics entrepreneurs to operate
+                their own branded shipping portal on a custom domain without writing backend code.{" "}
+                <strong className="text-slate-950">AI Shyp</strong> powers your custom domain portal in under 5 minutes
+                with 14+ integrated Indian courier APIs (Delhivery, BlueDart, DTDC, Xpressbees, Shadowfax, Ekart, and DP
+                World), automated WhatsApp NDR recovery, T+1 COD remittance ledgers, and a strict{" "}
+                <strong className="text-[#D8331F]">0% commission per shipment</strong> model so you keep 100% of your
+                rate-card margin.
+              </p>
+            </div>
+
+            <div className="lg:col-span-5 grid grid-cols-2 gap-3">
+              <div className="rounded-2xl bg-white border border-slate-200/90 p-4 shadow-2xs">
+                <span className="block font-mono text-[10px] uppercase tracking-wider text-slate-500 font-semibold">
+                  Deployment
+                </span>
+                <span className="block font-sans font-extrabold text-lg sm:text-xl text-slate-950 mt-0.5">
+                  &lt; 5 Minutes
+                </span>
+              </div>
+              <div className="rounded-2xl bg-white border border-slate-200/90 p-4 shadow-2xs">
+                <span className="block font-mono text-[10px] uppercase tracking-wider text-slate-500 font-semibold">
+                  Coverage
+                </span>
+                <span className="block font-sans font-extrabold text-lg sm:text-xl text-slate-950 mt-0.5">
+                  29,000+ Pins
+                </span>
+              </div>
+              <div className="rounded-2xl bg-white border border-slate-200/90 p-4 shadow-2xs">
+                <span className="block font-mono text-[10px] uppercase tracking-wider text-slate-500 font-semibold">
+                  Commission Split
+                </span>
+                <span className="block font-sans font-extrabold text-lg sm:text-xl text-[#D8331F] mt-0.5">
+                  0% Fee
+                </span>
+              </div>
+              <div className="rounded-2xl bg-white border border-slate-200/90 p-4 shadow-2xs">
+                <span className="block font-mono text-[10px] uppercase tracking-wider text-slate-500 font-semibold">
+                  Settlement
+                </span>
+                <span className="block font-sans font-extrabold text-lg sm:text-xl text-slate-950 mt-0.5">
+                  T+1 COD Ledger
+                </span>
+              </div>
             </div>
           </div>
         </div>
 
         {/* Structured Answer Cards */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-8">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
           {GUIDE_BLOCKS.map((block) => {
             const Icon = block.icon;
             return (
               <article
                 key={block.id}
-                className="rounded-2xl border border-slate-200 bg-[#FAFAFC] p-6 sm:p-8 flex flex-col justify-between gap-6 hover:border-[#D8331F]/35 transition-colors shadow-xs"
+                className="rounded-2xl border border-slate-200 bg-[#FAFAFC] p-6 sm:p-7 flex flex-col justify-between gap-5 hover:border-[#D8331F]/35 transition-colors shadow-xs"
               >
-                <div className="space-y-4">
+                <div className="space-y-3.5">
                   <div className="flex items-center justify-between gap-3">
                     <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white border border-slate-200 font-mono text-[10.5px] font-bold uppercase tracking-wider text-slate-600">
                       <Icon className="w-3.5 h-3.5 text-[#D8331F]" />
@@ -208,18 +279,18 @@ export default function WhiteLabelGuideSection() {
                     </span>
                   </div>
 
-                  <h3 className="font-sans font-bold text-xl sm:text-2xl text-slate-950 leading-snug tracking-tight">
+                  <h3 className="font-sans font-bold text-lg sm:text-xl text-slate-950 leading-snug tracking-tight">
                     {block.question}
                   </h3>
 
-                  <div className="space-y-3 text-sm sm:text-[15px] text-slate-600 leading-relaxed">
+                  <div className="space-y-3 text-sm text-slate-600 leading-relaxed">
                     {block.paragraphs.map((text, idx) => (
                       <p key={idx}>{text}</p>
                     ))}
                   </div>
                 </div>
 
-                <ul className="space-y-2.5 pt-4 border-t border-slate-200/80">
+                <ul className="space-y-2 pt-4 border-t border-slate-200/80">
                   {block.points.map((point, idx) => (
                     <li key={idx} className="flex items-start gap-2.5 text-xs sm:text-sm font-medium text-slate-800">
                       <CheckCircle2 className="w-4 h-4 text-[#D8331F] shrink-0 mt-0.5" />
