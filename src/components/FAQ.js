@@ -16,6 +16,7 @@ function FAQ({
   items = faqItems,
   subtitle = "Answers for shipping aggregation, franchise operations, RTO/NDR, and delivery optimization for AI Shyp SaaS.",
   maxItems,
+  asH1 = false,
   showSearch = false,
   showCategoryFilter = true,
   showCta = false,
@@ -118,10 +119,17 @@ function FAQ({
         {/* Left Column (Headline, Subtitle, Category Filter Pills, Explore CTA) */}
         <div className="lg:col-span-4 space-y-6 lg:sticky lg:top-28">
           <div>
-            <h2 className="font-sans font-extrabold text-[#D8331F] text-4xl md:text-5xl leading-[1.08] tracking-tight">
-              Everything You <br />
-              Need to Know
-            </h2>
+            {asH1 ? (
+              <h1 className="font-sans font-extrabold text-[#D8331F] text-4xl md:text-5xl leading-[1.08] tracking-tight">
+                Everything You <br />
+                Need to Know
+              </h1>
+            ) : (
+              <h2 className="font-sans font-extrabold text-[#D8331F] text-4xl md:text-5xl leading-[1.08] tracking-tight">
+                Everything You <br />
+                Need to Know
+              </h2>
+            )}
             <p className="text-slate-600 text-sm md:text-base mt-4 leading-relaxed font-medium max-w-sm">
               {subtitle}
             </p>

@@ -5,7 +5,7 @@ import { buildFaqSchema, faqItems } from "../data/faq";
 export const metadata = buildPageMetadata({
   title: "White Label Logistics Portal India | 0% Commission SaaS [Deploy in 5 Mins]",
   description:
-    "Launch your branded shipping aggregator software on your custom domain in 5 minutes. Connect 14+ direct courier APIs (Delhivery, BlueDart, DTDC), automated WhatsApp NDR, 0% margin split, and T+1 COD remittance.",
+    "Launch white-label shipping aggregator software on your domain in 5 mins with 14+ courier APIs, WhatsApp NDR, T+1 COD remittance, and 0% split.",
   path: "/",
   images: ["/aishiplogo.png"],
 });

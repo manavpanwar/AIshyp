@@ -33,15 +33,26 @@ export default function HeroSection() {
               <span className="w-2 h-2 rounded-full bg-[#D8331F] animate-pulse" />
               <span>100% White-Label Shipping Technology</span>
             </div>
-            <h1 className="font-sans font-extrabold text-3xl sm:text-4xl md:text-5xl lg:text-[3.2rem] leading-[1.08] tracking-tight">
+            <h2 className="font-sans font-extrabold text-3xl sm:text-4xl md:text-5xl lg:text-[3.2rem] leading-[1.08] tracking-tight">
               <span className="text-slate-900 block">Build your brand.</span>
               <span className="text-[#D8331F] block">Own your customers.</span>
               <span className="text-slate-900 block">Scale your shipping business.</span>
-            </h1>
+            </h2>
           </div>
 
           <p className="text-slate-700 text-base sm:text-lg leading-relaxed font-sans max-w-xl font-medium">
-            You build the <strong className="font-bold text-slate-900">logistics brand</strong> — we power the technology. Deploy your custom domain shipping platform with <strong className="font-bold text-slate-900">14+ direct courier APIs</strong>, 100% margin control, and unified B2C & B2B operations.
+            You build the <strong className="font-bold text-slate-900">logistics brand</strong> — we power the technology. Deploy your{" "}
+            <Link href="/white-label-branding" className="font-bold text-[#D8331F] underline underline-offset-4 hover:text-[#b82817]">
+              custom domain shipping portal
+            </Link>{" "}
+            with{" "}
+            <Link href="/integration" className="font-bold text-slate-900 underline underline-offset-4 hover:text-[#D8331F]">
+              14+ direct courier APIs
+            </Link>
+            , 100% margin control, and{" "}
+            <Link href="/features" className="font-bold text-slate-900 underline underline-offset-4 hover:text-[#D8331F]">
+              unified B2C &amp; B2B operations
+            </Link>.
           </p>
 
           {/* Software Feature Badges */}

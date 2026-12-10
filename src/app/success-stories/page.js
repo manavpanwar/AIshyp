@@ -20,7 +20,7 @@ import {
 export const metadata = buildPageMetadata({
   title: "Customer Success Stories & Logistics Case Studies | AI Shyp",
   description:
-    "Discover how D2C brands, shipping franchises, and multi-tenant aggregators cut RTO by 48%, unlocked T+1 COD remittance, and unified 14+ courier partners with AI Shyp.",
+    "See how D2C brands and shipping franchises cut RTO by 48%, unlocked T+1 COD remittance, and unified 14+ courier partners using AI Shyp.",
   path: "/success-stories",
   images: ["/aggreshipping.png"],
 });

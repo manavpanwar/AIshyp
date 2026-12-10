@@ -34,15 +34,10 @@ export default function CleanHeroSection() {
         </motion.div>
 
         {/* Clean High-Impact Headline */}
-        <motion.h1
-          initial={{ opacity: 0, y: 25 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 0.1 }}
-          className="font-sans font-extrabold text-4xl sm:text-6xl lg:text-7xl text-slate-950 tracking-tight leading-[1.08]"
-        >
+        <h1 className="font-sans font-extrabold text-4xl sm:text-6xl lg:text-7xl text-slate-950 tracking-tight leading-[1.08]">
           Launch your own <br className="hidden sm:inline" />
           <span className="text-[#D8331F]">shipping aggregator platform.</span>
-        </motion.h1>
+        </h1>
 
         {/* Concise Subheadline (Less Text, High Impact) */}
         <motion.p

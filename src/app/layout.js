@@ -10,6 +10,7 @@ import {
   DEFAULT_DESCRIPTION,
   DEFAULT_OG_IMAGE,
   DEFAULT_TITLE,
+  LAST_UPDATED_ISO,
   SITE_NAME,
   SITE_URL,
   getOrganizationSchema,
@@ -54,6 +55,12 @@ export const metadata = {
   },
   description: DEFAULT_DESCRIPTION,
   applicationName: SITE_NAME,
+  authors: [
+    {
+      name: "Mohit Panwar",
+      url: "https://www.linkedin.com/in/mohitpanwar2111/",
+    },
+  ],
   keywords: [
     "AI Shyp",
     "shipping aggregator platform",
@@ -68,6 +75,10 @@ export const metadata = {
   ],
   alternates: {
     canonical: "/",
+  },
+  other: {
+    "article:modified_time": LAST_UPDATED_ISO,
+    "last-modified": LAST_UPDATED_ISO,
   },
   openGraph: {
     title: DEFAULT_TITLE,

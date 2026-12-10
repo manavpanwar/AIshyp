@@ -5,28 +5,26 @@ import dynamic from "next/dynamic";
 import { motion } from "framer-motion";
 import CleanHeroSection from "../../components/landing/CleanHeroSection";
 import HeroSection from "../../components/landing/HeroSection";
+import GameChangersSection from "../../components/landing/GameChangersSection";
+import BuildVsAIShypSection from "../../components/landing/BuildVsAIShypSection";
+import BusinessAdvantageSection from "../../components/landing/BusinessAdvantageSection";
+import RevenueCalculatorSection from "../../components/landing/RevenueCalculatorSection";
+import LaunchStepsSection from "../../components/landing/LaunchStepsSection";
+import LogisticsNetworkSection from "../../components/landing/LogisticsNetworkSection";
+import RateStripSection from "../../components/landing/RateStripSection";
+import WhiteLabelGuideSection from "../../components/landing/WhiteLabelGuideSection";
+import ClosingCTASection from "../../components/landing/ClosingCTASection";
+import FAQ from "../../components/FAQ";
 import { buildFaqSchema, faqItems } from "../../data/faq";
 import CustomerFeedback from "@/components/landing/customerfeedback";
 
-// Lazy load below-the-fold sections to prevent dev server compilation spikes & RAM freeze on page load
-const GameChangersSection = dynamic(() => import("../../components/landing/GameChangersSection"));
-const BuildVsAIShypSection = dynamic(() => import("../../components/landing/BuildVsAIShypSection"));
-const BusinessAdvantageSection = dynamic(() => import("../../components/landing/BusinessAdvantageSection"));
-const RevenueCalculatorSection = dynamic(() => import("../../components/landing/RevenueCalculatorSection"));
-const LaunchStepsSection = dynamic(() => import("../../components/landing/LaunchStepsSection"));
-const LogisticsNetworkSection = dynamic(() => import("../../components/landing/LogisticsNetworkSection"));
-const RateStripSection = dynamic(() => import("../../components/landing/RateStripSection"));
-const ClosingCTASection = dynamic(() => import("../../components/landing/ClosingCTASection"));
 const MobileLanding = dynamic(() => import("../../components/landing/MobileLanding"));
-const FAQ = dynamic(() => import("../../components/FAQ"));
 
 export default function Main() {
   const homeFaqSchema = buildFaqSchema(faqItems);
   const [isMobile, setIsMobile] = useState(false);
-  const [isMounted, setIsMounted] = useState(false);
 
   useEffect(() => {
-    setIsMounted(true);
     const checkMobile = () => {
       setIsMobile(window.innerWidth < 768);
     };
@@ -34,14 +32,6 @@ export default function Main() {
     window.addEventListener("resize", checkMobile);
     return () => window.removeEventListener("resize", checkMobile);
   }, []);
-
-  if (!isMounted) {
-    return (
-      <div className="w-full min-h-screen bg-white text-slate-900 flex items-center justify-center font-sans">
-        <div className="w-8 h-8 rounded-full border-2 border-[#D8331F] border-t-transparent animate-spin" />
-      </div>
-    );
-  }
 
   const sectionRevealVariant = {
     hidden: { opacity: 0, y: 45 },
@@ -85,6 +75,8 @@ export default function Main() {
           <CustomerFeedback />
 
           <RateStripSection />
+
+          <WhiteLabelGuideSection />
 
           <section className="relative py-10 sm:py-12 md:py-14 px-4 sm:px-8 lg:px-12 border-t border-slate-200 bg-[#F4F6F9]">
             <FAQ items={faqItems} maxItems={4} showExploreMore={true} showCta={false} />

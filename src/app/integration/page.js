@@ -440,7 +440,7 @@ export default function IntegrationPage() {
             </motion.div>
 
             {/* Main Heading */}
-            <motion.h1
+            <motion.h2
               initial={{ opacity: 0, y: 25 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.1 }}
@@ -451,7 +451,7 @@ export default function IntegrationPage() {
               <span className="text-[#7F54B3]">
                 and simplify shipping.
               </span>
-            </motion.h1>
+            </motion.h2>
 
             {/* Description */}
             <motion.p

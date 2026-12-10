@@ -64,7 +64,22 @@ export default function HeroSection() {
               transition={{ duration: 0.6, delay: 0.2 }}
               className="text-slate-600 text-base sm:text-lg font-medium leading-relaxed"
             >
-              Aishyp brings your daily courier activities together through connected web and mobile apps designed to simplify booking, scanning, pickup coordination, and shipment management.
+              Aishyp brings your daily courier activities together through connected web software and the{" "}
+              <Link href="/mobile-app" className="text-[#D8331F] font-semibold underline underline-offset-4">
+                AI Shyp Android courier app
+              </Link>{" "}
+              with{" "}
+              <Link href="/integration" className="text-[#D8331F] font-semibold underline underline-offset-4">
+                14+ direct courier APIs
+              </Link>
+              ,{" "}
+              <Link href="/white-label-branding" className="text-[#D8331F] font-semibold underline underline-offset-4">
+                white-label custom branding
+              </Link>
+              , and{" "}
+              <Link href="/pricing" className="text-[#D8331F] font-semibold underline underline-offset-4">
+                0% commission SaaS pricing
+              </Link>.
             </motion.p>
 
             {/* Primary Message Highlight Box */}

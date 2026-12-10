@@ -39,9 +39,17 @@ export default async function BlogPage() {
         </span>
       </div>
 
-      {/* ── 1. TOP ACTION BAR (RIGHT-ALIGNED & HIGHER UP) ── */}
-      <section className="relative pt-4 pb-3 sm:pt-6 sm:pb-3 px-4 sm:px-8 lg:px-12 border-b border-slate-100">
-        <div className="max-w-6xl mx-auto flex items-center justify-end">
+      {/* ── 1. TOP ACTION BAR & PAGE H1 ── */}
+      <section className="relative pt-4 pb-6 sm:pt-6 sm:pb-8 px-4 sm:px-8 lg:px-12 border-b border-slate-100">
+        <div className="max-w-6xl mx-auto flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+          <div>
+            <h1 className="font-sans font-extrabold text-3xl sm:text-4xl text-slate-950 tracking-tight">
+              AI Shyp Logistics &amp; Shipping Insights
+            </h1>
+            <p className="text-sm text-slate-600 mt-1 font-medium">
+              Playbooks on RTO reduction, WhatsApp NDR automation, courier APIs, and white-label shipping portals.
+            </p>
+          </div>
           <CreateBlogAuthButton />
         </div>
       </section>
@@ -54,9 +62,9 @@ export default async function BlogPage() {
       {/* ── 3. INTERNAL SOLUTIONS CROSS-LINKING MATRIX (MATCHING FEATURES STANDARD) ── */}
       <section className="max-w-5xl mx-auto px-4 sm:px-8 lg:px-12 pb-12">
         <div className="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm text-center space-y-4">
-          <h3 className="text-sm  font-bold text-[#D8331F] uppercase tracking-wider">
+          <h2 className="text-sm font-bold text-[#D8331F] uppercase tracking-wider">
             // Dedicated Solution Portals
-          </h3>
+          </h2>
           <div className="flex flex-wrap justify-center gap-3">
             <Link
               href="/solutions/white-label-logistics-portal-india"

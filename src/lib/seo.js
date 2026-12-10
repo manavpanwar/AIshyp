@@ -6,14 +6,18 @@ export const DEFAULT_OG_IMAGE = "/aishiplogo.png";
 
 export const DEFAULT_TITLE = "AI Shyp | White-Label Logistics Portal & Courier OS [0% Commission]";
 
+export const LAST_UPDATED_ISO = "2026-12-10T12:00:00+05:30";
+export const SITE_PUBLISHED_ISO = "2024-07-01T00:00:00+05:30";
+
 export const DEFAULT_DESCRIPTION =
-  "AI Shyp is India's leading multi-tenant white-label logistics SaaS platform. Launch your branded shipping aggregator portal on a custom domain in 5 minutes with 14+ courier APIs, 0% margin split, T+1 COD remittance, and automated WhatsApp NDR.";
+  "Multi-tenant white-label logistics SaaS in India. Launch your branded shipping portal on a custom domain with 14+ courier APIs and 0% revenue split.";
 
 export function buildPageMetadata({
   title,
   description,
   path = "/",
   images = [DEFAULT_OG_IMAGE],
+  modifiedTime = LAST_UPDATED_ISO,
 }) {
   const canonicalPath = path === "/" ? "/" : path.replace(/\/+$/, "");
   const canonical = canonicalPath === "/" ? SITE_URL : `${SITE_URL}${canonicalPath}`;
@@ -21,8 +25,18 @@ export function buildPageMetadata({
   return {
     title,
     description,
+    authors: [
+      {
+        name: "Mohit Panwar",
+        url: "https://www.linkedin.com/in/mohitpanwar2111/",
+      },
+    ],
     alternates: {
       canonical,
+    },
+    other: {
+      "article:modified_time": modifiedTime,
+      "last-modified": modifiedTime,
     },
     openGraph: {
       title,
@@ -79,6 +93,14 @@ export function getWebSiteSchema() {
     "@type": "WebSite",
     name: SITE_NAME,
     url: SITE_URL,
+    datePublished: SITE_PUBLISHED_ISO,
+    dateModified: LAST_UPDATED_ISO,
+    author: {
+      "@type": "Person",
+      name: "Mohit Panwar",
+      jobTitle: "Founder & Logistics Architect",
+      url: "https://www.linkedin.com/in/mohitpanwar2111/",
+    },
     potentialAction: {
       "@type": "SearchAction",
       target: `${SITE_URL}/features?q={search_term_string}`,
@@ -208,6 +230,14 @@ export function getSoftwareApplicationSchema() {
     applicationCategory: "BusinessApplication / Logistics Software",
     description: "White-label courier aggregation and multi-tenant logistics software for shipping businesses in India.",
     url: SITE_URL,
+    datePublished: SITE_PUBLISHED_ISO,
+    dateModified: LAST_UPDATED_ISO,
+    author: {
+      "@type": "Person",
+      name: "Mohit Panwar",
+      jobTitle: "Founder & Logistics Architect",
+      url: "https://www.linkedin.com/in/mohitpanwar2111/",
+    },
     publisher: {
       "@type": "Organization",
       name: "VizLabs",
@@ -270,6 +300,14 @@ export function getSpeakableSchema(cssSelectors = ["#geo-direct-answer", ".geo-s
   return {
     "@context": "https://schema.org",
     "@type": "WebPage",
+    datePublished: SITE_PUBLISHED_ISO,
+    dateModified: LAST_UPDATED_ISO,
+    author: {
+      "@type": "Person",
+      name: "Mohit Panwar",
+      jobTitle: "Founder & Logistics Architect",
+      url: "https://www.linkedin.com/in/mohitpanwar2111/",
+    },
     speakable: {
       "@type": "SpeakableSpecification",
       cssSelector: cssSelectors,

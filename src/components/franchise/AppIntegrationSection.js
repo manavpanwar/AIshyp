@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState, useMemo } from "react";
+import Link from "next/link";
 import { motion } from "framer-motion";
 import { Smartphone, ScanBarcode, CheckCircle2, ArrowRight, Zap, ShieldCheck, QrCode, Truck, ExternalLink, RefreshCw, Star, RefreshCwIcon, } from "lucide-react";
 import GooglePlayIcon from "./GooglePlayIcon";
@@ -95,15 +96,26 @@ export default function AppIntegrationSection() {
             <span>NOW LIVE ON GOOGLE PLAY STORE</span>
           </div>
 
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-950 tracking-tight leading-tight">
+          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-950 tracking-tight leading-tight">
             Courier Franchise Operations,{" "}
             <span className="bg-gradient-to-r from-red-600 via-rose-600 to-[#D8331F] bg-clip-text text-transparent">
               Right in Your Pocket
             </span>
-          </h2>
+          </h1>
 
           <p className="text-slate-600 text-base sm:text-lg font-medium leading-relaxed">
-            Download the official Android companion app designed for courier franchise owners, counter operators, and field runners. Book consignments, scan physical dockets in seconds, and stay synced with the web platform.
+            Download the official Android companion app designed for courier franchise owners, counter operators, and field runners. Pair mobile docket scanning directly with your{" "}
+            <Link href="/courier-franchise-solutions" className="text-[#D8331F] font-semibold underline underline-offset-4">
+              franchise operations dashboard
+            </Link>
+            ,{" "}
+            <Link href="/integration" className="text-[#D8331F] font-semibold underline underline-offset-4">
+              14+ courier partner APIs
+            </Link>
+            , and{" "}
+            <Link href="/features" className="text-[#D8331F] font-semibold underline underline-offset-4">
+              white-label shipping platform features
+            </Link>.
           </p>
         </div>
 
@@ -121,9 +133,9 @@ export default function AppIntegrationSection() {
 
                 <div>
                   <div className="flex items-center gap-2">
-                    <h3 className="text-xl sm:text-2xl font-extrabold text-slate-950 tracking-tight">
+                    <h2 className="text-xl sm:text-2xl font-extrabold text-slate-950 tracking-tight">
                       AI Shyp Logistics App
-                    </h3>
+                    </h2>
                     <span className="px-2 py-0.5 rounded-full bg-blue-50 text-blue-700 border border-blue-200 text-[10px] font-bold">
                       Official
                     </span>
@@ -436,7 +448,12 @@ export default function AppIntegrationSection() {
         <AppScreenshotsCarousel />
 
         {/* ── 4 APP PILLARS / KEY ADVANTAGES ── */}
-        <div className="mt-16 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div className="mt-16 mb-8 text-center">
+          <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-950 tracking-tight">
+            Mobile Capabilities Built for Franchise Counters &amp; Riders
+          </h2>
+        </div>
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
           {APP_FEATURES.map((feat, idx) => {
             const Icon = feat.icon;
 

@@ -88,7 +88,19 @@ export default function CourierFranchiseSoftwarePage() {
           transition={{ duration: 0.6, delay: 0.2 }}
           className="text-slate-600 text-base sm:text-lg font-medium max-w-3xl mx-auto leading-relaxed"
         >
-          Empower your regional shipping network with centralized multi-courier booking, cash collection controls, automated WhatsApp NDR recovery, and sub-agent management across 29,000+ Indian pincodes.
+          Empower your regional shipping network with centralized{" "}
+          <Link href="/integration" className="text-[#D8331F] font-semibold underline underline-offset-4">
+            multi-courier API booking
+          </Link>
+          , cash collection controls,{" "}
+          <Link href="/solutions/rto-ndr-automation" className="text-[#D8331F] font-semibold underline underline-offset-4">
+            automated WhatsApp NDR recovery
+          </Link>
+          , and sub-agent management across 29,000+ Indian pincodes with the{" "}
+          <Link href="/mobile-app" className="text-[#D8331F] font-semibold underline underline-offset-4">
+            AI Shyp Android courier app
+          </Link>
+          .
         </motion.p>
 
         <motion.div

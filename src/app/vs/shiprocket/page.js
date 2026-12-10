@@ -126,7 +126,23 @@ export default function ShiprocketComparisonPage() {
           transition={{ duration: 0.6, delay: 0.2 }}
           className="text-slate-600 text-sm sm:text-base font-medium max-w-2xl mx-auto leading-relaxed"
         >
-          Why leading shipping aggregators, courier franchises, and e-commerce brands choose AI Shyp over Shiprocket to build their own independent logistics enterprise.
+          Why leading shipping aggregators,{" "}
+          <Link href="/courier-franchise-solutions" className="text-[#D8331F] font-semibold underline underline-offset-4">
+            courier franchises
+          </Link>
+          , and e-commerce brands choose AI Shyp over Shiprocket for{" "}
+          <Link href="/features" className="text-[#D8331F] font-semibold underline underline-offset-4">
+            full white-label software control
+          </Link>
+          ,{" "}
+          <Link href="/integration" className="text-[#D8331F] font-semibold underline underline-offset-4">
+            14+ direct courier APIs
+          </Link>
+          , and{" "}
+          <Link href="/pricing" className="text-[#D8331F] font-semibold underline underline-offset-4">
+            0% commission pricing
+          </Link>
+          .
         </motion.p>
       </section>
 

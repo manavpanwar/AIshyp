@@ -81,7 +81,19 @@ export default function RtoNdrAutomationPage() {
           transition={{ duration: 0.6, delay: 0.2 }}
           className="text-slate-600 text-base sm:text-lg font-medium max-w-3xl mx-auto leading-relaxed"
         >
-          Stop losing profit to double freight charges. AIShyp ingests delivery exception logs in under 10 seconds and triggers interactive WhatsApp workflows to recover failed orders before they turn into returns.
+          Stop losing profit to double freight charges. AIShyp ingests delivery exception logs from{" "}
+          <Link href="/integration" className="text-[#D8331F] font-semibold underline underline-offset-4">
+            14+ integrated courier APIs
+          </Link>{" "}
+          in under 10 seconds and triggers interactive{" "}
+          <Link href="/white-label-branding" className="text-[#D8331F] font-semibold underline underline-offset-4">
+            branded WhatsApp workflows
+          </Link>{" "}
+          across our{" "}
+          <Link href="/pricing" className="text-[#D8331F] font-semibold underline underline-offset-4">
+            0% commission shipping plans
+          </Link>{" "}
+          to recover failed orders before they turn into returns.
         </motion.p>
 
         <motion.div

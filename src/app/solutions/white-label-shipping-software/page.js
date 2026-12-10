@@ -134,7 +134,22 @@ export default function WhiteLabelShippingSoftwarePage() {
           transition={{ duration: 0.6, delay: 0.2 }}
           className="text-slate-600 text-base sm:text-lg font-medium max-w-3xl mx-auto leading-relaxed"
         >
-          Launch your own branded courier aggregator portal on your custom domain (<code className="bg-slate-100 px-2 py-0.5 rounded text-slate-900  text-sm">ship.yourbrand.com</code>). Connect 14+ direct courier APIs (Delhivery, BlueDart, DTDC, Xpressbees), automate WhatsApp NDR recovery, and keep 100% of your gross profit margins.
+          Launch your own{" "}
+          <Link href="/white-label-branding" className="text-[#D8331F] font-semibold underline underline-offset-4">
+            branded courier aggregator portal
+          </Link>{" "}
+          on your custom domain (<code className="bg-slate-100 px-2 py-0.5 rounded text-slate-900 text-sm">ship.yourbrand.com</code>). Connect{" "}
+          <Link href="/integration" className="text-[#D8331F] font-semibold underline underline-offset-4">
+            14+ direct courier APIs
+          </Link>{" "}
+          (Delhivery, BlueDart, DTDC, Xpressbees), automate{" "}
+          <Link href="/solutions/rto-ndr-automation" className="text-[#D8331F] font-semibold underline underline-offset-4">
+            WhatsApp NDR recovery
+          </Link>
+          , and keep 100% of your gross profit margins across all{" "}
+          <Link href="/features" className="text-[#D8331F] font-semibold underline underline-offset-4">
+            shipping SaaS features
+          </Link>.
         </motion.p>
 
         <motion.div

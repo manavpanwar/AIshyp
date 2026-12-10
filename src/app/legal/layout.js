@@ -3,7 +3,7 @@ import { buildPageMetadata } from "../../lib/seo";
 export const metadata = buildPageMetadata({
   title: "Legal, Trust & Policies | AI Shyp Logistics OS & Mobile App",
   description:
-    "Comprehensive legal suite for AI Shyp multi-carrier shipping SaaS, web portal, APIs, and mobile application (Privacy Policy, Terms of Service, Cancellation & Refund).",
+    "Read legal policies for the AI Shyp multi-carrier shipping SaaS, APIs, and mobile app, including Privacy Policy, Terms, and Refund Policy.",
   path: "/legal",
   images: ["/AIship1.png"],
 });
