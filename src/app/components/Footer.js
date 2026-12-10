@@ -47,6 +47,7 @@ export default function Footer() {
   const links = {
     Company: [
       { label: "About Us", href: "/about" },
+      { label: "Culture & Careers", href: "/culture" },
       { label: "Success Stories", href: "/success-stories" },
       { label: "Logistics Blog", href: "/blog" },
       { label: "Shipping Encyclopedia", href: "/encyclopedia" },

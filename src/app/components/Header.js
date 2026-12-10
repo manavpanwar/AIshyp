@@ -11,6 +11,7 @@ import {
   Sparkles,
   FileText,
   Megaphone,
+  HeartHandshake,
 } from "lucide-react";
 
 export default function Header() {
@@ -101,7 +102,9 @@ export default function Header() {
     pathname === "/success-stories" ||
     pathname?.startsWith("/success-stories") ||
     pathname === "/white-label-branding" ||
-    pathname?.startsWith("/white-label-branding");
+    pathname?.startsWith("/white-label-branding") ||
+    pathname === "/culture" ||
+    pathname?.startsWith("/culture");
 
   return (
     <>
@@ -334,6 +337,28 @@ export default function Header() {
                       </div>
                       <div className="text-[11px] text-slate-500 font-normal leading-snug mt-0.5">
                         Packaging, fleet wraps, marketing collateral &amp; playbooks.
+                      </div>
+                    </div>
+                  </Link>
+
+                  {/* Resource 4: Culture @ AI Shyp */}
+                  <Link
+                    href="/culture"
+                    onClick={() => setResourcesDropdownOpen(false)}
+                    className="flex items-start gap-3 p-2.5 rounded-xl hover:bg-emerald-50/70 transition-colors group text-left"
+                  >
+                    <div className="w-8 h-8 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0 border border-emerald-100 group-hover:scale-105 transition-transform">
+                      <HeartHandshake className="w-4 h-4" />
+                    </div>
+                    <div>
+                      <div className="text-xs font-extrabold text-slate-900 group-hover:text-emerald-600 transition-colors flex items-center gap-1.5">
+                        <span>Culture @ AI Shyp</span>
+                        <span className="px-1.5 py-0.2 rounded bg-emerald-100 text-emerald-700 text-[9px] font-mono font-bold">
+                          LIFE
+                        </span>
+                      </div>
+                      <div className="text-[11px] text-slate-500 font-normal leading-snug mt-0.5">
+                        Life at AI Shyp, team celebrations &amp; office moments.
                       </div>
                     </div>
                   </Link>
@@ -593,7 +618,24 @@ export default function Header() {
               </div>
             </Link>
 
-
+            <Link
+              href="/culture"
+              onClick={() => setMenuOpen(false)}
+              className="flex items-center gap-2.5 p-2 rounded-lg hover:bg-emerald-50/70 text-xs font-bold text-slate-800"
+            >
+              <div className="w-7 h-7 rounded-md bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0">
+                <HeartHandshake className="w-3.5 h-3.5" />
+              </div>
+              <div>
+                <div className="flex items-center gap-1.5">
+                  <span>Culture @ AI Shyp</span>
+                  <span className="px-1.5 py-0.2 rounded bg-emerald-100 text-emerald-700 text-[8px] font-mono font-bold">
+                    LIFE
+                  </span>
+                </div>
+                <div className="text-[10px] text-slate-500 font-normal">Team moments &amp; office culture</div>
+              </div>
+            </Link>
           </div>
         </div>
 
