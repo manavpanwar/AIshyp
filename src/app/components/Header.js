@@ -12,6 +12,7 @@ import {
   FileText,
   Megaphone,
   HeartHandshake,
+  Building2,
 } from "lucide-react";
 
 export default function Header() {
@@ -21,9 +22,12 @@ export default function Header() {
   const [mobileIntegrationOpen, setMobileIntegrationOpen] = useState(false);
   const [resourcesDropdownOpen, setResourcesDropdownOpen] = useState(false);
   const [mobileResourcesOpen, setMobileResourcesOpen] = useState(false);
+  const [aboutDropdownOpen, setAboutDropdownOpen] = useState(false);
+  const [mobileAboutOpen, setMobileAboutOpen] = useState(false);
   const pathname = usePathname();
   const dropdownTimeoutRef = useRef(null);
   const resourcesTimeoutRef = useRef(null);
+  const aboutTimeoutRef = useRef(null);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -42,6 +46,7 @@ export default function Header() {
     return () => {
       if (dropdownTimeoutRef.current) clearTimeout(dropdownTimeoutRef.current);
       if (resourcesTimeoutRef.current) clearTimeout(resourcesTimeoutRef.current);
+      if (aboutTimeoutRef.current) clearTimeout(aboutTimeoutRef.current);
     };
   }, []);
 
@@ -52,16 +57,20 @@ export default function Header() {
         setMenuOpen(false);
         setMobileIntegrationOpen(false);
         setMobileResourcesOpen(false);
+        setMobileAboutOpen(false);
         setResourcesDropdownOpen(false);
         setIntegrationDropdownOpen(false);
+        setAboutDropdownOpen(false);
       }
     };
     if (mediaQuery.matches) {
       setMenuOpen(false);
       setMobileIntegrationOpen(false);
       setMobileResourcesOpen(false);
+      setMobileAboutOpen(false);
       setResourcesDropdownOpen(false);
       setIntegrationDropdownOpen(false);
+      setAboutDropdownOpen(false);
     }
     mediaQuery.addEventListener("change", closeMenuOnDesktop);
     return () => mediaQuery.removeEventListener("change", closeMenuOnDesktop);
@@ -89,6 +98,17 @@ export default function Header() {
     }, 150);
   };
 
+  const handleMouseEnterAbout = () => {
+    if (aboutTimeoutRef.current) clearTimeout(aboutTimeoutRef.current);
+    setAboutDropdownOpen(true);
+  };
+
+  const handleMouseLeaveAbout = () => {
+    aboutTimeoutRef.current = setTimeout(() => {
+      setAboutDropdownOpen(false);
+    }, 150);
+  };
+
   const isIntegrationActive =
     pathname === "/integration" ||
     pathname?.startsWith("/integration") ||
@@ -102,9 +122,14 @@ export default function Header() {
     pathname === "/success-stories" ||
     pathname?.startsWith("/success-stories") ||
     pathname === "/white-label-branding" ||
-    pathname?.startsWith("/white-label-branding") ||
+    pathname?.startsWith("/white-label-branding");
+
+  const isAboutActive =
+    pathname === "/about" ||
+    pathname?.startsWith("/about") ||
     pathname === "/culture" ||
-    pathname?.startsWith("/culture");
+    pathname?.startsWith("/culture") ||
+    pathname === "/culture-at-aishyp";
 
   return (
     <>
@@ -340,11 +365,75 @@ export default function Header() {
                       </div>
                     </div>
                   </Link>
+                </div>
+              </div>
+            </div>
 
-                  {/* Resource 4: Culture @ AI Shyp */}
+
+            <Link
+              href="/blog"
+              className={`text-sm font-sans transition-all duration-200 whitespace-nowrap relative ${pathname === "/blog" || pathname?.startsWith("/blog/")
+                ? "text-[#D8331F] font-extrabold after:content-[''] after:absolute after:-bottom-1.5 after:left-0 after:w-full after:h-[2.5px] after:bg-[#D8331F] after:rounded-full"
+                : "text-slate-700 hover:text-[#D8331F] font-semibold"
+                }`}
+            >
+              Blog
+            </Link>
+
+            {/* About Us Dropdown */}
+            <div
+              className="relative"
+              onMouseEnter={handleMouseEnterAbout}
+              onMouseLeave={handleMouseLeaveAbout}
+            >
+              <button
+                type="button"
+                onClick={() => setAboutDropdownOpen((prev) => !prev)}
+                className={`text-sm font-sans flex items-center gap-1 transition-all duration-200 whitespace-nowrap relative cursor-pointer ${isAboutActive
+                  ? "text-[#D8331F] font-extrabold after:content-[''] after:absolute after:-bottom-1.5 after:left-0 after:w-full after:h-[2.5px] after:bg-[#D8331F] after:rounded-full"
+                  : "text-slate-700 hover:text-[#D8331F] font-semibold"
+                  }`}
+                aria-expanded={aboutDropdownOpen}
+                aria-haspopup="true"
+              >
+                <span>About Us</span>
+                <ChevronDown
+                  className={`w-3.5 h-3.5 transition-transform duration-200 ${aboutDropdownOpen ? "rotate-180 text-[#D8331F]" : ""
+                    }`}
+                />
+              </button>
+
+              {/* Desktop About Us Sublink Dropdown */}
+              <div
+                className={`absolute top-full left-1/2 -translate-x-1/2 pt-3 w-80 transition-all duration-200 z-50 ${aboutDropdownOpen
+                  ? "opacity-100 translate-y-0 pointer-events-auto"
+                  : "opacity-0 -translate-y-2 pointer-events-none"
+                  }`}
+              >
+                <div className="bg-white/95 backdrop-blur-xl rounded-2xl border border-slate-200 shadow-[0_12px_36px_rgba(15,23,42,0.12)] p-2 space-y-1">
+                  {/* About Us Link */}
+                  <Link
+                    href="/about"
+                    onClick={() => setAboutDropdownOpen(false)}
+                    className="flex items-start gap-3 p-2.5 rounded-xl hover:bg-blue-50/70 transition-colors group text-left"
+                  >
+                    <div className="w-8 h-8 rounded-lg bg-blue-50 text-blue-600 flex items-center justify-center shrink-0 border border-blue-100 group-hover:scale-105 transition-transform">
+                      <Building2 className="w-4 h-4" />
+                    </div>
+                    <div>
+                      <div className="text-xs font-extrabold text-slate-900 group-hover:text-blue-600 transition-colors">
+                        About Us
+                      </div>
+                      <div className="text-[11px] text-slate-500 font-normal leading-snug mt-0.5">
+                        Our white-label vision, narrative milestones &amp; core team.
+                      </div>
+                    </div>
+                  </Link>
+
+                  {/* Culture @ AI Shyp Link */}
                   <Link
                     href="/culture"
-                    onClick={() => setResourcesDropdownOpen(false)}
+                    onClick={() => setAboutDropdownOpen(false)}
                     className="flex items-start gap-3 p-2.5 rounded-xl hover:bg-emerald-50/70 transition-colors group text-left"
                   >
                     <div className="w-8 h-8 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0 border border-emerald-100 group-hover:scale-105 transition-transform">
@@ -365,27 +454,6 @@ export default function Header() {
                 </div>
               </div>
             </div>
-
-
-            <Link
-              href="/blog"
-              className={`text-sm font-sans transition-all duration-200 whitespace-nowrap relative ${pathname === "/blog" || pathname?.startsWith("/blog/")
-                ? "text-[#D8331F] font-extrabold after:content-[''] after:absolute after:-bottom-1.5 after:left-0 after:w-full after:h-[2.5px] after:bg-[#D8331F] after:rounded-full"
-                : "text-slate-700 hover:text-[#D8331F] font-semibold"
-                }`}
-            >
-              Blog
-            </Link>
-
-            <Link
-              href="/about"
-              className={`text-sm font-sans transition-all duration-200 whitespace-nowrap relative ${pathname === "/about" || pathname?.startsWith("/about")
-                ? "text-[#D8331F] font-extrabold after:content-[''] after:absolute after:-bottom-1.5 after:left-0 after:w-full after:h-[2.5px] after:bg-[#D8331F] after:rounded-full"
-                : "text-slate-700 hover:text-[#D8331F] font-semibold"
-                }`}
-            >
-              About Us
-            </Link>
 
             <Link
               href="/contact"
@@ -617,6 +685,54 @@ export default function Header() {
                 <div className="text-[10px] text-slate-500 font-normal">Collateral, fleet wraps &amp; playbooks</div>
               </div>
             </Link>
+          </div>
+        </div>
+
+        {/* Blog */}
+        <Link
+          href="/blog"
+          onClick={() => setMenuOpen(false)}
+          className={`text-base font-sans transition-colors ${pathname === "/blog" || pathname?.startsWith("/blog/")
+            ? "text-[#D8331F] font-extrabold bg-red-50 px-3.5 py-2 rounded-xl border border-red-200/80"
+            : "text-slate-700 hover:text-slate-900 font-semibold py-2 border-b border-slate-100"
+            }`}
+        >
+          Blog
+        </Link>
+
+        {/* Mobile About Us with Collapsible Sublinks */}
+        <div className="border-b border-slate-100 py-1">
+          <button
+            type="button"
+            onClick={() => setMobileAboutOpen((prev) => !prev)}
+            className="w-full flex items-center justify-between text-base font-sans font-semibold text-slate-700 hover:text-slate-900 py-2 cursor-pointer"
+          >
+            <span className={isAboutActive ? "text-[#D8331F] font-extrabold" : ""}>
+              About Us
+            </span>
+            <ChevronDown
+              className={`w-4 h-4 transition-transform duration-200 ${mobileAboutOpen ? "rotate-180 text-[#D8331F]" : "text-slate-400"
+                }`}
+            />
+          </button>
+
+          <div
+            className={`space-y-2 pl-3 pt-1 pb-2 transition-all duration-200 ${mobileAboutOpen ? "block" : "hidden"
+              }`}
+          >
+            <Link
+              href="/about"
+              onClick={() => setMenuOpen(false)}
+              className="flex items-center gap-2.5 p-2 rounded-lg hover:bg-blue-50/70 text-xs font-bold text-slate-800"
+            >
+              <div className="w-7 h-7 rounded-md bg-blue-50 text-blue-600 flex items-center justify-center shrink-0">
+                <Building2 className="w-3.5 h-3.5" />
+              </div>
+              <div>
+                <div>About Us</div>
+                <div className="text-[10px] text-slate-500 font-normal">Vision, milestones &amp; core team</div>
+              </div>
+            </Link>
 
             <Link
               href="/culture"
@@ -638,30 +754,6 @@ export default function Header() {
             </Link>
           </div>
         </div>
-
-        {/* Blog */}
-        <Link
-          href="/blog"
-          onClick={() => setMenuOpen(false)}
-          className={`text-base font-sans transition-colors ${pathname === "/blog" || pathname?.startsWith("/blog/")
-            ? "text-[#D8331F] font-extrabold bg-red-50 px-3.5 py-2 rounded-xl border border-red-200/80"
-            : "text-slate-700 hover:text-slate-900 font-semibold py-2 border-b border-slate-100"
-            }`}
-        >
-          Blog
-        </Link>
-
-        {/* About Us */}
-        <Link
-          href="/about"
-          onClick={() => setMenuOpen(false)}
-          className={`text-base font-sans transition-colors ${pathname === "/about" || pathname?.startsWith("/about")
-            ? "text-[#D8331F] font-extrabold bg-red-50 px-3.5 py-2 rounded-xl border border-red-200/80"
-            : "text-slate-700 hover:text-slate-900 font-semibold py-2 border-b border-slate-100"
-            }`}
-        >
-          About Us
-        </Link>
 
         {/* Contact Us */}
         <Link
