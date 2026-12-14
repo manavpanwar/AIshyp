@@ -44,7 +44,7 @@ export default function MobileLanding() {
     <div className="w-full min-h-screen text-slate-900 pt-24 pb-16 px-5 space-y-16 bg-[#FAFAFC] overflow-x-hidden">
       {/* ── HERO MOBILE ── */}
       <section className="text-center mobile-fade-in opacity-0 translate-y-6 transition-all duration-700 space-y-4">
-        <span className="px-4 py-1.5 rounded-full text-xs font-mono font-bold uppercase tracking-widest text-[#D8331F] bg-red-50 border border-red-200/80 inline-block shadow-2xs">
+        <span className="px-4 py-1.5 rounded-full text-xs font-mono font-bold uppercase tracking-widest text-red-700 bg-red-50 border border-red-200/80 inline-block shadow-2xs">
           White-Label Logistics OS
         </span>
         
@@ -106,7 +106,7 @@ export default function MobileLanding() {
           {/* Pillar 01 */}
           <div className="bg-white border border-slate-200 text-slate-900 rounded-2xl p-5 space-y-3 shadow-md border-t-4 border-t-[#D8331F]">
             <div className="flex items-center justify-between">
-              <span className="text-xs font-mono font-extrabold text-[#D8331F] bg-red-50 border border-red-200 px-2.5 py-0.5 rounded-full">01 • Digital Empire OS</span>
+              <span className="text-xs font-mono font-extrabold text-red-700 bg-red-50 border border-red-200 px-2.5 py-0.5 rounded-full">01 • Digital Empire OS</span>
               <span className="text-xl">🚀</span>
             </div>
             <h3 className="font-sans font-extrabold text-slate-950 text-lg">Go Digital Instantly</h3>
@@ -185,7 +185,7 @@ export default function MobileLanding() {
       {/* ── CARRIER LOGOS MOBILE GRID ── */}
       <section className="text-center mobile-fade-in opacity-0 translate-y-6 transition-all duration-700 space-y-4">
         <div>
-          <p className="text-[11px] font-mono font-bold text-slate-400 uppercase tracking-widest">
+          <p className="text-[11px] font-mono font-bold text-slate-600 uppercase tracking-widest">
             Pre-Integrated Carrier Networks
           </p>
           <h2 className="font-sans font-extrabold text-slate-950 text-2xl mt-1">

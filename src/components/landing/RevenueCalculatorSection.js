@@ -76,18 +76,21 @@ export default function RevenueCalculatorSection() {
           {/* Slider 1: Monthly Shipments */}
           <div className="space-y-1.5 font-mono">
             <div className="flex justify-between items-center text-xs">
-              <span className="text-slate-600 font-bold">Monthly Network Orders:</span>
+              <label htmlFor="monthly-shipments-slider" className="text-slate-700 font-bold">
+                Monthly Network Orders:
+              </label>
               <span className="text-slate-900 font-extrabold text-xs bg-white px-2.5 py-0.5 rounded-md border border-slate-200">
-                {monthlyShipments.toLocaleString()} Orders / Mo
+                {monthlyShipments.toLocaleString("en-IN")} Orders / Mo
               </span>
             </div>
             <input
+              id="monthly-shipments-slider"
               type="range"
               min="1000"
               max="50000"
               step="1000"
               value={monthlyShipments}
-              onChange={(e) => setMonthlyShipments(parseInt(e.target.value))}
+              onChange={(e) => setMonthlyShipments(parseInt(e.target.value, 10))}
               className="w-full accent-[#D8331F] cursor-pointer h-1.5 bg-slate-200 rounded-lg"
             />
           </div>
@@ -95,18 +98,21 @@ export default function RevenueCalculatorSection() {
           {/* Slider 2: Average Markup per Order */}
           <div className="space-y-1.5 font-mono">
             <div className="flex justify-between items-center text-xs">
-              <span className="text-slate-600 font-bold">Your Set Margin Markup per Parcel:</span>
-              <span className="text-[#D8331F] font-extrabold text-xs bg-white px-2.5 py-0.5 rounded-md border border-slate-200">
+              <label htmlFor="markup-per-shipment-slider" className="text-slate-700 font-bold">
+                Your Set Margin Markup per Parcel:
+              </label>
+              <span className="text-red-700 font-extrabold text-xs bg-white px-2.5 py-0.5 rounded-md border border-slate-200">
                 +₹{markupPerShipment} / Parcel
               </span>
             </div>
             <input
+              id="markup-per-shipment-slider"
               type="range"
               min="5"
               max="100"
               step="5"
               value={markupPerShipment}
-              onChange={(e) => setMarkupPerShipment(parseInt(e.target.value))}
+              onChange={(e) => setMarkupPerShipment(parseInt(e.target.value, 10))}
               className="w-full accent-[#D8331F] cursor-pointer h-1.5 bg-slate-200 rounded-lg"
             />
           </div>
@@ -114,21 +120,21 @@ export default function RevenueCalculatorSection() {
           {/* Calculated Output Display Cards */}
           <div className="grid sm:grid-cols-2 gap-3 font-mono">
             <div className="bg-white p-3.5 sm:p-4 rounded-xl border border-slate-200 shadow-2xs space-y-0.5">
-              <p className="text-[9px] text-slate-400 font-bold uppercase">Estimated Monthly Profit</p>
+              <p className="text-[9px] text-slate-600 font-bold uppercase">Estimated Monthly Profit</p>
               <p className="text-xl sm:text-2xl font-extrabold text-slate-900 font-sans">
-                ₹{monthlyProfit.toLocaleString()}
+                ₹{monthlyProfit.toLocaleString("en-IN")}
               </p>
-              <p className="text-[10px] text-emerald-600 font-bold pt-0.5">
+              <p className="text-[10px] text-emerald-700 font-bold pt-0.5">
                 ✓ Retained 100% By You
               </p>
             </div>
 
             <div className="bg-white p-3.5 sm:p-4 rounded-xl border border-slate-200 shadow-2xs space-y-0.5">
-              <p className="text-[9px] text-slate-400 font-bold uppercase">Estimated Annual Revenue</p>
-              <p className="text-xl sm:text-2xl font-extrabold text-[#D8331F] font-sans">
-                ₹{annualProfit.toLocaleString()}
+              <p className="text-[9px] text-slate-600 font-bold uppercase">Estimated Annual Revenue</p>
+              <p className="text-xl sm:text-2xl font-extrabold text-red-700 font-sans">
+                ₹{annualProfit.toLocaleString("en-IN")}
               </p>
-              <p className="text-[10px] text-slate-500 font-medium pt-0.5">
+              <p className="text-[10px] text-slate-600 font-medium pt-0.5">
                 Zero Revenue Share Paid
               </p>
             </div>

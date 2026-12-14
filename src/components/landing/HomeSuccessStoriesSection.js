@@ -15,7 +15,7 @@ export default function HomeSuccessStoriesSection() {
         {/* Section Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
           <div className="space-y-2 max-w-2xl">
-            <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-mono font-bold text-[#D8331F] bg-red-50 border border-red-200/80">
+            <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-mono font-bold text-red-700 bg-red-50 border border-red-200/80">
               <Sparkles className="w-3 h-3 text-[#D8331F]" />
               <span>// Customer Success Stories</span>
             </div>

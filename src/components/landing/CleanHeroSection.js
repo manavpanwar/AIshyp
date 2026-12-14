@@ -27,7 +27,7 @@ export default function CleanHeroSection() {
           initial={{ opacity: 0, y: 15 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5 }}
-          className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-red-50 border border-red-200/80 text-[#D8331F] font-mono text-xs font-bold shadow-2xs"
+          className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-red-50 border border-red-200/80 text-red-700 font-mono text-xs font-bold shadow-2xs"
         >
           <span className="w-2 h-2 rounded-full bg-[#D8331F] animate-pulse" />
           <span>White-Label Logistics OS</span>
@@ -89,7 +89,7 @@ export default function CleanHeroSection() {
           transition={{ duration: 0.6, delay: 0.4 }}
           className="pt-10 space-y-4 w-full"
         >
-          <p className="text-[11px] font-mono font-bold text-slate-400 uppercase tracking-widest">
+          <p className="text-[11px] font-mono font-bold text-slate-600 uppercase tracking-widest">
             Pre-Integrated With 14+ Top Carrier Networks
           </p>
           <div className="flex items-center justify-center gap-3 sm:gap-6 md:gap-8 flex-nowrap overflow-hidden py-1 opacity-85 hover:opacity-100 transition-opacity duration-300">

@@ -68,7 +68,7 @@ export default function LaunchStepsSection() {
               <div className="space-y-2.5">
                 <div className="flex items-center justify-between">
                   <span className="text-2xl">{s.icon}</span>
-                  <span className="text-[10px] font-mono font-extrabold text-[#D8331F] bg-red-50 px-2 py-0.5 rounded-md border border-red-200">
+                  <span className="text-[10px] font-mono font-extrabold text-red-700 bg-red-50 px-2 py-0.5 rounded-md border border-red-200">
                     Step {s.step}
                   </span>
                 </div>

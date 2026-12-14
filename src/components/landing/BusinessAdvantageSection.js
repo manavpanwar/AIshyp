@@ -116,7 +116,7 @@ export default function BusinessAdvantageSection() {
                 <div className="space-y-1 pt-0.5 font-mono text-[11px]">
                   {cap.features.map((feat) => (
                     <div key={feat} className="flex items-center gap-1.5 text-slate-700">
-                      <span className="w-3.5 h-3.5 rounded bg-red-50 text-[#D8331F] flex items-center justify-center font-bold text-[9px] shrink-0">✓</span>
+                      <span className="w-3.5 h-3.5 rounded bg-red-50 text-red-700 flex items-center justify-center font-bold text-[9px] shrink-0">✓</span>
                       <span>{feat}</span>
                     </div>
                   ))}

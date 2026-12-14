@@ -8,7 +8,7 @@ const PILLARS = [
     id: "01",
     num: "01",
     badge: "100% White-Label",
-    badgeColor: "bg-red-50 text-[#D8331F] border-red-200",
+    badgeColor: "bg-red-50 text-red-700 border-red-200",
     title: "Your Logo. Your Domain. Your Colors.",
     tagline: "Customers see your brand on every screen, invoice, and label — never AI Shyp.",
     highlights: [

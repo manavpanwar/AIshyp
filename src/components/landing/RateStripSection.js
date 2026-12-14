@@ -193,12 +193,12 @@ export default function RateStripSection() {
             {/* Code Body & Response */}
             <div className="p-4 space-y-3 bg-slate-950 text-slate-300 text-[11px] leading-relaxed overflow-x-auto">
               <div className="space-y-1">
-                <span className="text-[9px] font-bold text-slate-500 uppercase tracking-widest block">// Request Payload</span>
+                <span className="text-[9px] font-bold text-slate-400 uppercase tracking-widest block">// Request Payload</span>
                 <pre className="text-emerald-300 font-mono overflow-x-auto">{activeTab.code}</pre>
               </div>
 
               <div className="pt-2 border-t border-slate-800/80 space-y-1">
-                <div className="flex items-center justify-between text-[9px] font-bold text-slate-500 uppercase tracking-widest">
+                <div className="flex items-center justify-between text-[9px] font-bold text-slate-400 uppercase tracking-widest">
                   <span>// Live Response (200 OK • sub-100ms)</span>
                   <span className="text-emerald-400 font-mono">Status: 200 OK</span>
                 </div>

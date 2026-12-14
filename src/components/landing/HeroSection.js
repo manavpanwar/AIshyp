@@ -29,7 +29,7 @@ export default function HeroSection() {
           className="lg:col-span-6 space-y-5 z-20"
         >
           <div className="space-y-3 pt-1">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-red-50 border border-red-200/80 text-[#D8331F] text-xs font-bold shadow-2xs">
+            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-red-50 border border-red-200/80 text-red-700 text-xs font-bold shadow-2xs">
               <span className="w-2 h-2 rounded-full bg-[#D8331F] animate-pulse" />
               <span>100% White-Label Shipping Technology</span>
             </div>
@@ -60,7 +60,7 @@ export default function HeroSection() {
             <span className="bg-slate-100/80 border border-slate-200/80 px-3.5 py-1.5 rounded-full text-slate-800 font-bold shadow-2xs">
               🌐 Your Domain & Colors
             </span>
-            <span className="bg-red-50 border border-red-200/80 px-3.5 py-1.5 rounded-full text-[#D8331F] font-bold shadow-2xs">
+            <span className="bg-red-50 border border-red-200/80 px-3.5 py-1.5 rounded-full text-red-700 font-bold shadow-2xs">
               ⚡ 100% Margin Control
             </span>
             <span className="bg-emerald-50 border border-emerald-200/80 px-3.5 py-1.5 rounded-full text-emerald-700 font-bold shadow-2xs">

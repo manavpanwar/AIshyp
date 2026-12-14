@@ -155,7 +155,7 @@ export default function WhiteLabelGuideSection() {
         {/* Centered Header + Author Byline */}
         <div className="max-w-4xl mx-auto text-center space-y-5">
           <div className="flex flex-wrap items-center justify-center gap-2.5">
-            <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-red-50 border border-red-200/80 text-[#D8331F] font-mono text-[11px] font-bold uppercase tracking-wider">
+            <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-red-50 border border-red-200/80 text-red-700 font-mono text-[11px] font-bold uppercase tracking-wider">
               <span className="w-1.5 h-1.5 rounded-full bg-[#D8331F]" />
               White-Label Platform Guide
             </span>

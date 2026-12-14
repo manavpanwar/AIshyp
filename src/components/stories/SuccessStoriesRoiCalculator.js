@@ -77,12 +77,13 @@ export default function SuccessStoriesRoiCalculator() {
             {/* Slider 1: Monthly Shipments */}
             <div className="space-y-2.5">
               <div className="flex justify-between items-center text-xs">
-                <span className="font-bold text-slate-300">Monthly Shipment Volume:</span>
+                <label htmlFor="roi-monthly-orders" className="font-bold text-slate-300">Monthly Shipment Volume:</label>
                 <span className="font-mono font-extrabold text-base text-white bg-slate-800 px-3 py-1 rounded-lg border border-slate-700">
-                  {monthlyOrders.toLocaleString()} Orders / mo
+                  {monthlyOrders.toLocaleString("en-IN")} Orders / mo
                 </span>
               </div>
               <input
+                id="roi-monthly-orders"
                 type="range"
                 min="500"
                 max="50000"
@@ -91,7 +92,7 @@ export default function SuccessStoriesRoiCalculator() {
                 onChange={(e) => setMonthlyOrders(Number(e.target.value))}
                 className="w-full accent-[#D8331F] h-2 bg-slate-800 rounded-lg cursor-pointer"
               />
-              <div className="flex justify-between text-[10px] font-mono text-slate-500">
+              <div className="flex justify-between text-[10px] font-mono text-slate-400">
                 <span>500 orders</span>
                 <span>25,000 orders</span>
                 <span>50,000+ orders</span>
@@ -101,12 +102,13 @@ export default function SuccessStoriesRoiCalculator() {
             {/* Slider 2: Current RTO % */}
             <div className="space-y-2.5">
               <div className="flex justify-between items-center text-xs">
-                <span className="font-bold text-slate-300">Current Return-to-Origin (RTO) Rate:</span>
+                <label htmlFor="roi-current-rto" className="font-bold text-slate-300">Current Return-to-Origin (RTO) Rate:</label>
                 <span className="font-mono font-extrabold text-base text-[#FF8A6E] bg-slate-800 px-3 py-1 rounded-lg border border-slate-700">
                   {currentRtoRate}%
                 </span>
               </div>
               <input
+                id="roi-current-rto"
                 type="range"
                 min="8"
                 max="38"
@@ -115,7 +117,7 @@ export default function SuccessStoriesRoiCalculator() {
                 onChange={(e) => setCurrentRtoRate(Number(e.target.value))}
                 className="w-full accent-[#D8331F] h-2 bg-slate-800 rounded-lg cursor-pointer"
               />
-              <div className="flex justify-between text-[10px] font-mono text-slate-500">
+              <div className="flex justify-between text-[10px] font-mono text-slate-400">
                 <span>8% (Low)</span>
                 <span>20% (Industry Avg)</span>
                 <span>38% (High COD)</span>
@@ -125,12 +127,13 @@ export default function SuccessStoriesRoiCalculator() {
             {/* Slider 3: Average Order Value */}
             <div className="space-y-2.5">
               <div className="flex justify-between items-center text-xs">
-                <span className="font-bold text-slate-300">Average Order Value (AOV):</span>
+                <label htmlFor="roi-avg-order-value" className="font-bold text-slate-300">Average Order Value (AOV):</label>
                 <span className="font-mono font-extrabold text-base text-white bg-slate-800 px-3 py-1 rounded-lg border border-slate-700">
-                  ₹{avgOrderValue.toLocaleString()}
+                  ₹{avgOrderValue.toLocaleString("en-IN")}
                 </span>
               </div>
               <input
+                id="roi-avg-order-value"
                 type="range"
                 min="400"
                 max="8000"
@@ -139,7 +142,7 @@ export default function SuccessStoriesRoiCalculator() {
                 onChange={(e) => setAvgOrderValue(Number(e.target.value))}
                 className="w-full accent-[#D8331F] h-2 bg-slate-800 rounded-lg cursor-pointer"
               />
-              <div className="flex justify-between text-[10px] font-mono text-slate-500">
+              <div className="flex justify-between text-[10px] font-mono text-slate-400">
                 <span>₹400</span>
                 <span>₹4,000</span>
                 <span>₹8,000+</span>
@@ -157,7 +160,7 @@ export default function SuccessStoriesRoiCalculator() {
             {/* Giant Metric */}
             <div>
               <span className="text-3xl sm:text-4xl font-mono font-extrabold text-[#FF8A6E] tracking-tight block">
-                ₹{results.monthlyFreightSaved.toLocaleString()}
+                ₹{results.monthlyFreightSaved.toLocaleString("en-IN")}
               </span>
               <span className="text-xs text-slate-400 font-medium">
                 Direct monthly reverse freight saved
@@ -182,7 +185,7 @@ export default function SuccessStoriesRoiCalculator() {
                   RTO Orders Prevented:
                 </span>
                 <span className="font-mono font-bold text-white">
-                  {results.ordersSaved.toLocaleString()} orders / mo
+                  {results.ordersSaved.toLocaleString("en-IN")} orders / mo
                 </span>
               </div>
 
