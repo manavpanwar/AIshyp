@@ -36,6 +36,46 @@ const nextConfig = {
       },
     ],
   },
+  async redirects() {
+    return [
+      {
+        source: "/:path*",
+        has: [
+          {
+            type: "host",
+            value: "www.aishyp.com",
+          },
+        ],
+        destination: "https://aishyp.com/:path*",
+        permanent: true,
+      },
+      {
+        source: "/app-integration",
+        destination: "/mobile-app",
+        permanent: true,
+      },
+      {
+        source: "/privacy",
+        destination: "/privacy-policy",
+        permanent: true,
+      },
+      {
+        source: "/terms",
+        destination: "/terms-and-conditions",
+        permanent: true,
+      },
+      {
+        source: "/refund",
+        destination: "/terms-and-conditions",
+        permanent: true,
+      },
+      {
+        source: "/culture-at-aishyp",
+        destination: "/culture",
+        permanent: true,
+      },
+    ];
+  },
 };
 
 module.exports = nextConfig;

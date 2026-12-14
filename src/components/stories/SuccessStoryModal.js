@@ -87,7 +87,8 @@ export default function SuccessStoryModal({ story, isOpen, onClose }) {
               <p className="text-xs text-slate-600 font-medium flex items-center gap-2 mt-0.5">
                 <span className="font-bold text-slate-800 flex items-center gap-1">
                   <User className="w-3 h-3 text-[#D8331F]" />
-                  {story.customerName} ({story.customerRole})
+                  {story.customerName || story.testimonial?.author || story.customerFeedback?.author || story.company}
+                  {(story.customerRole || story.testimonial?.role || story.customerFeedback?.role) ? ` (${story.customerRole || story.testimonial?.role || story.customerFeedback?.role})` : ""}
                 </span>
               </p>
             </div>
@@ -126,7 +127,7 @@ export default function SuccessStoryModal({ story, isOpen, onClose }) {
         <div className="px-5 py-2.5 sm:px-8 bg-[#FFF5F2]/80 border-b border-red-100 flex flex-wrap items-center justify-between gap-3 text-xs shrink-0">
           <div className="flex items-center gap-4 flex-wrap">
             <span className="text-slate-700 font-medium flex items-center gap-1.5">
-              <strong className="text-slate-950 font-bold">Customer:</strong> {story.customerName}
+              <strong className="text-slate-950 font-bold">Customer:</strong> {story.customerName || story.testimonial?.author || story.customerFeedback?.author || story.company}
             </span>
             <span className="text-slate-700 font-medium hidden sm:inline flex items-center gap-1.5">
               <MapPin className="w-3.5 h-3.5 text-[#D8331F]" /> {story.customerLocation}

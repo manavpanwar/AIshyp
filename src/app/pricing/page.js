@@ -1,12 +1,11 @@
 "use client";
 
-import React, { useState } from "react";
+import React from "react";
 import Link from "next/link";
-import { useRouter } from "next/navigation";
 import { motion } from "framer-motion";
 import FAQ from "../../components/FAQ";
 import { buildFaqSchema, faqItems } from "../../data/faq";
-import { getPricingOfferCatalogSchema, getSoftwareApplicationSchema, getBreadcrumbSchema } from "../../lib/seo";
+import { getPricingOfferCatalogSchema, getBreadcrumbSchema } from "../../lib/seo";
 
 // ── EXACT PRICING PLANS DATA FROM FLYER ──
 const PRICING_PLANS = [
@@ -56,7 +55,7 @@ const PRICING_PLANS = [
       { name: "Invoices", included: true },
       { name: "API Integration", included: true },
       { name: "Shopify Integration", included: true },
-      { name: "On Call Support", included: false },
+      { name: "On Call Support", included: true },
       { name: "WhatsApp Alerts", included: true },
       { name: "Cash Collection", included: false },
       { name: "Mobile App Facility", included: false },
@@ -90,7 +89,7 @@ const PRICING_PLANS = [
   },
 ];
 
-// ── EXACT 11 FEATURE MATRIX ITEMS FROM FLYER ──
+// ── FEATURE MATRIX ITEMS ──
 const FEATURE_MATRIX = [
   { id: 1, name: "Courier Integration", icon: "🚚" },
   { id: 2, name: "COD Remittance", icon: "👛" },
@@ -103,12 +102,10 @@ const FEATURE_MATRIX = [
   { id: 9, name: "On Call Support", icon: "📞" },
   { id: 10, name: "WhatsApp Alerts", icon: "💬" },
   { id: 11, name: "Cash Collection", icon: "💵" },
-  { id: 12, name: "Mobile App Facility", icon: "💵" },
+  { id: 12, name: "Mobile App Facility", icon: "📱" },
 ];
 
 export default function PricingPage() {
-  const router = useRouter();
-
   const pricingFaqItems = faqItems
     .filter(
       (item) =>
@@ -119,7 +116,6 @@ export default function PricingPage() {
     .slice(0, 8);
   const pricingFaqSchema = buildFaqSchema(pricingFaqItems);
   const pricingProductSchema = getPricingOfferCatalogSchema();
-  const pricingSoftwareSchema = getSoftwareApplicationSchema();
   const pricingBreadcrumbSchema = getBreadcrumbSchema([
     { name: "SaaS Pricing", item: "/pricing" },
   ]);
@@ -136,22 +132,11 @@ export default function PricingPage() {
       />
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(pricingSoftwareSchema) }}
-      />
-      <script
-        type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(pricingBreadcrumbSchema) }}
       />
 
       {/* ── 1. CLEAN APPLE-STYLE HERO SECTION ── */}
       <section className="max-w-4xl mx-auto px-6 text-center space-y-4">
-        {/* Semantic AI Summary for Answer Engine Extraction */}
-        <div className="sr-only" itemScope itemType="https://schema.org/SoftwareApplication">
-          <span itemProp="name">AI Shyp Multi-Tenant White-Label Logistics SaaS</span>
-          <span itemProp="description">
-            AI Shyp is a multi-tenant, white-label logistics SaaS platform based in India that allows businesses to launch their own branded shipping aggregator software on a custom domain. Pricing offers three transparent plans: Starter at ₹6,999/month (500 orders), Growth at ₹11,999/month (2,000 orders), and Ultimate at ₹19,999/month (unlimited orders).
-          </span>
-        </div>
         <motion.div
           initial={{ opacity: 0, y: 15 }}
           animate={{ opacity: 1, y: 0 }}
@@ -276,15 +261,14 @@ export default function PricingPage() {
                 </div>
               </div>
 
-              {/* Action Button */}
+              {/* Action Link */}
               <div className="pt-8">
-                <button
-                  type="button"
-                  onClick={() => router.push("/contact")}
-                  className={`w-full py-3.5 px-6 rounded-full text-xs font-extrabold shadow-md transition-all ${plan.buttonBg}`}
+                <Link
+                  href="/contact"
+                  className={`block text-center w-full py-3.5 px-6 rounded-full text-xs font-extrabold shadow-md transition-all ${plan.buttonBg}`}
                 >
                   Get Started with {plan.name} →
-                </button>
+                </Link>
               </div>
             </motion.div>
           ))}
@@ -308,7 +292,7 @@ export default function PricingPage() {
               Compare Feature Benefits Side-by-Side
             </h2>
             <p className="text-xs sm:text-sm text-slate-600 font-medium">
-              Detailed breakdown of all 11 core logistics capabilities across Starter, Growth, and Ultimate tiers.
+              Detailed breakdown of all 12 core logistics capabilities across Starter, Growth, and Ultimate tiers.
             </p>
           </div>
 
@@ -356,7 +340,7 @@ export default function PricingPage() {
 
                     {/* Growth */}
                     <td className="py-3.5 px-6 text-center bg-slate-50/50">
-                      {row.id !== 12 ? (
+                      {![11, 12].includes(row.id) ? (
                         <span className="w-6 h-6 rounded-full bg-emerald-100 text-emerald-700 inline-flex items-center justify-center font-extrabold text-xs shadow-2xs">
                           ✓
                         </span>

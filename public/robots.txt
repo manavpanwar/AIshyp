@@ -1,37 +1,58 @@
 User-agent: *
 Allow: /
 Disallow: /api/
+Disallow: /blog/create
 
 # AI Search & Training Crawler Permissions
 User-agent: GPTBot
 Allow: /
+Disallow: /api/
+Disallow: /blog/create
 
 User-agent: ClaudeBot
 Allow: /
+Disallow: /api/
+Disallow: /blog/create
 
 User-agent: PerplexityBot
 Allow: /
+Disallow: /api/
+Disallow: /blog/create
 
 User-agent: Google-Extended
 Allow: /
+Disallow: /api/
+Disallow: /blog/create
 
 User-agent: Bytespider
 Allow: /
+Disallow: /api/
+Disallow: /blog/create
 
 User-agent: CCBot
 Allow: /
+Disallow: /api/
+Disallow: /blog/create
 
 User-agent: cohere-ai
 Allow: /
+Disallow: /api/
+Disallow: /blog/create
 
 User-agent: Applebot-Extended
 Allow: /
+Disallow: /api/
+Disallow: /blog/create
 
 User-agent: Diffbot
 Allow: /
+Disallow: /api/
+Disallow: /blog/create
 
 User-agent: Omgilibot
 Allow: /
+Disallow: /api/
+Disallow: /blog/create
 
 # Sitemap & Machine-Readable AI Context Files
 Sitemap: https://aishyp.com/sitemap.xml

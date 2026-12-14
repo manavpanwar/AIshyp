@@ -110,7 +110,7 @@ export default function RateStripSection() {
             <div className="flex items-center justify-between font-mono text-xs border-b border-slate-200 pb-2">
               <span className="font-bold text-slate-800 uppercase">Pre-Integrated Carrier APIs</span>
               <span className="text-emerald-700 font-extrabold text-[10px] bg-emerald-50 border border-emerald-200 px-2 py-0.5 rounded">
-                ● 12+ APIs Live
+                ● 14+ APIs Live
               </span>
             </div>
 
@@ -134,7 +134,7 @@ export default function RateStripSection() {
                   </div>
 
                   <div>
-                    <h4 className="font-bold text-slate-900 text-xs font-sans">{c.name}</h4>
+                    <h3 className="font-bold text-slate-900 text-xs font-sans">{c.name}</h3>
                     <p className="text-[10px] text-slate-500 truncate">{c.type}</p>
                   </div>
                 </div>

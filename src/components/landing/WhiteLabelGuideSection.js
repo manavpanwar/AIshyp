@@ -174,7 +174,7 @@ export default function WhiteLabelGuideSection() {
             <div className="inline-flex flex-wrap items-center justify-center gap-2 px-3.5 py-1.5 rounded-full bg-[#FAFAFC] border border-slate-200 shadow-2xs">
               <img
                 src="/image.png"
-                alt="Mohit Panwar — Founder & Logistics Architect at AI Shyp"
+                alt="Mohit Panwar — Founder & CEO at AI Shyp"
                 className="w-6 h-6 rounded-full object-cover object-top border border-slate-300"
               />
               <span>
@@ -182,16 +182,13 @@ export default function WhiteLabelGuideSection() {
                 <Link
                   href="/about/team"
                   rel="author"
-                  itemProp="author"
-                  itemScope
-                  itemType="https://schema.org/Person"
                   className="font-bold text-slate-950 hover:text-[#D8331F] transition-colors"
                 >
-                  <span itemProp="name">Mohit Panwar</span>
+                  <span>Mohit Panwar</span>
                 </Link>
               </span>
               <span className="text-slate-300 hidden sm:inline">•</span>
-              <span className="font-medium text-slate-600">Founder &amp; Logistics Architect (10+ Years at DTDC Express)</span>
+              <span className="font-medium text-slate-600">Founder &amp; CEO (10+ Years at DTDC Express)</span>
             </div>
             <time
               dateTime="2026-12-10T12:00:00+05:30"
@@ -218,8 +215,8 @@ export default function WhiteLabelGuideSection() {
                 cloud SaaS platform that enables courier franchises, 3PL networks, and logistics entrepreneurs to operate
                 their own branded shipping portal on a custom domain without writing backend code.{" "}
                 <strong className="text-slate-950">AI Shyp</strong> powers your custom domain portal in under 5 minutes
-                with 14+ integrated Indian courier APIs (Delhivery, BlueDart, DTDC, Xpressbees, Shadowfax, Ekart, and DP
-                World), automated WhatsApp NDR recovery, T+1 COD remittance ledgers, and a strict{" "}
+                (with full carrier API onboarding completed in under 24 hours), featuring 14+ integrated Indian courier APIs (Delhivery, BlueDart, DTDC, Xpressbees, Shadowfax, Ekart, and DP
+                World), automated WhatsApp NDR recovery, T+1 COD remittance ledgers (Growth &amp; Ultimate plans), and a strict{" "}
                 <strong className="text-[#D8331F]">0% commission per shipment</strong> model so you keep 100% of your
                 rate-card margin.
               </p>

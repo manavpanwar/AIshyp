@@ -9,6 +9,8 @@ const CATEGORY_MAP = [
   { key: "Shipping Aggregator", label: "Shipping" },
   { key: "Courier Franchise", label: "Franchise" },
   { key: "RTO & NDR", label: "RTO / NDR" },
+  { key: "Ecommerce Logistics", label: "Ecommerce" },
+  { key: "Delivery Optimization", label: "Delivery" },
   { key: "API & Integrations", label: "Integration" },
 ];
 

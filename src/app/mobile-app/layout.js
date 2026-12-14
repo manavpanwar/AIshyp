@@ -1,7 +1,7 @@
 import { buildPageMetadata } from "@/lib/seo";
 
 export const metadata = buildPageMetadata({
-  title: "AI Shyp Android App on Google Play | Docket Scanner & Pickup App",
+  title: "Android App on Google Play | Docket Scanner",
   description:
     "Download the AI Shyp Logistics App (com.tenantlogistics.app) on Google Play for camera barcode docket scanning, synced counter bookings, and field pickup.",
   path: "/mobile-app",

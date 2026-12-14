@@ -4,11 +4,11 @@ import { getAllEncyclopediaTopics } from "../../data/encyclopedia";
 import { buildPageMetadata, getBreadcrumbSchema } from "../../lib/seo";
 
 export const metadata = buildPageMetadata({
-  title: "Logistics Encyclopedia - RTO, NDR, Shipping Aggregator Terms",
+  title: "Logistics Encyclopedia - RTO, NDR & APIs",
   description:
     "Explore AI Shyp encyclopedia topics on RTO, NDR, shipping aggregators, courier APIs, last-mile delivery, and ecommerce logistics.",
   path: "/encyclopedia",
-  images: ["/image.png"],
+  images: ["/og-banner.png"],
 });
 
 export default function EncyclopediaPage() {

@@ -4,7 +4,7 @@ import { getLegalDocumentSchema, getBreadcrumbSchema } from "../../lib/seo";
 export default async function LegalPage({ searchParams }) {
   const resolvedSearchParams = await searchParams;
   const tab = resolvedSearchParams?.tab || "privacy";
-  const validTab = ["privacy", "terms", "refund", "contact"].includes(tab) ? tab : "privacy";
+  const validTab = ["privacy", "terms", "contact"].includes(tab) ? tab : "privacy";
 
   const schema = getLegalDocumentSchema({
     title: "AI Shyp Legal & Policy Center",

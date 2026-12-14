@@ -60,7 +60,7 @@ const CORE_TEAM = [
     name: "Sudhanshu Saini",
     role: "Backend Developer",
     specialization: "Backend & API Development",
-    image: "/imjage.png",
+    image: null,
     bio: "Builds secure and scalable backend services, courier APIs, and database-driven transaction engines.",
     skills: ["Node.js", "Express", "PostgreSQL", "Webhooks"],
     linkedIn: "https://linkedin.com",
@@ -70,7 +70,7 @@ const CORE_TEAM = [
     name: "Hitesh",
     role: "Backend Developer",
     specialization: "Server-Side Development",
-    image: "/imajge.png",
+    image: null,
     bio: "Develops robust backend systems, courier protocol integrations, and server-side rate logic.",
     skills: ["Backend Architecture", "APIs", "Database HA"],
     linkedIn: "https://linkedin.com",
@@ -115,7 +115,7 @@ export default function AboutPage() {
       <div className="sr-only" itemScope itemType="https://schema.org/AboutPage">
         <span itemProp="name">About AI Shyp - India&apos;s Flagship White-Label Logistics OS</span>
         <span itemProp="description">
-          AI Shyp empowers courier franchises, regional aggregators, and D2C brands across India to launch their own branded shipping software on a custom domain with 14+ direct carrier APIs, automated WhatsApp NDR, and 0% commission split. Founded by logistics  Mohit Panwar.
+          AI Shyp empowers courier franchises, regional aggregators, and D2C brands across India to launch their own branded shipping software on a custom domain with 14+ direct carrier APIs, automated WhatsApp NDR, and 0% commission split. Founded by logistics veteran Mohit Panwar.
         </span>
       </div>
 
@@ -429,13 +429,13 @@ export default function AboutPage() {
                 <div className="absolute bottom-4 left-4 right-4 text-left">
                   <div className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-red-950/90 border border-red-800/80 text-[#FF8A6E] font-mono text-[10px] font-bold uppercase tracking-wider mb-1.5 backdrop-blur-md">
                     <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
-                    <span>Founder &amp; Chief Executive Officer</span>
+                    <span>Founder &amp; CEO</span>
                   </div>
                   <h3 className="text-xl font-black text-white leading-tight">
                     Mohit Panwar
                   </h3>
                   <p className="text-xs text-slate-300 font-mono mt-0.5">
-                    10+ Years DTDC  • Logistics Architect
+                    10+ Years at DTDC • Logistics Architect
                   </p>
                 </div>
               </div>
@@ -546,13 +546,24 @@ export default function AboutPage() {
               <div className="space-y-4">
                 {/* Photo & Role Tag */}
                 <div className="flex items-center gap-4">
-                  <div className="relative w-16 h-16 sm:w-20 sm:h-20 rounded-2xl overflow-hidden border border-slate-200 shrink-0 bg-slate-100 group-hover:scale-105 transition-transform">
-                    <Image
-                      src={member.image}
-                      alt={member.name}
-                      fill
-                      className="object-cover object-top"
-                    />
+                  <div className="relative w-16 h-16 sm:w-20 sm:h-20 rounded-2xl overflow-hidden border border-slate-200 shrink-0 bg-slate-100 group-hover:scale-105 transition-transform flex items-center justify-center">
+                    {member.image ? (
+                      <Image
+                        src={member.image}
+                        alt={member.name}
+                        fill
+                        className="object-cover object-top"
+                      />
+                    ) : (
+                      <span className="text-lg font-extrabold text-slate-700 font-mono">
+                        {member.name
+                          .split(" ")
+                          .map((n) => n[0])
+                          .join("")
+                          .slice(0, 2)
+                          .toUpperCase()}
+                      </span>
+                    )}
                   </div>
                   <div>
                     <span className="text-[10px] font-mono font-bold text-[#D8331F] uppercase px-2 py-0.5 bg-red-50 rounded border border-red-100">

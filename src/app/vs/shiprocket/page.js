@@ -5,7 +5,7 @@ import Link from "next/link";
 import { motion } from "framer-motion";
 import FAQ from "../../../components/FAQ";
 import { buildFaqSchema } from "../../../data/faq";
-import { getSoftwareApplicationSchema, getBreadcrumbSchema } from "../../../lib/seo";
+import { getBreadcrumbSchema } from "../../../lib/seo";
 
 const COMPARISON_FAQS = [
   {
@@ -78,9 +78,8 @@ const VS_MATRIX = [
 
 export default function ShiprocketComparisonPage() {
   const faqSchema = buildFaqSchema(COMPARISON_FAQS);
-  const softwareSchema = getSoftwareApplicationSchema();
   const breadcrumbSchema = getBreadcrumbSchema([
-    { name: "Comparisons", item: "/vs/shiprocket" },
+    { name: "Features & Solutions", item: "/features" },
     { name: "AI Shyp vs Shiprocket", item: "/vs/shiprocket" },
   ]);
 
@@ -89,10 +88,6 @@ export default function ShiprocketComparisonPage() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(softwareSchema) }}
       />
       <script
         type="application/ld+json"

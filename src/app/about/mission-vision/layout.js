@@ -1,11 +1,11 @@
 import { buildPageMetadata } from "../../../lib/seo";
 
 export const metadata = buildPageMetadata({
-  title: "Mission & Vision | AI Shyp - Empowering Independent Logistics Businesses",
+  title: "Mission & Vision | Independent Logistics Tech",
   description:
     "Explore AI Shyp's mission and vision to empower courier franchises and shipping brands with white-label technology and 14+ direct carrier APIs.",
   path: "/about/mission-vision",
-  images: ["/AIship1.png"],
+  images: ["/og-banner.png"],
 });
 
 export default function MissionVisionLayout({ children }) {

@@ -31,16 +31,18 @@ export async function generateMetadata({ params }) {
   const blog = await getUnifiedBlogBySlug(slug);
   if (!blog) {
     return {
-      title: "Blog Not Found | AI Shyp",
+      title: "Blog Not Found",
       description: "The requested blog post could not be found.",
     };
   }
 
   const canonicalPath = `/blog/${blog.slug}`;
   const canonicalUrl = `${SITE_URL}${canonicalPath}`;
+  const rawImage = blog.featuredImage && blog.featuredImage !== "/" ? blog.featuredImage : "/og-banner.png";
+  const resolvedOgImage = rawImage.startsWith("http") ? rawImage : `${SITE_URL}${rawImage}`;
 
   return {
-    title: `${blog.title} | ${SITE_NAME} Blog`,
+    title: blog.title,
     description: blog.description,
     alternates: {
       canonical: canonicalUrl,
@@ -53,13 +55,13 @@ export async function generateMetadata({ params }) {
       type: "article",
       publishedTime: blog.publishedDate,
       authors: [blog.author],
-      images: [blog.featuredImage],
+      images: [resolvedOgImage],
     },
     twitter: {
       card: "summary_large_image",
       title: blog.title,
       description: blog.description,
-      images: [blog.featuredImage],
+      images: [resolvedOgImage],
     },
   };
 }
@@ -71,18 +73,26 @@ export default async function BlogDetailPage({ params }) {
 
   const relatedBlogs = await getUnifiedRelatedBlogs(blog.slug, 2);
   const canonicalUrl = `${SITE_URL}/blog/${blog.slug}`;
+  const rawSchemaImage = blog.featuredImage && blog.featuredImage !== "/" ? blog.featuredImage : "/og-banner.png";
+  const resolvedSchemaImage = rawSchemaImage.startsWith("http") ? rawSchemaImage : `${SITE_URL}${rawSchemaImage}`;
+  const authorName = blog.author || "AI Shyp Squad";
+  const isTeamAuthor = /ai\s*shyp|squad|team/i.test(authorName);
   const blogPostingSchema = {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
     headline: blog.title,
     description: blog.description,
     author: {
-      "@type": "Person",
-      name: blog.author || "AI Shyp Squad",
+      "@type": isTeamAuthor ? "Organization" : "Person",
+      name: authorName,
     },
     datePublished: blog.publishedDate,
-    image: `${SITE_URL}${blog.featuredImage}`,
-    mainEntityOfPage: canonicalUrl,
+    dateModified: blog.publishedDate,
+    image: resolvedSchemaImage,
+    mainEntityOfPage: {
+      "@type": "WebPage",
+      "@id": canonicalUrl,
+    },
     publisher: {
       "@type": "Organization",
       name: SITE_NAME,

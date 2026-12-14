@@ -5,7 +5,7 @@ import Link from "next/link";
 import { motion } from "framer-motion";
 import FAQ from "../../../components/FAQ";
 import { buildFaqSchema } from "../../../data/faq";
-import { getSoftwareApplicationSchema, getBreadcrumbSchema } from "../../../lib/seo";
+import { getBreadcrumbSchema } from "../../../lib/seo";
 
 const NDR_FAQS = [
   {
@@ -33,9 +33,8 @@ const NDR_FAQS = [
 
 export default function RtoNdrAutomationPage() {
   const faqSchema = buildFaqSchema(NDR_FAQS);
-  const softwareSchema = getSoftwareApplicationSchema();
   const breadcrumbSchema = getBreadcrumbSchema([
-    { name: "Solutions", item: "/solutions/rto-ndr-automation" },
+    { name: "Features & Solutions", item: "/features" },
     { name: "Automated WhatsApp NDR & RTO Reduction", item: "/solutions/rto-ndr-automation" },
   ]);
 
@@ -44,10 +43,6 @@ export default function RtoNdrAutomationPage() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(softwareSchema) }}
       />
       <script
         type="application/ld+json"

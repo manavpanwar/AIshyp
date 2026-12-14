@@ -5,7 +5,7 @@ import Link from "next/link";
 import { motion } from "framer-motion";
 import FAQ from "../../../components/FAQ";
 import { buildFaqSchema } from "../../../data/faq";
-import { getSoftwareApplicationSchema, getBreadcrumbSchema } from "../../../lib/seo";
+import { getBreadcrumbSchema } from "../../../lib/seo";
 
 const PAGE_FAQS = [
   {
@@ -63,9 +63,8 @@ const MULTI_TENANT_FEATURES = [
 
 export default function MultiTenantShippingSaaSPage() {
   const faqSchema = buildFaqSchema(PAGE_FAQS);
-  const softwareSchema = getSoftwareApplicationSchema();
   const breadcrumbSchema = getBreadcrumbSchema([
-    { name: "Solutions", item: "/solutions" },
+    { name: "Features & Solutions", item: "/features" },
     { name: "Multi-Tenant Shipping SaaS", item: "/solutions/multi-tenant-shipping-saas" },
   ]);
 
@@ -77,20 +76,8 @@ export default function MultiTenantShippingSaaSPage() {
       />
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(softwareSchema) }}
-      />
-      <script
-        type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
-
-      {/* Semantic AI Summary for Answer Engine Optimization */}
-      <div className="sr-only" itemScope itemType="https://schema.org/SoftwareApplication">
-        <span itemProp="name">Multi-Tenant Shipping SaaS - AI Shyp</span>
-        <span itemProp="description">
-          AI Shyp is a multi-tenant, white-label logistics SaaS platform based in India that allows businesses to launch their own branded shipping aggregator software on a custom domain.
-        </span>
-      </div>
 
       {/* ── HERO SECTION ── */}
       <section className="max-w-5xl mx-auto px-6 text-center space-y-5">

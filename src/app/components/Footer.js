@@ -58,9 +58,12 @@ export default function Footer() {
       { label: "Android Mobile App", href: "/mobile-app" },
       { label: "White-Label Branding Kit", href: "/white-label-branding" },
       { label: "White Label Portal India", href: "/solutions/white-label-logistics-portal-india" },
+      { label: "White Label Shipping Software", href: "/solutions/white-label-shipping-software" },
       { label: "Courier Aggregation Software", href: "/solutions/courier-aggregation-software-india" },
+      { label: "Courier Franchise Software", href: "/solutions/courier-franchise-software" },
       { label: "Multi-Tenant Shipping SaaS", href: "/solutions/multi-tenant-shipping-saas" },
       { label: "RTO & NDR Automation", href: "/solutions/rto-ndr-automation" },
+      { label: "AI Shyp vs Shiprocket", href: "/vs/shiprocket" },
     ],
     Support: [
       { label: "SaaS Pricing", href: "/pricing" },
@@ -140,7 +143,7 @@ export default function Footer() {
               <div className="relative h-32 w-72 flex items-center justify-start overflow-hidden flex-shrink-0">
                 <Image
                   src="/AIship1.png"
-                  alt="AIShip logo"
+                  alt="AI Shyp logo"
                   fill
                   sizes="288px"
                   className="object-contain object-left scale-150 origin-left"
@@ -158,6 +161,8 @@ export default function Footer() {
                 <a
                   key={s.label}
                   href={s.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   aria-label={s.label}
                   className="w-9 h-9 rounded-full flex items-center justify-center text-slate-600 border border-slate-300 bg-white transition-all duration-200 hover:text-[#D8331F] hover:border-[#D8331F]"
                 >
@@ -170,9 +175,9 @@ export default function Footer() {
           {/* Link columns */}
           {Object.entries(links).map(([title, items]) => (
             <div key={title} className="flex flex-col gap-4">
-              <h4 className="text-[11px] font-bold font-mono tracking-[3px] uppercase text-[#D8331F]">
+              <p className="text-[11px] font-bold font-mono tracking-[3px] uppercase text-[#D8331F]">
                 {title}
-              </h4>
+              </p>
               <ul className="flex flex-col gap-2.5">
                 {items.map((item) => (
                   <li key={item.label}>

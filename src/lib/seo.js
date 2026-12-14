@@ -2,9 +2,9 @@ export const SITE_URL = "https://aishyp.com";
 
 export const SITE_NAME = "AI Shyp";
 
-export const DEFAULT_OG_IMAGE = "/aishiplogo.png";
+export const DEFAULT_OG_IMAGE = "/og-banner.png";
 
-export const DEFAULT_TITLE = "AI Shyp | White-Label Logistics Portal & Courier OS [0% Commission]";
+export const DEFAULT_TITLE = "AI Shyp | White-Label Logistics OS [0% Commission]";
 
 export const LAST_UPDATED_ISO = "2026-12-10T12:00:00+05:30";
 export const SITE_PUBLISHED_ISO = "2024-07-01T00:00:00+05:30";
@@ -21,6 +21,7 @@ export function buildPageMetadata({
 }) {
   const canonicalPath = path === "/" ? "/" : path.replace(/\/+$/, "");
   const canonical = canonicalPath === "/" ? SITE_URL : `${SITE_URL}${canonicalPath}`;
+  const socialTitle = title.includes(SITE_NAME) ? title : `${title} | ${SITE_NAME}`;
 
   return {
     title,
@@ -39,7 +40,7 @@ export function buildPageMetadata({
       "last-modified": modifiedTime,
     },
     openGraph: {
-      title,
+      title: socialTitle,
       description,
       url: canonical,
       siteName: SITE_NAME,
@@ -48,7 +49,7 @@ export function buildPageMetadata({
     },
     twitter: {
       card: "summary_large_image",
-      title,
+      title: socialTitle,
       description,
       images: images.map((img) => (img.startsWith("http") ? img : `${SITE_URL}${img}`)),
     },
@@ -98,13 +99,8 @@ export function getWebSiteSchema() {
     author: {
       "@type": "Person",
       name: "Mohit Panwar",
-      jobTitle: "Founder & Logistics Architect",
+      jobTitle: "Founder & CEO",
       url: "https://www.linkedin.com/in/mohitpanwar2111/",
-    },
-    potentialAction: {
-      "@type": "SearchAction",
-      target: `${SITE_URL}/features?q={search_term_string}`,
-      "query-input": "required name=search_term_string",
     },
   };
 }
@@ -227,7 +223,7 @@ export function getSoftwareApplicationSchema() {
     "@type": "SoftwareApplication",
     name: "AI Shyp",
     operatingSystem: "Cloud-Based SaaS",
-    applicationCategory: "BusinessApplication / Logistics Software",
+    applicationCategory: "BusinessApplication",
     description: "White-label courier aggregation and multi-tenant logistics software for shipping businesses in India.",
     url: SITE_URL,
     datePublished: SITE_PUBLISHED_ISO,
@@ -235,7 +231,7 @@ export function getSoftwareApplicationSchema() {
     author: {
       "@type": "Person",
       name: "Mohit Panwar",
-      jobTitle: "Founder & Logistics Architect",
+      jobTitle: "Founder & CEO",
       url: "https://www.linkedin.com/in/mohitpanwar2111/",
     },
     publisher: {
@@ -249,7 +245,7 @@ export function getSoftwareApplicationSchema() {
       priceCurrency: "INR",
       lowPrice: "6999",
       highPrice: "19999",
-      priceCount: "3",
+      offerCount: "3",
       offers: [
         {
           "@type": "Offer",
@@ -305,7 +301,7 @@ export function getSpeakableSchema(cssSelectors = ["#geo-direct-answer", ".geo-s
     author: {
       "@type": "Person",
       name: "Mohit Panwar",
-      jobTitle: "Founder & Logistics Architect",
+      jobTitle: "Founder & CEO",
       url: "https://www.linkedin.com/in/mohitpanwar2111/",
     },
     speakable: {
@@ -345,6 +341,7 @@ export function getPricingOfferCatalogSchema() {
     "@context": "https://schema.org",
     "@type": "Product",
     name: "AI Shyp White-Label Shipping Portal",
+    image: `${SITE_URL}/og-banner.png`,
     description: "Deploy your white-label shipping aggregator portal on your custom domain in 5 minutes with 14+ courier APIs.",
     brand: {
       "@type": "Brand",
@@ -362,6 +359,7 @@ export function getPricingOfferCatalogSchema() {
           name: "Starter",
           price: "6999",
           priceCurrency: "INR",
+          availability: "https://schema.org/InStock",
           url: `${SITE_URL}/pricing`,
           description: "500 orders/month cap, courier integration, unified tracking, customer rates.",
         },
@@ -370,16 +368,18 @@ export function getPricingOfferCatalogSchema() {
           name: "Growth",
           price: "11999",
           priceCurrency: "INR",
+          availability: "https://schema.org/InStock",
           url: `${SITE_URL}/pricing`,
-          description: "2,000 orders/month cap, COD remittance, auto MIS, API & Shopify integration, WhatsApp alerts.",
+          description: "2,000 orders/month cap, COD remittance, auto MIS, API & Shopify integration, On Call Support, WhatsApp alerts.",
         },
         {
           "@type": "Offer",
           name: "Ultimate",
           price: "19999",
           priceCurrency: "INR",
+          availability: "https://schema.org/InStock",
           url: `${SITE_URL}/pricing`,
-          description: "Unlimited orders/month, cash collection, and 100% full feature access.",
+          description: "Unlimited orders/month, cash collection, mobile app facility, and 100% full feature access.",
         },
       ],
     },
@@ -421,8 +421,10 @@ export function getCarrierIntegrationsSchema() {
       { "@type": "ListItem", position: 9, name: "DP World B2B Freight API" },
       { "@type": "ListItem", position: 10, name: "FedEx Express API" },
       { "@type": "ListItem", position: 11, name: "Amazon Shipping API" },
-      { "@type": "ListItem", position: 12, name: "Shopify Storefront 1-Click Sync" },
-      { "@type": "ListItem", position: 13, name: "WooCommerce E-Commerce Plugin" },
+      { "@type": "ListItem", position: 12, name: "CriticaLog B2B Express API" },
+      { "@type": "ListItem", position: 13, name: "Shipmozo Aggregator API" },
+      { "@type": "ListItem", position: 14, name: "Shopify Storefront 1-Click Sync" },
+      { "@type": "ListItem", position: 15, name: "WooCommerce E-Commerce Plugin" },
     ],
   };
 }
@@ -435,7 +437,11 @@ export function getAboutPageSchema() {
     name: "About AI Shyp",
     url: `${SITE_URL}/about`,
     description: "Learn about AI Shyp, the white-label courier OS and shipping aggregator platform powering logistics franchises and e-commerce brands in India.",
-    mainEntity: getOrganizationSchema(),
+    mainEntity: {
+      "@type": "Organization",
+      name: SITE_NAME,
+      url: SITE_URL,
+    },
   };
 }
 
@@ -474,7 +480,11 @@ export function getLegalDocumentSchema({ title, description, path, dateModified 
     url: `${SITE_URL}${path}`,
     description,
     dateModified,
-    publisher: getOrganizationSchema(),
+    publisher: {
+      "@type": "Organization",
+      name: SITE_NAME,
+      url: SITE_URL,
+    },
     inLanguage: "en-IN",
   };
 }
@@ -490,7 +500,11 @@ export function getCulturePageSchema() {
       "Discover life, engineering ethos, values, and open career opportunities at AI Shyp — India's premier white-label logistics operating system.",
     datePublished: SITE_PUBLISHED_ISO,
     dateModified: LAST_UPDATED_ISO,
-    publisher: getOrganizationSchema(),
+    publisher: {
+      "@type": "Organization",
+      name: SITE_NAME,
+      url: SITE_URL,
+    },
   };
 }
 

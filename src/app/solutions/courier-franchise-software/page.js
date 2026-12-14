@@ -5,7 +5,7 @@ import Link from "next/link";
 import { motion } from "framer-motion";
 import FAQ from "../../../components/FAQ";
 import { buildFaqSchema } from "../../../data/faq";
-import { getSoftwareApplicationSchema, getBreadcrumbSchema } from "../../../lib/seo";
+import { getBreadcrumbSchema } from "../../../lib/seo";
 
 const FRANCHISE_FAQS = [
   {
@@ -40,9 +40,8 @@ const FRANCHISE_FAQS = [
 
 export default function CourierFranchiseSoftwarePage() {
   const faqSchema = buildFaqSchema(FRANCHISE_FAQS);
-  const softwareSchema = getSoftwareApplicationSchema();
   const breadcrumbSchema = getBreadcrumbSchema([
-    { name: "Solutions", item: "/solutions/courier-franchise-software" },
+    { name: "Features & Solutions", item: "/features" },
     { name: "Courier Franchise Software", item: "/solutions/courier-franchise-software" },
   ]);
 
@@ -51,10 +50,6 @@ export default function CourierFranchiseSoftwarePage() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(softwareSchema) }}
       />
       <script
         type="application/ld+json"

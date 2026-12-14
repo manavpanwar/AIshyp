@@ -4,7 +4,7 @@ import { buildFaqSchema, faqItems } from "../../data/faq";
 import { buildPageMetadata, getBreadcrumbSchema } from "../../lib/seo";
 
 export const metadata = buildPageMetadata({
-  title: "FAQ - Shipping Aggregator, Courier Franchise, RTO, NDR",
+  title: "FAQ - Shipping Aggregator, RTO & NDR",
   description:
     "Find answers on shipping aggregators, courier franchise setup, RTO reduction, WhatsApp NDR automation, e-commerce logistics, and T+1 COD payouts.",
   path: "/faq",
@@ -27,14 +27,6 @@ export default function FAQPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqBreadcrumbSchema) }}
       />
-
-      {/* Semantic AI Summary for Answer Engine Extraction */}
-      <div className="sr-only" itemScope itemType="https://schema.org/FAQPage">
-        <span itemProp="name">AIShyp Shipping &amp; Logistics Frequently Asked Questions</span>
-        <span itemProp="description">
-          Verified answers on how white-label shipping aggregator software works, courier franchise investment and margins, RTO reduction strategies, automated WhatsApp NDR recovery, multi-courier API integrations (Delhivery, BlueDart, DTDC), and T+1 COD remittances.
-        </span>
-      </div>
 
       <FAQ
         items={faqItems}

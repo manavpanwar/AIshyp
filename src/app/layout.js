@@ -18,7 +18,6 @@ import {
   getSiteNavigationSchema,
   getSoftwareApplicationSchema,
   getLogisticsServiceSchema,
-  getSpeakableSchema,
 } from "../lib/seo";
 
 // const poppins = Poppins({
@@ -73,9 +72,6 @@ export const metadata = {
     "WhatsApp NDR automation",
     "courier franchise software",
   ],
-  alternates: {
-    canonical: "/",
-  },
   other: {
     "article:modified_time": LAST_UPDATED_ISO,
     "last-modified": LAST_UPDATED_ISO,
@@ -135,11 +131,6 @@ export default function RootLayout({ children }) {
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(getLogisticsServiceSchema()) }}
-        />
-        {/* Speakable Structured Data for GEO & Voice Search */}
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(getSpeakableSchema()) }}
         />
 
         <AppToaster />

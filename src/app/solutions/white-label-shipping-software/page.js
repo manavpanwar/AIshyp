@@ -5,7 +5,7 @@ import Link from "next/link";
 import { motion } from "framer-motion";
 import FAQ from "../../../components/FAQ";
 import { buildFaqSchema } from "../../../data/faq";
-import { getSoftwareApplicationSchema, getBreadcrumbSchema } from "../../../lib/seo";
+import { getBreadcrumbSchema } from "../../../lib/seo";
 
 const SOLUTION_FAQS = [
   {
@@ -86,9 +86,8 @@ const COMPARISON_ROWS = [
 
 export default function WhiteLabelShippingSoftwarePage() {
   const faqSchema = buildFaqSchema(SOLUTION_FAQS);
-  const softwareSchema = getSoftwareApplicationSchema();
   const breadcrumbSchema = getBreadcrumbSchema([
-    { name: "Solutions", item: "/solutions/white-label-shipping-software" },
+    { name: "Features & Solutions", item: "/features" },
     { name: "White-Label Shipping Software", item: "/solutions/white-label-shipping-software" },
   ]);
 
@@ -97,10 +96,6 @@ export default function WhiteLabelShippingSoftwarePage() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(softwareSchema) }}
       />
       <script
         type="application/ld+json"

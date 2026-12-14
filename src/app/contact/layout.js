@@ -1,11 +1,11 @@
 import { buildPageMetadata } from "../../lib/seo";
 
 export const metadata = buildPageMetadata({
-  title: "Contact AI Shyp Platform Engineering & Onboarding Squad",
+  title: "Contact Onboarding & Platform Engineering",
   description:
     "Contact AI Shyp logistics specialists to deploy your custom domain white-label shipping aggregator portal in under 24 hours via phone or email.",
   path: "/contact",
-  images: ["/aishiplogo.png"],
+  images: ["/og-banner.png"],
 });
 
 export default function ContactLayout({ children }) {

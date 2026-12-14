@@ -15,13 +15,12 @@ import RateStripSection from "../../components/landing/RateStripSection";
 import WhiteLabelGuideSection from "../../components/landing/WhiteLabelGuideSection";
 import ClosingCTASection from "../../components/landing/ClosingCTASection";
 import FAQ from "../../components/FAQ";
-import { buildFaqSchema, faqItems } from "../../data/faq";
+import { faqItems } from "../../data/faq";
 import CustomerFeedback from "@/components/landing/customerfeedback";
 
 const MobileLanding = dynamic(() => import("../../components/landing/MobileLanding"));
 
 export default function Main() {
-  const homeFaqSchema = buildFaqSchema(faqItems);
   const [isMobile, setIsMobile] = useState(false);
 
   useEffect(() => {
@@ -44,11 +43,6 @@ export default function Main() {
 
   return (
     <main className="w-full min-h-screen bg-white text-slate-900 overflow-x-hidden ">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(homeFaqSchema) }}
-      />
-
       {isMobile ? (
         <MobileLanding />
       ) : (

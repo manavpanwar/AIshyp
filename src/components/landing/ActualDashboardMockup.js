@@ -96,7 +96,7 @@ export default function ActualDashboardMockup({ brandName = "AIShyp" }) {
               <div className="relative h-4.5 w-16 sm:w-20">
                 <Image
                   src="/AIship1.png"
-                  alt="Logo"
+                  alt="AI Shyp dashboard logo"
                   fill
                   sizes="80px"
                   className="object-contain object-left"
@@ -322,7 +322,7 @@ export default function ActualDashboardMockup({ brandName = "AIShyp" }) {
             {/* Left: Dispatch Volume Bar Chart */}
             <div className="lg:col-span-8 bg-white p-2.5 rounded-xl border border-slate-200/90 shadow-2xs space-y-1.5">
               <div className="flex justify-between items-center">
-                <h4 className="font-extrabold text-slate-900 text-[10px] font-sans">Dispatch Volume</h4>
+                <h3 className="font-extrabold text-slate-900 text-[10px] font-sans">Dispatch Volume</h3>
                 <span className="text-[7.5px] text-slate-400 font-mono">Selected Period</span>
               </div>
 
@@ -380,7 +380,7 @@ export default function ActualDashboardMockup({ brandName = "AIShyp" }) {
             {/* Right: Courier Distribution Donut Mockup */}
             <div className="lg:col-span-4 bg-white p-2.5 rounded-xl border border-slate-200/90 shadow-2xs flex flex-col justify-between space-y-1.5">
               <div>
-                <h4 className="font-extrabold text-slate-900 text-[10px] font-sans">Courier Distribution</h4>
+                <h3 className="font-extrabold text-slate-900 text-[10px] font-sans">Courier Distribution</h3>
                 <p className="text-[7.5px] text-slate-400 font-mono">Split by partner</p>
               </div>
 
@@ -417,7 +417,7 @@ export default function ActualDashboardMockup({ brandName = "AIShyp" }) {
           {/* Finance Remittance Metrics Row (Live INR values) */}
           <div className="space-y-1">
             <div className="flex items-center justify-between">
-              <h4 className="font-extrabold text-slate-900 text-[10px] font-sans">Finance Remittance Metrics</h4>
+              <h3 className="font-extrabold text-slate-900 text-[10px] font-sans">Finance Remittance Metrics</h3>
               <span className="text-[7.5px] text-emerald-600 font-mono font-bold flex items-center gap-1">
                 <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
                 Live Settlements

@@ -138,8 +138,6 @@ export default function LegalPageViewer({ initialTab = "privacy" }) {
       const pathname = window.location.pathname;
       if (pathname.includes("terms")) {
         setActiveTab("terms");
-      } else if (pathname.includes("refund")) {
-        setActiveTab("refund");
       } else if (pathname.includes("contact")) {
         setActiveTab("contact");
       } else {
@@ -153,7 +151,6 @@ export default function LegalPageViewer({ initialTab = "privacy" }) {
 
   const activePolicyData = useMemo(() => {
     if (activeTab === "terms") return TERMS_AND_CONDITIONS;
-    if (activeTab === "refund") return REFUND_AND_CANCELLATION;
     return PRIVACY_POLICY;
   }, [activeTab]);
 
@@ -194,7 +191,7 @@ export default function LegalPageViewer({ initialTab = "privacy" }) {
     }
     setIsSubmitting(true);
     try {
-      const res = await fetch("/api/contact", {
+      const res = await fetch("/api/contactus", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(contactForm),
@@ -228,7 +225,13 @@ export default function LegalPageViewer({ initialTab = "privacy" }) {
             Official Compliance & Legal Portal
           </div>
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-slate-900 leading-tight">
-            AI Shyp Legal, Trust & Policies
+            {activeTab === "privacy"
+              ? "AI Shyp Privacy Policy"
+              : activeTab === "terms"
+              ? "AI Shyp Terms & Conditions"
+              : activeTab === "contact"
+              ? "Legal Support & Grievance Desk"
+              : "AI Shyp Legal, Trust & Policies"}
           </h1>
           <p className="text-slate-600 text-sm sm:text-base mt-4 leading-relaxed">
             Transparent, enterprise-grade policies governing the AI Shyp white-label logistics SaaS platform, multi-carrier APIs, and the <strong>AI Shyp Mobile Application (Android & iOS)</strong>.

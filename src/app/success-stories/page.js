@@ -18,11 +18,11 @@ import {
 } from "lucide-react";
 
 export const metadata = buildPageMetadata({
-  title: "Customer Success Stories & Logistics Case Studies | AI Shyp",
+  title: "Customer Success Stories & Case Studies",
   description:
     "See how D2C brands and shipping franchises cut RTO by 48%, unlocked T+1 COD remittance, and unified 14+ courier partners using AI Shyp.",
   path: "/success-stories",
-  images: ["/aggreshipping.png"],
+  images: ["/og-banner.png"],
 });
 
 export default function SuccessStoriesPage() {
@@ -293,30 +293,30 @@ export default function SuccessStoriesPage() {
 
         <div className="space-y-4">
           <div className="bg-slate-50 border border-slate-200/80 rounded-2xl p-5 space-y-2">
-            <h4 className="text-sm font-extrabold text-slate-900 flex items-center gap-2">
+            <h3 className="text-sm font-extrabold text-slate-900 flex items-center gap-2">
               <HelpCircle className="w-4 h-4 text-[#D8331F]" />
               How quickly can my business deploy these exact logistics workflows?
-            </h4>
+            </h3>
             <p className="text-xs sm:text-sm text-slate-600 leading-relaxed pl-6">
               Most brands and courier franchises complete deployment within 24 to 48 hours. Our team assists with store webhook connections (Shopify, WooCommerce, custom API), carrier API activation (Delhivery, BlueDart, DTDC, Xpressbees), and customized automated NDR bot setup.
             </p>
           </div>
 
           <div className="bg-slate-50 border border-slate-200/80 rounded-2xl p-5 space-y-2">
-            <h4 className="text-sm font-extrabold text-slate-900 flex items-center gap-2">
+            <h3 className="text-sm font-extrabold text-slate-900 flex items-center gap-2">
               <HelpCircle className="w-4 h-4 text-[#D8331F]" />
               Can courier franchises use AI Shyp as their own white-label software?
-            </h4>
+            </h3>
             <p className="text-xs sm:text-sm text-slate-600 leading-relaxed pl-6">
               Yes. Courier franchises and regional aggregators can deploy our white-label SaaS on their custom domain with their own logo, branding, custom client rate cards, and automated sub-wallet prepaid balances.
             </p>
           </div>
 
           <div className="bg-slate-50 border border-slate-200/80 rounded-2xl p-5 space-y-2">
-            <h4 className="text-sm font-extrabold text-slate-900 flex items-center gap-2">
+            <h3 className="text-sm font-extrabold text-slate-900 flex items-center gap-2">
               <HelpCircle className="w-4 h-4 text-[#D8331F]" />
               How does the automated WhatsApp NDR workflow decrease COD return rates?
-            </h4>
+            </h3>
             <p className="text-xs sm:text-sm text-slate-600 leading-relaxed pl-6">
               As soon as a carrier marks a package as undelivered (e.g. "Customer Unavailable" or "Door Closed"), AI Shyp immediately sends an interactive WhatsApp message asking the customer to confirm their availability or update their address/landmark, triggering an automated carrier reattempt.
             </p>
@@ -335,9 +335,9 @@ export default function SuccessStoriesPage() {
             <span className="px-3 py-1 rounded-full text-[10px] font-mono font-bold uppercase tracking-wider text-[#FF8A6E] bg-red-950/70 border border-red-800 inline-block">
               Scale Your Shipping Operations
             </span>
-            <h3 className="text-2xl sm:text-3xl font-extrabold text-white tracking-tight">
+            <h2 className="text-2xl sm:text-3xl font-extrabold text-white tracking-tight">
               Ready to write your own shipping success story?
-            </h3>
+            </h2>
             <p className="text-xs sm:text-sm text-slate-400 max-w-xl">
               Deploy your white-label courier aggregator portal or connect your D2C storefront in under 48 hours with 14+ direct carrier APIs.
             </p>

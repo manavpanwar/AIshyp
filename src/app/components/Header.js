@@ -150,7 +150,7 @@ export default function Header() {
             <div className="relative h-14 w-56 flex items-center justify-start flex-shrink-0">
               <Image
                 src="/AIship1.png"
-                alt="AIShip logo"
+                alt="AI Shyp logo"
                 fill
                 sizes="224px"
                 className="object-contain object-left scale-[2.9] origin-left"
@@ -687,18 +687,6 @@ export default function Header() {
             </Link>
           </div>
         </div>
-
-        {/* Blog */}
-        <Link
-          href="/blog"
-          onClick={() => setMenuOpen(false)}
-          className={`text-base font-sans transition-colors ${pathname === "/blog" || pathname?.startsWith("/blog/")
-            ? "text-[#D8331F] font-extrabold bg-red-50 px-3.5 py-2 rounded-xl border border-red-200/80"
-            : "text-slate-700 hover:text-slate-900 font-semibold py-2 border-b border-slate-100"
-            }`}
-        >
-          Blog
-        </Link>
 
         {/* Mobile About Us with Collapsible Sublinks */}
         <div className="border-b border-slate-100 py-1">

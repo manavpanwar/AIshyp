@@ -6,7 +6,7 @@ const blogTopics = [
     slug: "reduce-rto-ecommerce-india",
     keyword: "reduce RTO ecommerce India",
     intent: "problem-solving",
-    description: "Learn how to cut Return-To-Origin (RTO) orders by up to 35% in Indian e-commerce using automated WhatsApp NDR workflows, address validation, and smart courier routing.",
+    description: "Cut Return-To-Origin (RTO) orders by up to 35% in Indian e-commerce with automated WhatsApp NDR workflows, address checks, and smart courier routing.",
     readingTime: "6 min read",
     content: [
       {
@@ -450,7 +450,7 @@ const blogTopics = [
     slug: "how-to-start-courier-aggregator-business-india",
     keyword: "start courier aggregator business India white label SaaS",
     intent: "guide",
-    description: "Complete 2026 blueprint for launching your branded courier aggregator platform in India on a custom domain with 14+ courier APIs, zero coding, and 100% margin retention.",
+    description: "2026 blueprint to launch a branded courier aggregator in India on a custom domain with 14+ courier APIs, zero coding, and 100% margin retention.",
     readingTime: "10 min read",
     content: [
       {
@@ -518,7 +518,7 @@ const blogTopics = [
     slug: "building-vs-buying-shipping-software-guide",
     keyword: "building vs buying shipping software",
     intent: "comparison",
-    description: "An in-depth cost, SLA, and time-to-market analysis comparing custom in-house logistics software development vs deploying a multi-tenant white-label shipping SaaS platform.",
+    description: "Cost, SLA, and time-to-market analysis comparing in-house logistics software development vs deploying a white-label shipping SaaS platform.",
     readingTime: "9 min read",
     content: [
       {
@@ -608,7 +608,7 @@ const blogTopics = [
   },
 ];
 
-const FALLBACK_BLOG_IMAGE = "/aishiplogo.png";
+const FALLBACK_BLOG_IMAGE = "/og-banner.png";
 
 const TOPIC_IMAGE_MAP = {
   "how-to-start-courier-aggregator-business-india": "",
@@ -618,7 +618,7 @@ const TOPIC_IMAGE_MAP = {
   "delivery-failure-reasons-india": "",
   "best-shipping-aggregator-india": "",
   "how-shipping-aggregators-work": "",
-  "courier-franchise-business-india": "/",
+  "courier-franchise-business-india": "",
   "ndr-in-courier-explained": "",
   "courier-api-integration-guide": "",
   "best-shipping-api-india": "",

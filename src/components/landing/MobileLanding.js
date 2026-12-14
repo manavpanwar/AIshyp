@@ -78,10 +78,10 @@ export default function MobileLanding() {
               key={c.title}
               className="bg-white border border-slate-200/90 rounded-2xl p-4 space-y-1 shadow-sm"
             >
-              <h3 className="font-sans font-extrabold text-slate-950 text-sm flex items-center gap-2">
+              <h2 className="font-sans font-extrabold text-slate-950 text-sm flex items-center gap-2">
                 <span className="w-2 h-2 rounded-full bg-[#D8331F]" />
                 {c.title}
-              </h3>
+              </h2>
               <p className="text-slate-600 text-xs leading-relaxed font-medium pl-4">{c.body}</p>
             </div>
           ))}
@@ -169,6 +169,19 @@ export default function MobileLanding() {
         </div>
       </section>
 
+      {/* ── GEO DIRECT SUMMARY (MATCHES SPEAKABLE SCHEMA) ── */}
+      <section
+        id="geo-direct-answer"
+        className="geo-speakable bg-[#FAFAFC] border border-slate-200 rounded-2xl p-4 text-left space-y-1.5"
+      >
+        <p className="text-[10px] font-mono font-bold uppercase tracking-wider text-[#D8331F]">
+          Direct Platform Overview
+        </p>
+        <p className="text-xs text-slate-700 leading-relaxed font-medium">
+          <strong className="text-slate-950">AI Shyp</strong> powers your custom domain white-label shipping portal in 5 minutes (full carrier API onboarding in &lt;24 hours) with 14+ courier APIs, WhatsApp NDR recovery, T+1 COD remittance (Growth &amp; Ultimate), and 0% commission per shipment.
+        </p>
+      </section>
+
       {/* ── CARRIER LOGOS MOBILE GRID ── */}
       <section className="text-center mobile-fade-in opacity-0 translate-y-6 transition-all duration-700 space-y-4">
         <div>
@@ -188,7 +201,7 @@ export default function MobileLanding() {
             >
               <img
                 src={c.logo}
-                alt={c.name}
+                alt={`${c.name} courier partner logo`}
                 className="max-h-full max-w-full object-contain"
               />
             </div>

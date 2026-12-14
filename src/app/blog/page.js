@@ -8,7 +8,7 @@ import CreateBlogAuthButton from "../../components/blog/CreateBlogAuthButton";
 export const dynamic = "force-dynamic";
 
 export const metadata = buildPageMetadata({
-  title: "Logistics & Shipping Aggregator Insights | AI Shyp Blog",
+  title: "Logistics & Shipping Aggregator Blog",
   description:
     "Actionable guides on e-commerce shipping automation, RTO reduction, WhatsApp NDR workflows, courier API integrations, and white-label aggregator SaaS.",
   path: "/blog",

@@ -340,14 +340,6 @@ export default function FeaturesPage() {
       />
 
       {/* Semantic AI Summary for Answer Engine Extraction */}
-      <div className="sr-only" itemScope itemType="https://schema.org/SoftwareApplication">
-        <span itemProp="name">AIShyp White-Label Logistics Platform OS</span>
-        <span itemProp="description">
-          AIShyp delivers 10 core logistics modules: 100% white-label custom domain portal, 14+ direct courier partner API integrations, automated interactive WhatsApp NDR recovery, T+1 daily COD bank remittance, 6-zone rate calculator, 4x6 thermal label printing, weight reconciliation auditing, and multi-tenant sub-account management.
-        </span>
-      </div>
-
-      {/* ── 1. CLEAN APPLE HERO SECTION WITH FADE-IN MOTIONS ── */}
       <section className="relative w-full pt-28 sm:pt-32 pb-14 sm:pb-20 px-6 sm:px-10 lg:px-16 text-center flex flex-col items-center justify-center border-b border-slate-200/60">
         <div className="max-w-3xl mx-auto space-y-4">
           <motion.div
@@ -700,7 +692,7 @@ export default function FeaturesPage() {
       {/* ── INTERNAL SOLUTIONS CROSS-LINKING MATRIX ── */}
       <section className="max-w-5xl mx-auto px-4 sm:px-8 lg:px-12 pb-12">
         <div className="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm text-center space-y-4">
-          <h3 className="text-sm font-mono font-bold text-[#D8331F] uppercase tracking-wider">// Dedicated Solution Portals</h3>
+          <h2 className="text-sm font-mono font-bold text-[#D8331F] uppercase tracking-wider">// Dedicated Solution Portals</h2>
           <div className="flex flex-wrap justify-center gap-3">
             <Link
               href="/solutions/white-label-logistics-portal-india"

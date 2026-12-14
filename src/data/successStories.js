@@ -16,16 +16,16 @@ export const SUCCESS_STORY_CATEGORIES = [
 export const SUCCESS_STORIES = [
   {
     slug: "ship2fast-courier-automation",
-    company: "Ship2Fast ",
+    company: "Ship2Fast",
     brandLogoText: "S2F",
 
     category: "RTO Management",
     badge: "48.4% RTO Drop",
     tagline: "Scaled from 1,200 to 18,000 daily orders with automated NDR recovery and unified multi-carrier booking.",
-    thumbnail: "/aggreshipping.png",
-    heroImage: "/aggreshipping.png",
+    thumbnail: "/Franchise.png",
+    heroImage: "/Franchise.png",
     summary:
-      "Eliminating NDR delivery rejections and manual dispatch backlogs using AI Shyp's automated WhatsApp NDR engine and dynamic carrier allocation across Delhivery and BlueDart.",
+      "Eliminating NDR delivery rejections and dispatch backlogs with AI Shyp's WhatsApp NDR engine and dynamic routing across Delhivery and BlueDart.",
     challenge:
       "During seasonal flash sales, Ship2Fast faced a 28.4% Return-To-Origin (RTO) rate, delayed manual manifests, and lost ₹18+ Lakhs per month on unrecovered reverse logistics freight.",
     solution:
@@ -35,7 +35,7 @@ export const SUCCESS_STORIES = [
     // ── 1. CUSTOMER NAME & PROFILE ──
     // customerName: "Harjeet singh",
     // customerRole: "Head of Logistics & Supply Chain",
-    customerCompany: "Ship2Fast ",
+    customerCompany: "Ship2Fast",
     customerLocation: "Surat & New Delhi Hub",
     customerScale: "18,000+ orders / day",
 
@@ -71,7 +71,7 @@ export const SUCCESS_STORIES = [
         "AI Shyp transformed our high-volume dispatches. Our warehouse staff no longer juggle 4 carrier tabs, and the automated WhatsApp NDR bot recovered over ₹14 Lakhs in COD orders that previously would have bounced back to our warehouse. The customer support and T+1 COD payouts are best-in-class.",
       author: "Vikram Malhotra",
       role: "Head of Logistics & Supply Chain",
-      company: "Ship2Fast ",
+      company: "Ship2Fast",
       avatarText: "VM",
       verified: true,
     },
@@ -158,7 +158,7 @@ export const SUCCESS_STORIES = [
       quote:
         "AI Shyp transformed our high-volume dispatches. Our warehouse staff no longer juggle 4 carrier tabs, and the automated WhatsApp NDR bot recovered over ₹14 Lakhs in COD orders that previously would have bounced back to our warehouse.",
       avatarText: "VM",
-      company: "Ship2Fast ",
+      company: "Ship2Fast",
       verified: true,
     },
     relatedSlugs: ["easyshipping-courier-management", "nexship-shipping-operations"],
@@ -171,8 +171,8 @@ export const SUCCESS_STORIES = [
     category: "COD Remittance Management",
     badge: "T+1 COD Remittance",
     tagline: "Unlocked working capital and accelerated cash flow cycle from 14 days to 24 hours with T+1 COD remittance.",
-    thumbnail: "/bestshipping.png",
-    heroImage: "/bestshipping.png",
+    thumbnail: "/cod.png",
+    heroImage: "/cod.png",
     summary:
       "Accelerating cash flow for clean beauty D2C brand through AI Shyp's automated T+1 COD remittance and automated temperature-safe express courier routing.",
     challenge:
@@ -321,7 +321,7 @@ export const SUCCESS_STORIES = [
     thumbnail: "/Ratesunlock.png",
     heroImage: "/Ratesunlock.png",
     summary:
-      "Securing high-ticket electronics dispatches with AI Shyp's OTP-verified delivery workflows, automated transit insurance, and lane-level courier performance matching.",
+      "Securing high-ticket electronics dispatches with AI Shyp OTP-verified delivery workflows, transit insurance, and pincode-level courier matching.",
     challenge:
       "High rate of package tampering, customer claims of empty box deliveries, and carrier SLA failures in North-East and tier-3 routes.",
     solution:
@@ -612,10 +612,10 @@ export const SUCCESS_STORIES = [
     category: "E-commerce & D2C Brands",
     badge: "89.4% 1st-Attempt SLA",
     tagline: "Omnichannel athletic footwear brand eliminated dispatch delays and cut customer 'Where is my order?' inquiries by 78%.",
-    thumbnail: "/analyticss.png",
-    heroImage: "/analyticss.png",
+    thumbnail: "/failurereason.png",
+    heroImage: "/failurereason.png",
     summary:
-      "Synchronizing inventory and omnichannel dispatches across 8 fulfillment centers with AI Shyp's smart courier allocation and automated WhatsApp delivery tracking.",
+      "Synchronizing inventory and dispatches across 8 fulfillment centers with AI Shyp smart courier allocation and automated WhatsApp tracking.",
     challenge:
       "Managing shoe box dimensional weight charges, split dispatches across multiple warehouses, and customer support overload from delivery tracking tickets.",
     solution:
@@ -759,8 +759,8 @@ export const SUCCESS_STORIES = [
     category: "Shipping Cost Optimization",
     badge: "₹6.2L Freight Saved",
     tagline: "Streetwear brand pre-verified COD intent via WhatsApp and routed parcels through highest-SLA couriers per individual postal code.",
-    thumbnail: "/ndrcourier.png",
-    heroImage: "/ndrcourier.png",
+    thumbnail: "/reduceRto.png",
+    heroImage: "/reduceRto.png",
     summary:
       "Protecting profit margins for Gen-Z sneaker brand with AI Shyp's pre-dispatch COD buyer verification, RTO risk scoring, and dynamic courier rate comparison.",
     challenge:
@@ -986,7 +986,7 @@ export const SUCCESS_STORIES = [
 
     metrics: [
       { label: "Vendor Nodes", value: "65 Warehouses", subtext: "Coordinated under 1 master API" },
-      { label: "Carrier APIs Unified", value: " 28 states", subtext: "Zero separate contract overhead" },
+      { label: "Carrier APIs Unified", value: "14+ APIs", subtext: "Zero separate contract overhead" },
       { label: "Weight Disputes", value: "-92%", subtext: "Automated digital scale capture" },
       { label: "Order Accuracy", value: "99.8%", subtext: "Automated barcode cross-check" },
     ],
@@ -1053,8 +1053,8 @@ export const SUCCESS_STORIES = [
     category: "Shipping Cost Optimization",
     badge: "24% Freight Reduction",
     tagline: "Commercial wholesale supplier slashed heavy parcel surface shipping costs by 24% and automated electronic Proof-of-Delivery.",
-    thumbnail: "/bestshipping.png",
-    heroImage: "/bestshipping.png",
+    thumbnail: "/support.png",
+    heroImage: "/support.png",
     summary:
       "Optimizing heavy freight logistics (10kg to 120kg) with AI Shyp's enterprise surface rate cards, digital ePOD capture, and automated dock pickup scheduling.",
     challenge:

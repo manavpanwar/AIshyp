@@ -255,23 +255,32 @@ export default function CustomerFeedback() {
                 </div>
 
                 {/* ── 4 TRUST STATS BAR ── */}
-                <div className="grid grid-cols-2 md:grid-cols-4 gap-3.5 max-w-5xl mx-auto">
-                    {TRUST_STATS.map((stat, idx) => (
-                        <div
-                            key={idx}
-                            className="bg-white border border-slate-200/90 rounded-2xl p-3.5 text-center shadow-2xs hover:border-slate-300 transition-colors"
-                        >
-                            <span className="text-2xl sm:text-3xl font-mono font-extrabold text-[#D8331F] block">
-                                {stat.value}
-                            </span>
-                            <span className="text-xs font-bold text-slate-900 mt-0.5 block">
-                                {stat.label}
-                            </span>
-                            <span className="text-[10px] text-slate-500 font-medium block">
-                                {stat.sub}
-                            </span>
-                        </div>
-                    ))}
+                <div className="space-y-2.5 max-w-5xl mx-auto">
+                    <div className="grid grid-cols-2 md:grid-cols-4 gap-3.5">
+                        {TRUST_STATS.map((stat, idx) => (
+                            <div
+                                key={idx}
+                                className="bg-white border border-slate-200/90 rounded-2xl p-3.5 text-center shadow-2xs hover:border-slate-300 transition-colors"
+                            >
+                                <span className="text-2xl sm:text-3xl font-mono font-extrabold text-[#D8331F] block">
+                                    {stat.value}
+                                </span>
+                                <span className="text-xs font-bold text-slate-900 mt-0.5 block">
+                                    {stat.label}
+                                </span>
+                                <span className="text-[10px] text-slate-500 font-medium block">
+                                    {stat.sub}
+                                </span>
+                            </div>
+                        ))}
+                    </div>
+                    <p className="text-center text-[11px] text-slate-500 font-medium">
+                        *Based on internal AI Shyp platform metrics &amp;{" "}
+                        <a href="/success-stories" className="text-[#D8331F] font-semibold underline underline-offset-2 hover:text-[#b32312]">
+                            verified partner case studies
+                        </a>
+                        .
+                    </p>
                 </div>
 
                 {/* ── 3-COLUMN LAYOUT: LEFT FOLDER | CENTER BOX | RIGHT FOLDER ── */}

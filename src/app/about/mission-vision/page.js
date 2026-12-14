@@ -170,7 +170,7 @@ const ENABLERS = [
   {
     step: "02",
     title: "Your Own Brand",
-    desc: "Operate under your own registered business name, custom domain (ship.yourbrand.com), and custom branding with zero Aishypwatermarks.",
+    desc: "Operate under your own registered business name, custom domain (ship.yourbrand.com), and custom branding with zero AI Shyp watermarks.",
     tag: "Domain: 100% White-Label",
     icon: GlobeIcon,
   },
@@ -282,7 +282,7 @@ export default function MissionVisionPage() {
               className="mt-6 text-base sm:text-xl text-slate-600 font-medium leading-relaxed max-w-3xl mx-auto"
             >
               Launch your own shipping aggregator platform with your brand, your domain, and your business identity.
-              Aishypprovides the technology, courier integrations, and infrastructure you need to build and scale your logistics business.
+              AI Shyp provides the technology, courier integrations, and infrastructure you need to build and scale your logistics business.
             </motion.p>
 
             {/* Core Value Tagline */}
@@ -295,7 +295,7 @@ export default function MissionVisionPage() {
               <span className="text-slate-900 font-bold">Your Brand.</span>{" "}
               <span className="text-[#D8331F] font-bold">Your Domain.</span>{" "}
               <span className="text-slate-900 font-bold">Your Logistics Business.</span>{" "}
-              <span className="text-slate-500 font-normal">Powered by Aishy.</span>
+              <span className="text-slate-500 font-normal">Powered by AI Shyp.</span>
             </motion.div>
 
             {/* Hero CTAs */}
@@ -371,7 +371,7 @@ export default function MissionVisionPage() {
                   <span>Strategic Positioning</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-black tracking-tight leading-snug">
-                  Aishyp is the technology platform{" "}
+                  AI Shyp is the technology platform{" "}
                   <span className="text-[#FF8A6E]">behind your logistics business.</span>
                 </h3>
                 <p className="text-sm sm:text-base text-slate-300 leading-relaxed font-normal">
@@ -444,7 +444,7 @@ export default function MissionVisionPage() {
                         You build the brand. We power the technology.
                       </p>
                       <p className="text-xs text-slate-500 mt-1 font-medium">
-                        The core mission driving every system we engineer at Aishy.
+                        The core mission driving every system we engineer at AI Shyp.
                       </p>
                     </div>
                   </div>

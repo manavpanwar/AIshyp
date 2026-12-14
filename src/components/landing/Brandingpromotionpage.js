@@ -1065,20 +1065,17 @@ export default function Brandingpromotionpage() {
 
                     <div className="relative z-10 max-w-4xl mx-auto space-y-6 text-center">
                         <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 text-xs font-mono font-bold text-amber-400 border border-white/10">
-                            ★ ★ ★ ★ ★ Verified Franchise Partner
+                            ★ Founder&apos;s Note • AI Shyp Partner Network
                         </div>
 
                         <blockquote className="font-sans font-medium text-lg sm:text-2xl text-slate-100 leading-relaxed italic">
-                            “We signed 34 active eCommerce merchants within our first 45 days. The game-changer was
-                            AIShyp’s branded tracking portal and professional pitch decks — when merchants saw their
-                            own logo on packaging and custom tracking links, they canceled their accounts with national
-                            aggregators immediately.”
+                            “Franchise partners using our white-label kit have signed 30+ active eCommerce merchants within their first 45 days. When merchants see their own brand on tracking links and packaging, they switch away from national aggregators immediately.”
                         </blockquote>
 
                         <div className="pt-2">
-                            <p className="font-sans font-bold text-base text-white">Mohit panwar</p>
+                            <p className="font-sans font-bold text-base text-white">Mohit Panwar</p>
                             <p className="text-xs text-slate-400">
-                                Founders, Aishyp  (AIShyp Partner Network)
+                                Founder &amp; CEO, AI Shyp
                             </p>
                         </div>
                     </div>
@@ -1100,9 +1097,9 @@ export default function Brandingpromotionpage() {
                                 <Sparkles className="w-3.5 h-3.5" />
                                 Limited Franchise Enrollment Bonus
                             </span>
-                            <h3 className="font-sans font-extrabold text-2xl sm:text-4xl text-white leading-tight">
+                            <h2 className="font-sans font-extrabold text-2xl sm:text-4xl text-white leading-tight">
                                 Claim Your Free ₹15,000 Starter Marketing & Merch Kit Today
-                            </h3>
+                            </h2>
                             <p className="text-slate-300 text-sm sm:text-base font-medium max-w-xl leading-relaxed">
                                 Join the AIShyp franchise partner network this month and get your custom domain setup,
                                 first batch of branded packaging seal tape, storefront signage blueprints, and merchant

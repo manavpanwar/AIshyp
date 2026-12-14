@@ -30,7 +30,7 @@ export default function SuccessStoryCard({ story, onOpenModal, compact = false }
         {/* Top Badges */}
         <div className="relative z-10 flex items-center justify-between gap-2">
           <span className="px-2.5 py-1 rounded-full text-[10px] font-mono font-bold tracking-wide uppercase bg-white/95 text-slate-900 shadow-xs">
-            {story.industry}
+            {story.industry || story.category}
           </span>
           <span className="px-2.5 py-1 rounded-full text-[10px] font-mono font-extrabold bg-[#D8331F] text-white shadow-md shadow-red-600/30">
             {story.badge || "Verified ROI"}
@@ -66,8 +66,7 @@ export default function SuccessStoryCard({ story, onOpenModal, compact = false }
           <div className="flex items-center justify-between text-xs border-b border-slate-100 pb-2">
             <span className="font-bold text-slate-800 flex items-center gap-1.5 truncate">
               <User className="w-3.5 h-3.5 text-[#D8331F] shrink-0" />
-              <span>{story.customerName}</span>
-              {/* <span className="text-slate-400 font-normal truncate">({story.customerRole.split("&")[0]})</span> */}
+              <span>{story.customerName || story.testimonial?.author || story.customerFeedback?.author || story.company}</span>
             </span>
             <div className="flex items-center gap-0.5 text-amber-500 font-mono text-[11px] font-bold shrink-0">
               <Star className="w-3 h-3 fill-amber-400 text-amber-400" />

@@ -6,7 +6,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { getCarrierIntegrationsSchema, getBreadcrumbSchema } from "../../lib/seo";
 
 const INTEGRATION_CATEGORIES = [
-  { id: "all", label: "All Integrations (15+)" },
+  { id: "all", label: "All Integrations (14+)" },
   { id: "app", label: "App & Franchise Solutions" },
   { id: "storefront", label: "Storefront Channels" },
   { id: "courier", label: "Courier Carriers" },
@@ -131,7 +131,7 @@ const INTEGRATIONS_LIST = [
     name: "AI Shyp Open REST API",
     category: "wms",
     type: "REST API & Webhooks",
-    logo: "/apiicon.png",
+    logo: "/AIship1.png",
     status: "Production API Ready",
     desc: "Full developer API endpoint documentation for custom ERPs, Magento, Custom Node/Python back-ends, and WMS software.",
     badgeColor: "bg-slate-100 text-slate-800 border-slate-300",
@@ -400,7 +400,6 @@ export default function IntegrationPage() {
                 className="bg-slate-800/80 rounded-2xl p-5 border border-slate-700/80 space-y-3 hover:border-amber-400/60 transition-colors"
               >
                 <div className="flex items-center justify-between">
-                  <span className="text-2xl">{st.icon}</span>
                   <span className="text-[10px] font-mono font-extrabold text-amber-400 bg-amber-400/10 px-2 py-0.5 rounded border border-amber-400/30">
                     Step {st.step}
                   </span>

@@ -261,7 +261,7 @@ export default function LogisticsNetworkSection() {
                         <div className="w-24 h-11 rounded-xl bg-white p-2 flex items-center justify-center shrink-0 border border-slate-200 shadow-2xs">
                           <Image
                             src={courier.logo}
-                            alt="LSP Logo"
+                            alt={`${courier.name} courier partner logo`}
                             width={64}
                             height={32}
                             style={{ width: "auto", height: "auto" }}
@@ -322,7 +322,7 @@ export default function LogisticsNetworkSection() {
                     <div className="flex justify-between items-center text-xs">
                       <div className="flex items-center gap-2.5">
                         <span className="w-7 h-7 rounded-lg bg-white p-1 flex items-center justify-center shrink-0 border border-slate-200 shadow-2xs">
-                          <Image src={item.logo} alt="Logo" width={20} height={20} style={{ width: "auto", height: "auto" }} className="object-contain max-h-full" />
+                          <Image src={item.logo} alt={`${item.awb} carrier logo`} width={20} height={20} style={{ width: "auto", height: "auto" }} className="object-contain max-h-full" />
                         </span>
                         <span className="text-slate-900 font-extrabold">{item.awb}</span>
                         <span className="text-slate-500 text-[11px]">• {item.route}</span>

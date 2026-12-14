@@ -289,7 +289,7 @@ export default function CreateBlogPage() {
         {
           id: newId,
           type: "image",
-          url: "/aggreshipping.png",
+          url: "/og-banner.png",
           caption: "Courier Aggregation Architecture Overview",
           alt: "Architecture overview",
           alignment: "center",
@@ -307,7 +307,7 @@ export default function CreateBlogPage() {
           columns: 2,
           caption: "Side-by-side courier performance benchmarking",
           images: [
-            { url: "/", caption: "Multi-Carrier Rate Engine", linkUrl: "" },
+            { url: "/og-banner.png", caption: "Multi-Carrier Rate Engine", linkUrl: "" },
             { url: "/Ratesunlock.png", caption: "Dynamic Profit Margin Matrix", linkUrl: "" },
           ],
         },
@@ -1942,9 +1942,9 @@ export default function CreateBlogPage() {
                   <span className="text-slate-700 font-semibold">By {author || "AI Shyp Squad"}</span>
                 </div>
 
-                <h1 className="text-3xl sm:text-5xl font-extrabold text-slate-950 tracking-tight leading-tight">
+                <h2 className="text-3xl sm:text-5xl font-extrabold text-slate-950 tracking-tight leading-tight">
                   {title || "Untitled Blog Post"}
-                </h1>
+                </h2>
 
                 <p className="text-slate-600 text-base sm:text-lg font-medium leading-relaxed">
                   {description || "Article short description will appear here..."}

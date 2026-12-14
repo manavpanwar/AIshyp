@@ -23,7 +23,7 @@ export const encyclopediaTopics = [
       "Without disciplined NDR workflows, ecommerce businesses see rising RTO and lower customer satisfaction.",
     howItWorks:
       "Couriers push NDR reasons, support teams trigger customer communication, and updated instructions are sent for reattempt or return decisions.",
-    relatedTopics: ["ndr-automation", "rto-in-ecommerce-shipping", "delivery-attempt-failure"],
+    relatedTopics: ["ndr-in-logistics", "rto-in-ecommerce-shipping", "delivery-attempt-failure"],
   },
   {
     title: "Shipping Aggregator Platform Meaning",
@@ -62,7 +62,7 @@ export const encyclopediaTopics = [
       "Improved last-mile performance directly impacts customer experience and repeat purchase behavior.",
     howItWorks:
       "Businesses analyze pincode-level outcomes, select high-performing couriers, and automate exception management to improve successful delivery rates.",
-    relatedTopics: ["delivery-attempt-failure", "pincode-serviceability", "ndr-automation"],
+    relatedTopics: ["delivery-attempt-failure", "pincode-serviceability", "ndr-in-logistics"],
   },
   {
     title: "Ecommerce Shipping Workflow",
@@ -81,14 +81,14 @@ export const encyclopediaTopics = [
     title: "COD Order Confirmation",
     slug: "cod-order-confirmation",
     shortDefinition:
-      "COD order confirmation verifies customer intent before dispatch.",
+      "COD order confirmation verifies Cash-on-Delivery buyer intent via OTP, WhatsApp, or IVR before shipping to prevent fake orders and RTO.",
     description:
       "COD order confirmation helps filter low-intent orders by validating address and buyer availability through OTP, WhatsApp, IVR, or manual support before shipping.",
     whyItMatters:
       "It reduces fake orders, lowers RTO risk, and protects shipping margins.",
     howItWorks:
       "Customers confirm order details before dispatch; unverified orders are held or canceled based on policy.",
-    relatedTopics: ["rto-in-ecommerce-shipping", "ndr-automation", "delivery-attempt-failure"],
+    relatedTopics: ["rto-in-ecommerce-shipping", "ndr-in-logistics", "delivery-attempt-failure"],
   },
   {
     title: "Delivery Attempt Failure",
@@ -250,7 +250,7 @@ export const encyclopediaTopics = [
     title: "Courier Franchise Operations",
     slug: "courier-franchise-operations",
     shortDefinition:
-      "Courier franchise operations cover local shipping business execution.",
+      "Courier franchise operations cover local booking counters, first-mile pickups, dispatch manifests, and sub-agent billing on a central OS.",
     description:
       "Franchise operators manage pickups, bookings, customer support, and partner coordination while leveraging a central logistics platform.",
     whyItMatters:
@@ -276,7 +276,7 @@ export const encyclopediaTopics = [
     title: "Shipment Tracking API",
     slug: "shipment-tracking-api",
     shortDefinition:
-      "A shipment tracking API provides real-time status updates for orders.",
+      "A shipment tracking API normalizes real-time carrier webhooks and scan events across couriers into unified order tracking updates.",
     description:
       "Tracking APIs help platforms keep customers and support teams updated on shipment movement, exceptions, and delivery completion.",
     whyItMatters:

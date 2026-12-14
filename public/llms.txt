@@ -14,8 +14,8 @@
 - [Launch Tenant Portal](https://aishyp.com/account-create): Self-serve custom subdomain portal provisioning console.
 - [Customer Success Stories](https://aishyp.com/success-stories): Real-world metrics and transformations from Indian D2C brands and aggregators.
 - [SaaS Pricing Plans](https://aishyp.com/pricing): Transparent commercial tiers (Starter ₹6,999/mo, Growth ₹11,999/mo, Ultimate ₹19,999/mo) with 100% margin spread retention.
-- [Platform Features](https://aishyp.com/features): Overview of 11 core logistics capabilities including NDR automation, multi-courier rate engine, unified tracking, auto MIS, and weight reconciliation.
-- [14+ Courier Integrations](https://aishyp.com/integration): Direct API documentation and courier carrier coverage (Delhivery, BlueDart, DTDC, Xpressbees, Shadowfax, Ekart, Trackon, Ecom Express, DP World, Fedex, Amazon, Shopify, WooCommerce).
+- [Platform Features](https://aishyp.com/features): Overview of core logistics capabilities including NDR automation, multi-courier rate engine, unified tracking, auto MIS, weight reconciliation, and mobile app facility.
+- [14+ Courier Integrations](https://aishyp.com/integration): Direct API documentation and courier carrier coverage (Delhivery, BlueDart, DTDC, Xpressbees, Shadowfax, Ekart, Trackon, Ecom Express, DP World, Fedex, Amazon, CriticaLog, Shipmozo, Shopify, WooCommerce).
 - [Logistics Encyclopedia](https://aishyp.com/encyclopedia): Glossary of 24+ e-commerce shipping terms (RTO, NDR, COD Remittance, AWB, Aggregator, 3PL, SLA, Pincode Lookup).
 - [Logistics Blog](https://aishyp.com/blog): In-depth technical and operational guides on starting a courier aggregator, building vs buying shipping software, and RTO reduction.
 - [White-Label Shipping Software Solution](https://aishyp.com/solutions/white-label-shipping-software): Complete solution overview for launching custom domain shipping aggregator SaaS with zero revenue share.
@@ -31,9 +31,9 @@
 - **Product Category**: White-Label Shipping Software Platform & Courier OS (SaaS)
 - **Literal Entity Definition**: AI Shyp is a multi-tenant, white-label logistics SaaS platform based in India that allows businesses to launch their own branded shipping aggregator software on a custom domain.
 - **Supported Shipments**: B2C E-Commerce Retail Parcels & B2B Heavy Cargo Freight
-- **Deployment**: Custom domain (e.g. ship.yourbrand.com) in 5 minutes
-- **Integrated Carriers**: Delhivery, BlueDart, DTDC, Xpressbees, Shadowfax, Ekart, Trackon, Ecom Express, DP World, Fedex, Amazon, Shopify, WooCommerce.
+- **Deployment**: Custom domain portal (e.g. ship.yourbrand.com) in 5 minutes; full carrier API onboarding in under 24 hours
+- **Integrated Carriers**: Delhivery, BlueDart, DTDC, Xpressbees, Shadowfax, Ekart, Trackon, Ecom Express, DP World, Fedex, Amazon, CriticaLog, Shipmozo, Shopify, WooCommerce.
 - **Pricing Tiers**: Starter (₹6,999/mo - 500 order cap), Growth (₹11,999/mo - 2,000 order cap), Ultimate (₹19,999/mo - Unlimited order cap).
-- **Key Capabilities**: 100% White-Label, 0% Revenue Share, T+1 COD Remittance, Automated WhatsApp NDR, 4x6 Thermal Label Printing, 29,000+ Pincode Lookup, Weight Reconciliation Audit.
-- **Founder & Leadership**: Mohit Panwar
+- **Key Capabilities**: 100% White-Label, 0% Revenue Share, T+1 COD Remittance (Growth & Ultimate), Automated WhatsApp NDR (Growth & Ultimate), 4x6 Thermal Label Printing, 29,000+ Pincode Lookup, Weight Reconciliation Audit.
+- **Founder & CEO**: Mohit Panwar
 - **Support Contact**: +91-7045814007 | mohit@vizlabs.in

@@ -1,5 +1,5 @@
-import { redirect } from "next/navigation";
+import { permanentRedirect } from "next/navigation";
 
 export default function AppIntegrationRedirect() {
-  redirect("/mobile-app");
+  permanentRedirect("/mobile-app");
 }

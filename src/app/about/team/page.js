@@ -61,7 +61,7 @@ const DEVELOPER_TEAM = [
     name: "Sudhanshu Saini",
     role: "Backend Developer",
     specialization: "Backend & API Development",
-    image: "/imjage.png",
+    image: null,
     bio: "Builds secure and scalable backend services, APIs, and database-driven applications.",
     linkedIn: "https://linkedin.com",
     github: "https://github.com",
@@ -70,7 +70,7 @@ const DEVELOPER_TEAM = [
     name: "Hitesh",
     role: "Backend Developer",
     specialization: "Server-Side Development",
-    image: "/imajge.png",
+    image: null,
     bio: "Develops robust backend systems, APIs, and server-side solutions for web applications.",
     linkedIn: "https://linkedin.com",
     github: "https://github.com",
@@ -160,7 +160,7 @@ export default function TeamPage() {
             transition={{ duration: 0.6, delay: 0.2 }}
             className="mt-5 text-base sm:text-lg text-slate-600 max-w-2xl mx-auto leading-relaxed font-normal"
           >
-            Founded by DTDC logistics s and engineered by passionate full-stack systems architects. We build the operating system that powers India&apos;s independent courier aggregators and regional franchises.
+            Founded by DTDC logistics veterans and engineered by passionate full-stack systems architects. We build the operating system that powers India&apos;s independent courier aggregators and regional franchises.
           </motion.p>
 
           {/* Quick Metrics Badges */}
@@ -175,7 +175,7 @@ export default function TeamPage() {
               <span>10+ Years DTDC Legacy</span>
             </span>
             <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-100 border border-slate-200 text-slate-700">
-              <span>🏢 Founder &amp; CTO Led</span>
+              <span>🏢 Founder &amp; CEO Led</span>
             </span>
             <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-100 border border-slate-200 text-slate-700">
               <span>⚡ 14+ Courier Protocols Mastered</span>
@@ -191,7 +191,7 @@ export default function TeamPage() {
       <section className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 mt-12 sm:mt-16">
         <div className="text-center max-w-3xl mx-auto mb-10">
           <span className="text-xs font-mono font-bold text-[#D8331F] uppercase tracking-widest px-3 py-1 bg-red-50 border border-red-200/80 rounded-full">
-            // FOUNDER &amp; Chief Executive Officer
+            // FOUNDER &amp; CEO
           </span>
           <h2 className="text-2xl sm:text-4xl font-extrabold font-sans text-slate-950 tracking-tight mt-3">
             Visionary Leadership &amp; Logistics Roots
@@ -218,7 +218,7 @@ export default function TeamPage() {
               <div className="relative w-64 sm:w-72 md:w-80 aspect-[4/5] rounded-3xl overflow-hidden border-2 border-slate-100 shadow-2xl bg-slate-950 group">
                 <Image
                   src="/image.png"
-                  alt="Mohit Panwar - Founder & CTO at AI Shyp"
+                  alt="Mohit Panwar - Founder & CEO at AI Shyp"
                   fill
                   className="object-cover object-top transition-transform duration-500 group-hover:scale-105"
                   priority
@@ -229,7 +229,7 @@ export default function TeamPage() {
                 <div className="absolute bottom-4 left-4 right-4 text-left">
                   <div className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-red-950/90 border border-red-800/80 text-[#FF8A6E] font-mono text-[10px] font-bold uppercase tracking-wider shadow-md backdrop-blur-md mb-1.5">
                     <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
-                    <span>Founder &amp; CTO</span>
+                    <span>Founder &amp; CEO</span>
                   </div>
                   <h3 className="text-lg sm:text-xl font-black text-white leading-tight">
                     Mohit Panwar
@@ -271,7 +271,7 @@ export default function TeamPage() {
                   Mohit Panwar
                 </h3>
                 <p className="text-sm sm:text-base font-semibold text-[#D8331F] font-mono mt-1">
-                  Founder &amp; Chief Executive Officer (CTO)
+                  Founder &amp; CEO • Logistics Architect
                 </p>
               </div>
 
@@ -280,7 +280,7 @@ export default function TeamPage() {
                   With more than <strong>10 years of immersive ground experience at DTDC</strong> and India&apos;s leading freight logistics networks, Mohit understands the real-world operational bottlenecks of shipping — from dispatch manifests and hub sorters to branch franchise margins and cash collection.
                 </p>
                 <p>
-                  Recognizing that traditional logistics software was bogged down by steep commissions, closed ecosystems, and sluggish APIs, Mohit stepped forward as both <strong>Founder and CTO</strong> to create <strong>AI Shyp</strong>: an open, modern, 0% commission white-label logistics operating system.
+                  Recognizing that traditional logistics software was bogged down by steep commissions, closed ecosystems, and sluggish APIs, Mohit stepped forward as <strong>Founder &amp; CEO</strong> to architect <strong>AI Shyp</strong>: an open, modern, 0% commission white-label logistics operating system.
                 </p>
                 <p>
                   Under his dual technical and operational leadership, AI Shyp has consolidated 14+ direct carrier APIs (Delhivery, BlueDart, DTDC, Xpressbees, Shadowfax, eKart) into a unified cloud engine, giving regional courier franchises and aggregators the software power to launch under their own brand in under 24 hours.
@@ -294,7 +294,7 @@ export default function TeamPage() {
                     ✓
                   </span>
                   <span>
-                    <strong>10+ Years DTDC :</strong> Hands-on expertise in regional franchise network scaling, pincode mapping, and hub operations.
+                    <strong>10+ Years at DTDC:</strong> Hands-on expertise in regional franchise network scaling, pincode mapping, and hub operations.
                   </span>
                 </div>
                 <div className="flex items-start gap-2.5 text-xs text-slate-800 font-semibold">
@@ -369,18 +369,29 @@ export default function TeamPage() {
               <div>
                 {/* Photo & Role Badge Header */}
                 <div className="flex items-center gap-4 mb-4">
-                  <div className="relative w-16 h-16 rounded-2xl overflow-hidden border border-slate-200 bg-slate-950 shrink-0 shadow-sm">
-                    <Image
-                      src={dev.image}
-                      alt={dev.name}
-                      fill
-                      className="object-cover object-top transition-transform duration-300 group-hover:scale-110"
-                    />
+                  <div className="relative w-16 h-16 rounded-2xl overflow-hidden border border-slate-200 bg-slate-950 shrink-0 shadow-sm flex items-center justify-center">
+                    {dev.image ? (
+                      <Image
+                        src={dev.image}
+                        alt={dev.name}
+                        fill
+                        className="object-cover object-top transition-transform duration-300 group-hover:scale-110"
+                      />
+                    ) : (
+                      <span className="text-base font-extrabold text-white font-mono">
+                        {dev.name
+                          .split(" ")
+                          .map((n) => n[0])
+                          .join("")
+                          .slice(0, 2)
+                          .toUpperCase()}
+                      </span>
+                    )}
                   </div>
                   <div className="min-w-0">
-                    <h4 className="text-base font-extrabold font-sans text-slate-950 truncate group-hover:text-[#D8331F] transition-colors">
+                    <h3 className="text-base font-extrabold font-sans text-slate-950 truncate group-hover:text-[#D8331F] transition-colors">
                       {dev.name}
-                    </h4>
+                    </h3>
                     <p className="text-xs font-bold text-[#D8331F] truncate mt-0.5">
                       {dev.role}
                     </p>
@@ -420,7 +431,7 @@ export default function TeamPage() {
             // OUR ENGINEERING PHILOSOPHY
           </span>
           <h2 className="text-2xl sm:text-3xl font-extrabold font-sans text-slate-950 tracking-tight mt-3">
-            Built by Logistics s, For Logistics Leaders
+            Built by Logistics Veterans, For Logistics Leaders
           </h2>
         </div>
 

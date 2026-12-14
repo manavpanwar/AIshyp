@@ -1,2 +1,6 @@
-export { default } from "../culture/page";
+import { permanentRedirect } from "next/navigation";
+
+export default function CultureRedirect() {
+  permanentRedirect("/culture");
+}
 

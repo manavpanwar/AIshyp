@@ -19,7 +19,7 @@ export async function generateMetadata({ params }) {
 
   if (!topic) {
     return {
-      title: "Topic Not Found | AI Shyp Encyclopedia",
+      title: "Topic Not Found — Encyclopedia",
       description: "This encyclopedia topic does not exist.",
     };
   }
@@ -27,24 +27,24 @@ export async function generateMetadata({ params }) {
   const canonical = `${SITE_URL}/encyclopedia/${topic.slug}`;
 
   return {
-    title: `${topic.title} | ${SITE_NAME} Encyclopedia`,
+    title: `${topic.title} — Logistics Encyclopedia`,
     description: topic.shortDefinition,
     alternates: {
       canonical,
     },
     openGraph: {
-      title: topic.title,
+      title: `${topic.title} — Logistics Encyclopedia | ${SITE_NAME}`,
       description: topic.shortDefinition,
       url: canonical,
       siteName: SITE_NAME,
       type: "article",
-      images: ["/AIship1.png"],
+      images: ["/og-banner.png"],
     },
     twitter: {
       card: "summary_large_image",
-      title: topic.title,
+      title: `${topic.title} — Logistics Encyclopedia | ${SITE_NAME}`,
       description: topic.shortDefinition,
-      images: ["/AIship1.png"],
+      images: ["/og-banner.png"],
     },
   };
 }

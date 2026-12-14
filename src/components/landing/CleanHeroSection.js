@@ -97,7 +97,7 @@ export default function CleanHeroSection() {
               <div key={logo.name} className="relative flex items-center justify-center shrink-0">
                 <img
                   src={logo.src}
-                  alt={logo.name}
+                  alt={`${logo.name} courier partner logo`}
                   className="h-4 sm:h-5 md:h-6 max-h-6 w-auto object-contain transition-transform duration-300 hover:scale-110"
                 />
               </div>

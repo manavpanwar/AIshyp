@@ -7,7 +7,7 @@ import {
   getSuccessStoryBySlug,
   getRelatedSuccessStories,
 } from "../../../data/successStories";
-import { SITE_URL, SITE_NAME, getBreadcrumbSchema } from "../../../lib/seo";
+import { SITE_URL, SITE_NAME, LAST_UPDATED_ISO, getBreadcrumbSchema } from "../../../lib/seo";
 import SuccessStoryCard from "../../../components/stories/SuccessStoryCard";
 import {
   ArrowLeft,
@@ -42,32 +42,33 @@ export async function generateMetadata({ params }) {
 
   if (!story) {
     return {
-      title: "Success Story Not Found | AI Shyp",
+      title: "Success Story Not Found",
       description: "The requested customer success story could not be found.",
     };
   }
 
   const canonicalUrl = `${SITE_URL}/success-stories/${story.slug}`;
+  const ogImage = story.heroImage || "/og-banner.png";
 
   return {
-    title: `${story.company} Logistics Case Study & Transformation | ${SITE_NAME}`,
+    title: `${story.company} Case Study & Logistics ROI`,
     description: story.summary,
     alternates: {
       canonical: canonicalUrl,
     },
     openGraph: {
-      title: `${story.company}: How Smart Courier Aggregation Unlocked Scalable Logistics | AI Shyp`,
+      title: `${story.company}: How Smart Courier Aggregation Unlocked Scalable Logistics`,
       description: story.summary,
       url: canonicalUrl,
       siteName: SITE_NAME,
       type: "article",
-      images: [story.heroImage || "/aggreshipping.png"],
+      images: [ogImage],
     },
     twitter: {
       card: "summary_large_image",
-      title: `${story.company} Success Story | AI Shyp`,
+      title: `${story.company} Case Study & Logistics ROI`,
       description: story.summary,
-      images: [story.heroImage || "/aggreshipping.png"],
+      images: [ogImage],
     },
   };
 }
@@ -81,6 +82,10 @@ export default async function SuccessStoryDetailPage({ params }) {
   }
 
   const relatedStories = getRelatedSuccessStories(story.slug, 2);
+  const canonicalUrl = `${SITE_URL}/success-stories/${story.slug}`;
+  const displayCustomerName = story.customerName || story.testimonial?.author || story.customerFeedback?.author || story.company;
+  const displayCustomerRole = story.customerRole || story.testimonial?.role || story.customerFeedback?.role || "";
+  const displayIndustry = story.industry || story.category;
 
   const breadcrumbsSchema = getBreadcrumbSchema([
     { name: "Success Stories", item: "/success-stories" },
@@ -92,12 +97,26 @@ export default async function SuccessStoryDetailPage({ params }) {
     "@type": "Article",
     headline: `${story.company}: ${story.summary}`,
     description: story.summary,
-    image: `${SITE_URL}${story.heroImage || "/aggreshipping.png"}`,
+    image: `${SITE_URL}${story.heroImage || "/og-banner.png"}`,
+    datePublished: "2026-06-01",
+    dateModified: LAST_UPDATED_ISO,
+    author: {
+      "@type": "Organization",
+      name: SITE_NAME,
+      url: SITE_URL,
+    },
+    mainEntityOfPage: {
+      "@type": "WebPage",
+      "@id": canonicalUrl,
+    },
     publisher: {
       "@type": "Organization",
       name: SITE_NAME,
       url: SITE_URL,
-      logo: `${SITE_URL}/aishiplogo.png`,
+      logo: {
+        "@type": "ImageObject",
+        url: `${SITE_URL}/aishiplogo.png`,
+      },
     },
   };
 
@@ -163,8 +182,10 @@ export default async function SuccessStoryDetailPage({ params }) {
             <div className="flex items-center gap-4 flex-wrap">
               <span className="text-slate-800 font-bold flex items-center gap-1.5 text-sm">
                 <User className="w-4 h-4 text-[#D8331F]" />
-                Customer: <span className="text-slate-950">{story.customerName}</span>
-                <span className="text-xs text-slate-500 font-normal">({story.customerRole})</span>
+                Customer: <span className="text-slate-950">{displayCustomerName}</span>
+                {displayCustomerRole && (
+                  <span className="text-xs text-slate-500 font-normal">({displayCustomerRole})</span>
+                )}
               </span>
               <span className="text-slate-600 font-medium hidden sm:inline flex items-center gap-1">
                 <MapPin className="w-3.5 h-3.5 text-slate-400" />
@@ -458,13 +479,15 @@ export default async function SuccessStoryDetailPage({ params }) {
               <div className="space-y-3 text-xs">
                 <div className="flex items-center justify-between pb-2 border-b border-slate-200/70">
                   <span className="text-slate-500">Customer Name:</span>
-                  <span className="font-bold text-slate-900">{story.customerName}</span>
+                  <span className="font-bold text-slate-900">{displayCustomerName}</span>
                 </div>
 
-                <div className="flex items-center justify-between pb-2 border-b border-slate-200/70">
-                  <span className="text-slate-500">Designation:</span>
-                  <span className="font-bold text-slate-800">{story.customerRole}</span>
-                </div>
+                {displayCustomerRole && (
+                  <div className="flex items-center justify-between pb-2 border-b border-slate-200/70">
+                    <span className="text-slate-500">Designation:</span>
+                    <span className="font-bold text-slate-800">{displayCustomerRole}</span>
+                  </div>
+                )}
 
                 <div className="flex items-center justify-between pb-2 border-b border-slate-200/70">
                   <span className="text-slate-500">Company:</span>
@@ -473,7 +496,7 @@ export default async function SuccessStoryDetailPage({ params }) {
 
                 <div className="flex items-center justify-between pb-2 border-b border-slate-200/70">
                   <span className="text-slate-500">Industry:</span>
-                  <span className="font-bold text-slate-800">{story.industry}</span>
+                  <span className="font-bold text-slate-800">{displayIndustry}</span>
                 </div>
 
                 <div className="flex items-center justify-between pb-2 border-b border-slate-200/70">
