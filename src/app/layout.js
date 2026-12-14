@@ -86,6 +86,7 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
+    site: "@weareaishyp",
     title: DEFAULT_TITLE,
     description: DEFAULT_DESCRIPTION,
     images: [`${SITE_URL}${DEFAULT_OG_IMAGE}`],

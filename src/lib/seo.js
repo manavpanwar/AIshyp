@@ -49,6 +49,7 @@ export function buildPageMetadata({
     },
     twitter: {
       card: "summary_large_image",
+      site: "@weareaishyp",
       title: socialTitle,
       description,
       images: images.map((img) => (img.startsWith("http") ? img : `${SITE_URL}${img}`)),
@@ -74,7 +75,12 @@ export function getOrganizationSchema() {
       name: "Mohit Panwar",
       sameAs: "https://www.linkedin.com/in/mohitpanwar2111/",
     },
-    sameAs: ["https://www.linkedin.com/in/mohitpanwar2111/"],
+    sameAs: [
+      "https://www.facebook.com/profile.php?id=61597621315709",
+      "https://www.instagram.com/weareaishyp",
+      "https://x.com/weareaishyp",
+      "https://www.linkedin.com/in/mohitpanwar2111/",
+    ],
     contactPoint: [
       {
         "@type": "ContactPoint",
