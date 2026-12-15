@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import Link from "next/link";
 import { toast } from "react-hot-toast";
 import { motion } from "framer-motion";
@@ -236,6 +236,12 @@ export default function ContactPage() {
   });
 
   const [loading, setLoading] = useState(false);
+  const [honeypot, setHoneypot] = useState("");
+  const [startedAt, setStartedAt] = useState(0);
+
+  useEffect(() => {
+    setStartedAt(Date.now());
+  }, []);
 
   const contactSchema = getContactPageSchema();
   const contactBreadcrumbSchema = getBreadcrumbSchema([
@@ -270,6 +276,8 @@ export default function ContactPage() {
         company: formData.company.trim(),
         subject: formData.subject.trim(),
         message: `${formData.message.trim()}\n\nSelected Daily Shipment Volume: ${formData.shipmentVolume || "Not specified"}`,
+        website: honeypot,
+        startedAt,
       };
 
       const response = await fetch("/api/contactus", {
@@ -294,6 +302,8 @@ export default function ContactPage() {
         shipmentVolume: "100 - 500 shipments/day",
         message: "",
       });
+      setHoneypot("");
+      setStartedAt(Date.now());
     } catch (err) {
       toast.error(err?.message || "Something went wrong. Please try again.");
     } finally {
@@ -484,6 +494,31 @@ export default function ContactPage() {
             </div>
 
             <form onSubmit={handleSubmit} className="space-y-4 relative z-10">
+              {/* Honeypot field — invisible to humans, catches automated form-filling bots */}
+              <div
+                aria-hidden="true"
+                style={{
+                  position: "absolute",
+                  left: "-9999px",
+                  width: "1px",
+                  height: "1px",
+                  overflow: "hidden",
+                  opacity: 0,
+                  pointerEvents: "none",
+                }}
+              >
+                <label htmlFor="contact-website-url">Website</label>
+                <input
+                  id="contact-website-url"
+                  type="text"
+                  name="website"
+                  tabIndex={-1}
+                  autoComplete="off"
+                  value={honeypot}
+                  onChange={(e) => setHoneypot(e.target.value)}
+                />
+              </div>
+
               {/* Solution Needed Pills Selector */}
               <div>
                 <label className="text-xs font-bold font-sans text-slate-800 block mb-2">

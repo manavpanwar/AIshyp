@@ -117,6 +117,12 @@ export default function LegalPageViewer({ initialTab = "privacy" }) {
     message: "",
   });
   const [isSubmitting, setIsSubmitting] = useState(false);
+  const [honeypot, setHoneypot] = useState("");
+  const [startedAt, setStartedAt] = useState(0);
+
+  useEffect(() => {
+    setStartedAt(Date.now());
+  }, []);
 
   // Sync tab with browser URL history for seamless "same page" navigation
   const switchTab = (tabId, targetPath) => {
@@ -194,7 +200,11 @@ export default function LegalPageViewer({ initialTab = "privacy" }) {
       const res = await fetch("/api/contactus", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(contactForm),
+        body: JSON.stringify({
+          ...contactForm,
+          website: honeypot,
+          startedAt,
+        }),
       });
       if (res.ok) {
         toast.success("Thank you. Your inquiry has been sent to our Grievance Desk.");
@@ -205,6 +215,8 @@ export default function LegalPageViewer({ initialTab = "privacy" }) {
           subject: "Legal / Policy Inquiry",
           message: "",
         });
+        setHoneypot("");
+        setStartedAt(Date.now());
       } else {
         toast.success("Message received. Our legal team will respond within 24 hours.");
       }
@@ -360,7 +372,30 @@ export default function LegalPageViewer({ initialTab = "privacy" }) {
                   <h3 className="text-lg font-bold text-slate-900 mb-1">Send a Compliance or Support Message</h3>
                   <p className="text-xs text-slate-500 mb-6">Our compliance squad responds within 24 business hours.</p>
 
-                  <form onSubmit={handleContactSubmit} className="space-y-4">
+                  <form onSubmit={handleContactSubmit} className="space-y-4 relative">
+                    <div
+                      aria-hidden="true"
+                      style={{
+                        position: "absolute",
+                        left: "-9999px",
+                        width: "1px",
+                        height: "1px",
+                        overflow: "hidden",
+                        opacity: 0,
+                        pointerEvents: "none",
+                      }}
+                    >
+                      <label htmlFor="legal-website-url">Website</label>
+                      <input
+                        id="legal-website-url"
+                        type="text"
+                        name="website"
+                        tabIndex={-1}
+                        autoComplete="off"
+                        value={honeypot}
+                        onChange={(e) => setHoneypot(e.target.value)}
+                      />
+                    </div>
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                       <div>
                         <label className="block text-xs font-semibold text-slate-700 mb-1">Your Full Name *</label>

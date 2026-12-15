@@ -1,12 +1,31 @@
 import { NextResponse } from "next/server";
 import nodemailer from "nodemailer";
 import { prisma } from "@/lib/prisma";
+import { evaluateFormSpam, getClientIp, isRateLimited } from "@/lib/spamGuard";
 
 export const runtime = "nodejs";
 
 export async function POST(req) {
   try {
+    const ip = getClientIp(req);
+    if (isRateLimited(ip, "contactus")) {
+      return NextResponse.json(
+        { error: "Too many submissions. Please wait a few minutes and try again." },
+        { status: 429 },
+      );
+    }
+
     const body = await req.json();
+
+    // Silent drop for automated spam bots (honeypot, instant submit, gibberish)
+    const spamCheck = evaluateFormSpam(req, body, { checkName: true, checkCompany: true });
+    if (spamCheck.isSpam) {
+      console.warn(`[SPAM BLOCKED /api/contactus] ip=${ip} reason=${spamCheck.reason}`);
+      return NextResponse.json(
+        { ok: true, message: "Inquiry received." },
+        { status: 201 },
+      );
+    }
 
     const name = String(body?.name ?? "").trim();
     const email = String(body?.email ?? "").trim();

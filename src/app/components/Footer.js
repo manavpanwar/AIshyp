@@ -1,5 +1,5 @@
 "use client"
-import { useState } from "react"
+import { useEffect, useState } from "react"
 import { toast } from "react-hot-toast"
 import Image from "next/image"
 import Link from "next/link"
@@ -8,6 +8,12 @@ export default function Footer() {
   const currentYear = new Date().getFullYear()
   const [email, setEmail] = useState("")
   const [isSubmitting, setIsSubmitting] = useState(false)
+  const [honeypot, setHoneypot] = useState("")
+  const [startedAt, setStartedAt] = useState(0)
+
+  useEffect(() => {
+    setStartedAt(Date.now())
+  }, [])
 
   const handleSubscribe = async (event) => {
     event.preventDefault()
@@ -26,7 +32,7 @@ export default function Footer() {
         headers: {
           "Content-Type": "application/json",
         },
-        body: JSON.stringify({ email: normalizedEmail }),
+        body: JSON.stringify({ email: normalizedEmail, website: honeypot, startedAt }),
       })
 
       const data = await response.json()
@@ -37,6 +43,8 @@ export default function Footer() {
 
       toast.success(data?.message || "Subscribed successfully.")
       setEmail("")
+      setHoneypot("")
+      setStartedAt(Date.now())
     } catch {
       toast.error("Network error. Please try again.")
     } finally {
@@ -131,7 +139,30 @@ export default function Footer() {
           <div className="max-w-6xl mx-auto px-6 py-12 text-center">
             <p className="text-2xl md:text-3xl font-extrabold tracking-tight text-slate-900">Stay updated with AI Shyp SaaS</p>
             <p className="text-slate-600 text-sm mt-2">Get franchise software updates, feature releases & SaaS news.</p>
-            <form onSubmit={handleSubscribe} className="mt-6 w-full">
+            <form onSubmit={handleSubscribe} className="mt-6 w-full relative">
+              <div
+                aria-hidden="true"
+                style={{
+                  position: "absolute",
+                  left: "-9999px",
+                  width: "1px",
+                  height: "1px",
+                  overflow: "hidden",
+                  opacity: 0,
+                  pointerEvents: "none",
+                }}
+              >
+                <label htmlFor="newsletter-website-url">Website</label>
+                <input
+                  id="newsletter-website-url"
+                  type="text"
+                  name="website"
+                  tabIndex={-1}
+                  autoComplete="off"
+                  value={honeypot}
+                  onChange={(e) => setHoneypot(e.target.value)}
+                />
+              </div>
               <div className="flex items-center justify-center gap-2 w-full">
                 <input
                   type="email"
