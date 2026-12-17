@@ -5,6 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { motion, AnimatePresence } from "framer-motion";
 import { toast } from "react-hot-toast";
+import { trackGoogleAdsLeadConversion } from "@/lib/gtag";
 import {
   Activity,
   ArrowRight,
@@ -340,6 +341,7 @@ export default function AccountCreatePage() {
       setStatus("success");
       setFormData(initialForm);
       setErrors({});
+      trackGoogleAdsLeadConversion();
       toast.success("Account created successfully!");
 
       if (href) {

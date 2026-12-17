@@ -3,6 +3,7 @@
 import React, { useState, useEffect, useMemo } from "react";
 import Link from "next/link";
 import { toast } from "react-hot-toast";
+import { trackGoogleAdsLeadConversion } from "../../lib/gtag";
 import {
   LEGAL_TABS,
   LEGAL_METADATA,
@@ -207,6 +208,10 @@ export default function LegalPageViewer({ initialTab = "privacy" }) {
         }),
       });
       if (res.ok) {
+        const data = await res.json().catch(() => ({}));
+        if (!data?.ignored) {
+          trackGoogleAdsLeadConversion();
+        }
         toast.success("Thank you. Your inquiry has been sent to our Grievance Desk.");
         setContactForm({
           name: "",

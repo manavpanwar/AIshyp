@@ -22,7 +22,7 @@ export async function POST(req) {
     if (spamCheck.isSpam) {
       console.warn(`[SPAM BLOCKED /api/contactus] ip=${ip} reason=${spamCheck.reason}`);
       return NextResponse.json(
-        { ok: true, message: "Inquiry received." },
+        { ok: true, message: "Inquiry received.", ignored: true },
         { status: 201 },
       );
     }

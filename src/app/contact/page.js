@@ -7,6 +7,7 @@ import { motion } from "framer-motion";
 import FAQ from "../../components/FAQ";
 import { buildFaqSchema } from "../../data/faq";
 import { getContactPageSchema, getBreadcrumbSchema } from "../../lib/seo";
+import { trackGoogleAdsLeadConversion } from "../../lib/gtag";
 
 // ── INLINE SVG ICONS (MATCHING APPLE-STYLE DESIGN SYSTEM) ──
 function SparklesIcon({ className = "w-3.5 h-3.5" }) {
@@ -290,6 +291,10 @@ export default function ContactPage() {
 
       if (!response.ok) {
         throw new Error(result?.error || "Failed to submit inquiry");
+      }
+
+      if (!result?.ignored) {
+        trackGoogleAdsLeadConversion();
       }
 
       toast.success("Inquiry submitted successfully! Our logistics team will connect within 2 hours.");

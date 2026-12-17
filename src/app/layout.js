@@ -1,5 +1,6 @@
 // import { Poppins, Inter } from "next/font/google";
 import { Manrope, JetBrains_Mono } from "next/font/google";
+import Script from "next/script";
 
 import "./globals.css";
 import Header from "./components/Header";
@@ -139,6 +140,20 @@ export default function RootLayout({ children }) {
         <div className="relative z-10">{children}</div>
         <Footer />
         <WhatsappButton />
+
+        {/* Google Tag (Google Ads AW-18419601911) */}
+        <Script
+          src="https://www.googletagmanager.com/gtm.js?id=AW-18419601911"
+          strategy="afterInteractive"
+        />
+        <Script id="google-ads-gtag" strategy="afterInteractive">
+          {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', 'AW-18419601911');
+          `}
+        </Script>
       </body>
     </html>
   );
